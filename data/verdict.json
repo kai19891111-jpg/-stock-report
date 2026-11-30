@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T07:54:56.800655+00:00",
-  "dataTimestamp": "2026-11-29T07:51:01.290110+00:00",
+  "generatedAt": "2026-11-30T08:57:03.959486+00:00",
+  "dataTimestamp": "2026-11-30T08:53:22.537884+00:00",
   "sessions": {
-    "TW": "2026-11-27",
+    "TW": "2026-11-30",
     "US": "2026-11-27",
-    "CRYPTO": "2026-11-28"
+    "CRYPTO": "2026-11-29"
   },
   "params": {
     "rsi_lo": 45,
@@ -63,7 +63,7 @@
     "nodata"
   ],
   "regime": {
-    "TW": "BEAR",
+    "TW": "NEUTRAL",
     "US": "BEAR",
     "CRYPTO": "BEAR"
   },
@@ -71,13 +71,13 @@
     "TW": {
       "ok": false,
       "scope": "台股",
-      "n": 113,
-      "expectancyR": -0.1294,
-      "expLow": -0.417,
-      "expHigh": 0.1845,
-      "winRate": 0.3186,
-      "beats": 0.3767,
-      "why": "台股回測：期望值區間下緣 −0.42R，沒有大於 0、只勝過 37.7% 的隨機進場（要 95%）"
+      "n": 112,
+      "expectancyR": -0.1444,
+      "expLow": -0.4506,
+      "expHigh": 0.1729,
+      "winRate": 0.3125,
+      "beats": 0.3867,
+      "why": "台股回測：期望值區間下緣 −0.45R，沒有大於 0、只勝過 38.7% 的隨機進場（要 95%）"
     },
     "US": {
       "ok": false,
@@ -98,71 +98,66 @@
       "expLow": -1.1081,
       "expHigh": 0.3154,
       "winRate": 0.2308,
-      "beats": 0.8267,
-      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 82.7% 的隨機進場（要 95%）"
+      "beats": 0.83,
+      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 83.0% 的隨機進場（要 95%）"
     }
   },
   "regimeNotes": {
-    "TW": null,
+    "TW": {
+      "regime": "NEUTRAL",
+      "n": 84,
+      "expectancyR": 0.129,
+      "expLow": -0.1984,
+      "text": "大盤盤整時，這條規則在台股的期望值是 +0.13R（84 筆）"
+    },
     "US": null,
     "CRYPTO": null
   },
   "counts": {
     "go": 0,
-    "signal_unproven": 0,
+    "signal_unproven": 1,
     "signal_blocked": 0,
     "conditions": 0,
-    "pullback": 0,
-    "no_chase": 0,
-    "below": 49,
-    "trend": 12,
+    "pullback": 1,
+    "no_chase": 6,
+    "below": 27,
+    "trend": 26,
     "avoid": 4,
     "nodata": 0
   },
   "groups": {
     "go": [],
-    "signal_unproven": [],
+    "signal_unproven": [
+      "1303.TW"
+    ],
     "signal_blocked": [],
     "conditions": [],
-    "pullback": [],
-    "no_chase": [],
+    "pullback": [
+      "2049.TW"
+    ],
+    "no_chase": [
+      "4583.TW",
+      "3017.TW",
+      "6285.TW",
+      "2355.TW",
+      "3665.TW",
+      "3491.TWO"
+    ],
     "below": [
-      "2454.TW",
-      "2371.TW",
       "8210.TW",
       "3324.TWO",
       "3189.TW",
-      "3037.TW",
       "8046.TW",
       "8358.TWO",
-      "4958.TW",
       "6213.TW",
-      "2383.TW",
-      "1303.TW",
-      "2408.TW",
-      "6770.TW",
       "3481.TW",
       "3406.TW",
       "2439.TW",
-      "2327.TW",
       "4919.TW",
-      "6271.TW",
-      "2367.TW",
-      "2049.TW",
       "2233.TW",
-      "1536.TW",
-      "2464.TW",
-      "1597.TW",
-      "4540.TW",
-      "4576.TW",
-      "1504.TW",
       "1590.TW",
-      "3019.TW",
       "2359.TW",
-      "4585.TW",
-      "6215.TW",
       "8374.TW",
-      "2317.TW",
       "TSM",
       "NVDA",
       "AMD",
@@ -179,15 +174,29 @@
     ],
     "trend": [
       "2330.TW",
+      "2454.TW",
       "2308.TW",
-      "3017.TW",
+      "2371.TW",
+      "3037.TW",
+      "4958.TW",
+      "2383.TW",
+      "2408.TW",
+      "6770.TW",
+      "2327.TW",
       "2313.TW",
-      "3491.TWO",
-      "6285.TW",
-      "2355.TW",
-      "4583.TW",
+      "6271.TW",
+      "2367.TW",
+      "1536.TW",
+      "2464.TW",
+      "1597.TW",
+      "4540.TW",
+      "4576.TW",
+      "1504.TW",
+      "3019.TW",
       "3023.TW",
-      "3665.TW",
+      "4585.TW",
+      "6215.TW",
+      "2317.TW",
       "META",
       "TSLA"
     ],
@@ -212,37 +221,37 @@
   "symbols": {
     "2330.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 2180.0,
-      "ma20": 2213.0,
-      "stop": 2092.1429,
-      "target": 2401.5714,
-      "entryLow": 2179.805,
-      "entryHigh": 2235.13,
-      "bias": -1.4912,
+      "date": "2026-11-30",
+      "close": 2280.0,
+      "ma20": 2210.5,
+      "stop": 2084.5,
+      "target": 2511.0,
+      "entryLow": 2177.3425,
+      "entryHigh": 2232.605,
+      "bias": 3.1441,
       "high20": 2395.0,
-      "rr": 2.522,
+      "rr": 1.1816,
       "code": "trend",
       "signal": false,
       "blockers": [
         {
-          "key": "daily",
-          "text": "日線空頭"
+          "key": "zone",
+          "text": "價格高於進場區"
         },
         {
           "key": "weekly",
           "text": "週線空頭"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.18（要 ≥1.5）"
         }
       ],
-      "buyBelow": 2235.13,
-      "gapPct": 2.528899082568814,
-      "roomRR": 2.4471556652791815,
+      "buyBelow": 2232.605,
+      "gapPct": -2.0787280701754396,
+      "roomRR": 0.5882352941176471,
       "plan": null,
-      "text": "日線空頭、週線空頭、大盤空頭，不進場。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -252,68 +261,114 @@
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（2,213）之下，還沒破失效價 2,092.14（距離 4.0%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 2,084.5（距離 8.6%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "2454.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 3680.0,
-      "ma20": 3756.75,
-      "stop": 3380.0357,
-      "target": 4370.6429,
-      "entryLow": 3700.3987,
-      "entryHigh": 3794.3175,
-      "bias": -2.043,
+      "date": "2026-11-30",
+      "close": 3995.0,
+      "ma20": 3758.0,
+      "stop": 3380.8571,
+      "target": 4686.4286,
+      "entryLow": 3701.63,
+      "entryHigh": 3795.58,
+      "bias": 6.3065,
       "high20": 4235.0,
-      "rr": 2.3024,
-      "code": "below",
+      "rr": 1.1258,
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
+          "text": "價格高於進場區"
         },
         {
-          "key": "daily",
-          "text": "日線空頭"
+          "key": "weekly",
+          "text": "週線空頭"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.13（要 ≥1.5）"
         }
       ],
-      "buyBelow": 3794.3175,
-      "gapPct": 3.1064538043478196,
-      "roomRR": 1.8502201762009673,
+      "buyBelow": 3795.58,
+      "gapPct": -4.9917396745932425,
+      "roomRR": 0.3907885282073603,
       "plan": null,
-      "text": "收盤 3,680 低於進場區下緣 3,700.4，等收盤站回 3,700.4 以上再看訊號。目前另外還卡：日線空頭、大盤空頭。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（3,756.75）之下，還沒破失效價 3,380.04（距離 8.2%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 3,380.86（距離 15.4%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "2308.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 1125.0,
-      "ma20": 1137.5,
-      "stop": 1019.3857,
-      "target": 1341.5429,
-      "entryLow": 1120.4375,
-      "entryHigh": 1148.875,
-      "bias": -1.0989,
-      "high20": 1365.0,
-      "rr": 2.0503,
+      "date": "2026-11-30",
+      "close": 1165.0,
+      "ma20": 1128.0,
+      "stop": 1012.8857,
+      "target": 1376.0429,
+      "entryLow": 1111.08,
+      "entryHigh": 1139.28,
+      "bias": 3.2801,
+      "high20": 1355.0,
+      "rr": 1.3874,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 1.39（要 ≥1.5）"
+        }
+      ],
+      "buyBelow": 1139.28,
+      "gapPct": -2.2077253218884096,
+      "roomRR": 1.2490607391941457,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 1,012.89（距離 13.1%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "2371.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 25.75,
+      "ma20": 25.785,
+      "stop": 24.1864,
+      "target": 28.6807,
+      "entryLow": 25.3982,
+      "entryHigh": 26.0429,
+      "bias": -0.1357,
+      "high20": 31.3,
+      "rr": 1.8744,
       "code": "trend",
       "signal": false,
       "blockers": [
@@ -324,45 +379,37 @@
         {
           "key": "weekly",
           "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 43（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
         }
       ],
-      "buyBelow": 1148.875,
-      "gapPct": 2.1222222222222253,
-      "roomRR": 2.2724195492466466,
+      "buyBelow": 26.0429,
+      "gapPct": 1.137475728155346,
+      "roomRR": 3.5495011511895607,
       "plan": null,
-      "text": "日線空頭、週線空頭、大盤空頭，不進場。",
+      "text": "日線空頭、週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（1,137.5）之下，還沒破失效價 1,019.39（距離 9.4%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（25.79）之下，還沒破失效價 24.19（距離 6.1%）。收盤跌破失效價就是出場優先。"
       }
     },
-    "2371.TW": {
+    "8210.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 24.95,
-      "ma20": 25.9875,
-      "stop": 24.3975,
-      "target": 27.865,
-      "entryLow": 25.5977,
-      "entryHigh": 26.2474,
-      "bias": -3.9923,
-      "high20": 31.3,
+      "date": "2026-11-30",
+      "close": 492.0,
+      "ma20": 531.825,
+      "stop": 479.4964,
+      "target": 587.9357,
+      "entryLow": 523.8476,
+      "entryHigh": 537.1433,
+      "bias": -7.4884,
+      "high20": 697.0,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -385,18 +432,14 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 45（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 37（要 45–60）"
         }
       ],
-      "buyBelow": 26.2474,
-      "gapPct": 5.200000000000005,
-      "roomRR": 11.493212669683293,
+      "buyBelow": 537.1433,
+      "gapPct": 9.175467479674793,
+      "roomRR": 16.395278159889944,
       "plan": null,
-      "text": "收盤 24.95 低於進場區下緣 25.6，等收盤站回 25.6 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 45（要 45–60）、大盤空頭。",
+      "text": "收盤 492 低於進場區下緣 523.85，等收盤站回 523.85 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 37（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -407,81 +450,19 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（25.99）之下，還沒破失效價 24.4（距離 2.2%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "8210.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 474.0,
-      "ma20": 542.475,
-      "stop": 488.475,
-      "target": 573.0,
-      "entryLow": 534.3379,
-      "entryHigh": 547.8998,
-      "bias": -12.6227,
-      "high20": 716.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 34（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 547.8998,
-      "gapPct": 15.590675105485241,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 488.48，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 34（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 488.48，規則上這個部位已經失效，出場優先。"
+        "text": "收盤在 SMA20（531.83）之下，還沒破失效價 479.5（距離 2.5%）。收盤跌破失效價就是出場優先。"
       }
     },
     "3324.TWO": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 801.0,
-      "ma20": 1046.75,
-      "stop": 928.7214,
-      "target": 1017.3857,
-      "entryLow": 1031.0487,
-      "entryHigh": 1057.2175,
-      "bias": -23.4774,
+      "date": "2026-11-30",
+      "close": 872.0,
+      "ma20": 1020.6,
+      "stop": 904.9714,
+      "target": 1083.9857,
+      "entryLow": 1005.291,
+      "entryHigh": 1030.806,
+      "bias": -14.5601,
       "high20": 1445.0,
       "rr": null,
       "code": "below",
@@ -505,18 +486,14 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 34（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 39（要 45–60）"
         }
       ],
-      "buyBelow": 1057.2175,
-      "gapPct": 31.987203495630467,
+      "buyBelow": 1030.806,
+      "gapPct": 18.21169724770644,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 928.72，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 34（要 45–60）、大盤空頭。",
+      "text": "收盤已跌破失效價 904.97，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 39（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -527,40 +504,36 @@
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 928.72，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 904.97，規則上這個部位已經失效，出場優先。"
       }
     },
     "3653.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 4885.0,
-      "ma20": 5067.5,
-      "stop": 4413.5,
-      "target": 6084.0,
-      "entryLow": 4991.4875,
-      "entryHigh": 5118.175,
-      "bias": -3.6014,
+      "date": "2026-11-30",
+      "close": 5210.0,
+      "ma20": 5012.0,
+      "stop": 4384.5714,
+      "target": 6360.2857,
+      "entryLow": 4936.82,
+      "entryHigh": 5062.12,
+      "bias": 3.9505,
       "high20": 6595.0,
-      "rr": 2.5429,
+      "rr": 1.3936,
       "code": "avoid",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
+          "text": "價格高於進場區"
         },
         {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.39（要 ≥1.5）"
         }
       ],
-      "buyBelow": 5118.175,
-      "gapPct": 4.773285568065511,
-      "roomRR": 3.626723223753977,
+      "buyBelow": 5062.12,
+      "gapPct": -2.8383877159309012,
+      "roomRR": 1.67791617591152,
       "plan": null,
       "text": "處置股 2026-11-24～2026-11-30，不碰。",
       "notes": [],
@@ -574,23 +547,23 @@
         ]
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（5,067.5）之下，還沒破失效價 4,413.5（距離 9.7%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 4,384.57（距離 15.8%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "3017.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 2805.0,
-      "ma20": 2678.0,
-      "stop": 2348.8571,
-      "target": 3408.4286,
-      "entryLow": 2637.83,
-      "entryHigh": 2704.78,
-      "bias": 4.7423,
+      "date": "2026-11-30",
+      "close": 3020.0,
+      "ma20": 2676.0,
+      "stop": 2346.8571,
+      "target": 3623.4286,
+      "entryLow": 2635.86,
+      "entryHigh": 2702.76,
+      "bias": 12.855,
       "high20": 3115.0,
-      "rr": 1.3229,
-      "code": "trend",
+      "rr": 0.8964,
+      "code": "no_chase",
       "signal": false,
       "blockers": [
         {
@@ -599,76 +572,64 @@
         },
         {
           "key": "rr",
-          "text": "報酬風險比 1.32（要 ≥1.5）"
+          "text": "報酬風險比 0.90（要 ≥1.5）"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "distance",
+          "text": "離進場區 1.2 倍 ATR（上限 1.0）"
         }
       ],
-      "buyBelow": 2704.78,
-      "gapPct": -3.5729055258466924,
-      "roomRR": 0.6796115866321719,
+      "buyBelow": 2702.76,
+      "gapPct": -10.504635761589398,
+      "roomRR": 0.1411290232727702,
       "plan": null,
-      "text": "大盤空頭，不進場。",
+      "text": "乖離 +12.9%，不追。收盤回到 2,702.76 以下（還差 −10.5%）才會進入進場區。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
       "hold": {
         "code": "keep",
-        "text": "續抱。失效價 2,348.86（距離 16.3%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "text": "續抱。失效價 2,346.86（距離 22.3%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "3189.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 528.0,
-      "ma20": 636.125,
-      "stop": 564.2536,
-      "target": 659.7643,
-      "entryLow": 626.5831,
-      "entryHigh": 642.4863,
-      "bias": -16.9974,
-      "high20": 928.0,
-      "rr": null,
+      "date": "2026-11-30",
+      "close": 579.0,
+      "ma20": 619.575,
+      "stop": 548.5607,
+      "target": 709.1929,
+      "entryLow": 610.2814,
+      "entryHigh": 625.7708,
+      "bias": -6.5488,
+      "high20": 901.0,
+      "rr": 4.2771,
       "code": "below",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "收盤已跌破失效價"
+          "text": "價格低於進場區"
         },
         {
           "key": "daily",
           "text": "日線空頭"
         },
         {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
           "key": "rsi",
-          "text": "RSI 34（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 41（要 45–60）"
         }
       ],
-      "buyBelow": 642.4863,
-      "gapPct": 21.683011363636375,
-      "roomRR": null,
+      "buyBelow": 625.7708,
+      "gapPct": 8.077858376511227,
+      "roomRR": 10.578429858768105,
       "plan": null,
-      "text": "收盤已跌破失效價 564.25，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 34（要 45–60）、大盤空頭。",
+      "text": "收盤 579 低於進場區下緣 610.28，等收盤站回 610.28 以上再看訊號。目前另外還卡：日線空頭、RSI 41（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -678,51 +639,43 @@
         "reasons": []
       },
       "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 564.25，規則上這個部位已經失效，出場優先。"
+        "code": "watch",
+        "text": "收盤在 SMA20（619.58）之下，還沒破失效價 548.56（距離 5.3%）。收盤跌破失效價就是出場優先。"
       }
     },
     "3037.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 646.0,
-      "ma20": 726.2,
-      "stop": 642.4143,
-      "target": 799.6071,
-      "entryLow": 715.307,
-      "entryHigh": 733.462,
-      "bias": -11.0438,
-      "high20": 1020.0,
-      "rr": null,
-      "code": "below",
+      "date": "2026-11-30",
+      "close": 710.0,
+      "ma20": 711.85,
+      "stop": 629.0071,
+      "target": 861.8786,
+      "entryLow": 701.1722,
+      "entryHigh": 718.9685,
+      "bias": -0.2599,
+      "high20": 996.0,
+      "rr": 1.8752,
+      "code": "trend",
       "signal": false,
       "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
         {
           "key": "daily",
           "text": "日線空頭"
         },
         {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
+          "key": "weekly",
+          "text": "週線空頭"
         },
         {
           "key": "rsi",
-          "text": "RSI 38（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 45（要 45–60）"
         }
       ],
-      "buyBelow": 733.462,
-      "gapPct": 13.539009287925685,
-      "roomRR": 104.30320439523739,
+      "buyBelow": 718.9685,
+      "gapPct": 1.2631690140844976,
+      "roomRR": 3.5311737201655964,
       "plan": null,
-      "text": "收盤 646 低於進場區下緣 715.31，等收盤站回 715.31 以上再看訊號。目前另外還卡：日線空頭、RSI 38（要 45–60）、大盤空頭。",
+      "text": "日線空頭、週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -733,27 +686,27 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（726.2）之下，還沒破失效價 642.41（距離 0.6%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（711.85）之下，還沒破失效價 629.01（距離 11.4%）。收盤跌破失效價就是出場優先。"
       }
     },
     "8046.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 713.0,
-      "ma20": 871.95,
-      "stop": 765.2357,
-      "target": 908.6429,
-      "entryLow": 858.8708,
-      "entryHigh": 880.6695,
-      "bias": -18.2293,
-      "high20": 1220.0,
+      "date": "2026-11-30",
+      "close": 747.0,
+      "ma20": 850.05,
+      "stop": 745.5643,
+      "target": 938.5571,
+      "entryLow": 837.2992,
+      "entryHigh": 858.5505,
+      "bias": -12.1228,
+      "high20": 1160.0,
       "rr": null,
       "code": "below",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "收盤已跌破失效價"
+          "text": "價格低於進場區"
         },
         {
           "key": "daily",
@@ -764,23 +717,15 @@
           "text": "報酬風險比算不出來"
         },
         {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
           "key": "rsi",
-          "text": "RSI 36（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 38（要 45–60）"
         }
       ],
-      "buyBelow": 880.6695,
-      "gapPct": 23.516058906030857,
-      "roomRR": null,
+      "buyBelow": 858.5505,
+      "gapPct": 14.933132530120496,
+      "roomRR": 287.66455387615855,
       "plan": null,
-      "text": "收盤已跌破失效價 765.24，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 36（要 45–60）、大盤空頭。",
+      "text": "收盤 747 低於進場區下緣 837.3，等收盤站回 837.3 以上再看訊號。目前另外還卡：日線空頭、RSI 38（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -790,731 +735,21 @@
         "reasons": []
       },
       "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 765.24，規則上這個部位已經失效，出場優先。"
+        "code": "watch",
+        "text": "收盤在 SMA20（850.05）之下，還沒破失效價 745.56（距離 0.2%）。收盤跌破失效價就是出場優先。"
       }
     },
     "8358.TWO": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 261.0,
-      "ma20": 319.9,
-      "stop": 282.4,
-      "target": 329.75,
-      "entryLow": 315.1015,
-      "entryHigh": 323.099,
-      "bias": -18.412,
+      "date": "2026-11-30",
+      "close": 287.0,
+      "ma20": 313.375,
+      "stop": 276.475,
+      "target": 354.65,
+      "entryLow": 308.6744,
+      "entryHigh": 316.5088,
+      "bias": -8.4164,
       "high20": 428.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 36（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 323.099,
-      "gapPct": 23.792720306513402,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 282.4，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 36（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 282.4，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "4958.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 346.5,
-      "ma20": 390.925,
-      "stop": 347.8964,
-      "target": 425.3857,
-      "entryLow": 385.0611,
-      "entryHigh": 394.8342,
-      "bias": -11.3641,
-      "high20": 499.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 40（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 394.8342,
-      "gapPct": 13.949264069264068,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 347.9，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 40（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 347.9，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "6213.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 416.0,
-      "ma20": 488.3,
-      "stop": 427.2286,
-      "target": 527.9643,
-      "entryLow": 480.9755,
-      "entryHigh": 493.183,
-      "bias": -14.8065,
-      "high20": 679.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 39（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 493.183,
-      "gapPct": 18.553605769230774,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 427.23，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 39（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 427.23，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "2383.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 3605.0,
-      "ma20": 3833.25,
-      "stop": 3380.25,
-      "target": 4435.5,
-      "entryLow": 3775.7512,
-      "entryHigh": 3871.5825,
-      "bias": -5.9545,
-      "high20": 4835.0,
-      "rr": 3.6952,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 43（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 3871.5825,
-      "gapPct": 7.394798890429954,
-      "roomRR": 5.472747497219133,
-      "plan": null,
-      "text": "收盤 3,605 低於進場區下緣 3,775.75，等收盤站回 3,775.75 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 43（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（3,833.25）之下，還沒破失效價 3,380.25（距離 6.2%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "6274.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 759.0,
-      "ma20": 887.0,
-      "stop": 781.5714,
-      "target": 952.2857,
-      "entryLow": 873.695,
-      "entryHigh": 895.87,
-      "bias": -14.4307,
-      "high20": 1245.0,
-      "rr": null,
-      "code": "avoid",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 35（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 895.87,
-      "gapPct": 18.03293807641633,
-      "roomRR": null,
-      "plan": null,
-      "text": "列入注意股（2026-11-27），不碰。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 3,
-        "max": 10,
-        "reasons": [
-          "注意股"
-        ]
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 781.57，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "1303.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 241.0,
-      "ma20": 260.475,
-      "stop": 229.3179,
-      "target": 298.1214,
-      "entryLow": 256.5679,
-      "entryHigh": 263.0798,
-      "bias": -7.4767,
-      "high20": 325.5,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 263.0798,
-      "gapPct": 9.161742738589208,
-      "roomRR": 7.233288535451679,
-      "plan": null,
-      "text": "收盤 241 低於進場區下緣 256.57，等收盤站回 256.57 以上再看訊號。目前另外還卡：日線空頭、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（260.48）之下，還沒破失效價 229.32（距離 4.8%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "2408.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 308.0,
-      "ma20": 345.425,
-      "stop": 309.5964,
-      "target": 373.6857,
-      "entryLow": 340.2436,
-      "entryHigh": 348.8793,
-      "bias": -10.8345,
-      "high20": 462.5,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 39（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 348.8793,
-      "gapPct": 13.272499999999997,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 309.6，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 39（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 309.6，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "6770.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 50.5,
-      "ma20": 54.17,
-      "stop": 49.2671,
-      "target": 59.4886,
-      "entryLow": 53.3575,
-      "entryHigh": 54.7117,
-      "bias": -6.775,
-      "high20": 66.3,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 42（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 54.7117,
-      "gapPct": 8.339999999999993,
-      "roomRR": 12.815313488522984,
-      "plan": null,
-      "text": "收盤 50.5 低於進場區下緣 53.36，等收盤站回 53.36 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 42（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（54.17）之下，還沒破失效價 49.27（距離 2.4%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "3481.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 32.55,
-      "ma20": 36.47,
-      "stop": 33.0329,
-      "target": 38.8514,
-      "entryLow": 35.9229,
-      "entryHigh": 36.8347,
-      "bias": -10.7486,
-      "high20": 45.35,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 38（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 36.8347,
-      "gapPct": 13.163440860215058,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 33.03，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 38（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 33.03，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "3406.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 708.0,
-      "ma20": 837.95,
-      "stop": 731.5786,
-      "target": 903.0143,
-      "entryLow": 825.3808,
-      "entryHigh": 846.3295,
-      "bias": -15.5081,
-      "high20": 1085.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 38（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 846.3295,
-      "gapPct": 19.53806497175141,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 731.58，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 38（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 3,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 731.58，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "2439.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 62.0,
-      "ma20": 66.495,
-      "stop": 62.9979,
-      "target": 68.4114,
-      "entryLow": 65.4976,
-      "entryHigh": 67.16,
-      "bias": -6.7599,
-      "high20": 75.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 37（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 67.16,
-      "gapPct": 8.322580645161292,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 63，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 37（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 3,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 63，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "2327.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 344.0,
-      "ma20": 379.9,
-      "stop": 343.0,
-      "target": 411.65,
-      "entryLow": 374.2015,
-      "entryHigh": 383.699,
-      "bias": -9.4499,
-      "high20": 512.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 39（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 383.699,
-      "gapPct": 11.540406976744189,
-      "roomRR": 168.0,
-      "plan": null,
-      "text": "收盤 344 低於進場區下緣 374.2，等收盤站回 374.2 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 39（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（379.9）之下，還沒破失效價 343（距離 0.3%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "4919.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 88.0,
-      "ma20": 96.085,
-      "stop": 85.6364,
-      "target": 107.1557,
-      "entryLow": 94.6437,
-      "entryHigh": 97.0459,
-      "bias": -8.4144,
-      "high20": 123.5,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -1538,17 +773,13 @@
         {
           "key": "rsi",
           "text": "RSI 41（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
         }
       ],
-      "buyBelow": 97.0459,
-      "gapPct": 10.279431818181827,
-      "roomRR": 15.019461837874395,
+      "buyBelow": 316.5088,
+      "gapPct": 10.281811846689903,
+      "roomRR": 13.396674584323069,
       "plan": null,
-      "text": "收盤 88 低於進場區下緣 94.64，等收盤站回 94.64 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）、大盤空頭。",
+      "text": "收盤 287 低於進場區下緣 308.67，等收盤站回 308.67 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -1559,20 +790,154 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（96.08）之下，還沒破失效價 85.64（距離 2.7%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（313.38）之下，還沒破失效價 276.48（距離 3.7%）。收盤跌破失效價就是出場優先。"
       }
     },
-    "1569.TWO": {
+    "4958.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 74.3,
-      "ma20": 83.35,
-      "stop": 74.0586,
-      "target": 91.3343,
-      "entryLow": 82.0998,
-      "entryHigh": 84.1835,
-      "bias": -10.8578,
-      "high20": 109.0,
+      "date": "2026-11-30",
+      "close": 381.0,
+      "ma20": 385.625,
+      "stop": 343.025,
+      "target": 459.1,
+      "entryLow": 379.8406,
+      "entryHigh": 389.4812,
+      "bias": -1.1994,
+      "high20": 483.0,
+      "rr": 2.0566,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 389.4812,
+      "gapPct": 2.226036745406823,
+      "roomRR": 2.6859776168531915,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（385.62）之下，還沒破失效價 343.02（距離 10.0%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "6213.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 447.0,
+      "ma20": 477.85,
+      "stop": 419.0929,
+      "target": 554.7214,
+      "entryLow": 470.6823,
+      "entryHigh": 482.6285,
+      "bias": -6.456,
+      "high20": 662.0,
+      "rr": 3.86,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 43（要 45–60）"
+        }
+      ],
+      "buyBelow": 482.6285,
+      "gapPct": 7.970581655480968,
+      "roomRR": 7.704132640080836,
+      "plan": null,
+      "text": "收盤 447 低於進場區下緣 470.68，等收盤站回 470.68 以上再看訊號。目前另外還卡：日線空頭、RSI 43（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（477.85）之下，還沒破失效價 419.09（距離 6.2%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "2383.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 3965.0,
+      "ma20": 3796.25,
+      "stop": 3347.1071,
+      "target": 4788.4286,
+      "entryLow": 3739.3063,
+      "entryHigh": 3834.2125,
+      "bias": 4.4452,
+      "high20": 4780.0,
+      "rr": 1.3326,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 1.33（要 ≥1.5）"
+        }
+      ],
+      "buyBelow": 3834.2125,
+      "gapPct": -3.2985498108448863,
+      "roomRR": 1.3189988103116255,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 3,347.11（距離 15.6%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "6274.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 800.0,
+      "ma20": 866.5,
+      "stop": 764.7571,
+      "target": 986.5286,
+      "entryLow": 853.5025,
+      "entryHigh": 875.165,
+      "bias": -7.6746,
+      "high20": 1205.0,
       "rr": null,
       "code": "avoid",
       "signal": false,
@@ -1582,21 +947,431 @@
           "text": "價格低於進場區"
         },
         {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
           "key": "rr",
           "text": "報酬風險比算不出來"
         },
         {
           "key": "rsi",
-          "text": "RSI 45（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 39（要 45–60）"
         }
       ],
-      "buyBelow": 84.1835,
-      "gapPct": 13.302153432032293,
-      "roomRR": 143.7448218724117,
+      "buyBelow": 875.165,
+      "gapPct": 9.395624999999995,
+      "roomRR": 11.491676337645325,
+      "plan": null,
+      "text": "列入注意股（2026-11-27），不碰。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 3,
+        "max": 10,
+        "reasons": [
+          "注意股"
+        ]
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（866.5）之下，還沒破失效價 764.76（距離 4.4%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "1303.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 259.0,
+      "ma20": 258.375,
+      "stop": 227.8607,
+      "target": 314.9429,
+      "entryLow": 254.4994,
+      "entryHigh": 260.9588,
+      "bias": 0.2419,
+      "high20": 325.5,
+      "rr": 1.7965,
+      "code": "signal_unproven",
+      "signal": true,
+      "blockers": [],
+      "buyBelow": 260.9588,
+      "gapPct": 0.7562934362934426,
+      "roomRR": 2.1355650255464966,
+      "plan": {
+        "entry": "下一個交易日開盤",
+        "openLow": 227.8607,
+        "openHigh": 314.9429,
+        "stop": 227.8607,
+        "target": 314.9429,
+        "maxHoldDays": 20,
+        "riskPerShare": 31.13929999999999
+      },
+      "text": "規則訊號成立，但回測證據沒過。照規則的做法是：下一個交易日開盤買；開盤價要在 227.86～314.94 之間，否則不買。停損 227.86、目標 314.94，最多抱 20 個交易日。",
+      "notes": [
+        "台股回測：期望值區間下緣 −0.45R，沒有大於 0、只勝過 38.7% 的隨機進場（要 95%）",
+        "大盤盤整時，這條規則在台股的期望值是 +0.13R（84 筆）"
+      ],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 227.86（距離 12.0%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "2408.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 338.5,
+      "ma20": 339.525,
+      "stop": 303.825,
+      "target": 403.95,
+      "entryLow": 334.4321,
+      "entryHigh": 342.9202,
+      "bias": -0.3019,
+      "high20": 442.5,
+      "rr": 1.8875,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 342.9202,
+      "gapPct": 1.3058197932053206,
+      "roomRR": 2.9992790194664734,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（339.52）之下，還沒破失效價 303.82（距離 10.2%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "6770.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 53.7,
+      "ma20": 53.59,
+      "stop": 48.8157,
+      "target": 62.4529,
+      "entryLow": 52.7862,
+      "entryHigh": 54.1259,
+      "bias": 0.2053,
+      "high20": 64.6,
+      "rr": 1.792,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 54.1259,
+      "gapPct": 0.7931098696461802,
+      "roomRR": 2.231640153143743,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 48.82（距離 9.1%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "3481.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 35.45,
+      "ma20": 36.015,
+      "stop": 32.5736,
+      "target": 41.7593,
+      "entryLow": 35.4748,
+      "entryHigh": 36.3751,
+      "bias": -1.5688,
+      "high20": 44.4,
+      "rr": 2.1934,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 36.3751,
+      "gapPct": 2.609590973201703,
+      "roomRR": 3.111528299262962,
+      "plan": null,
+      "text": "收盤 35.45 低於進場區下緣 35.47，等收盤站回 35.47 以上再看訊號。目前另外還卡：日線空頭、週線空頭。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（36.02）之下，還沒破失效價 32.57（距離 8.1%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "3406.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 778.0,
+      "ma20": 825.1,
+      "stop": 719.9286,
+      "target": 970.8143,
+      "entryLow": 812.7235,
+      "entryHigh": 833.351,
+      "bias": -5.7084,
+      "high20": 1085.0,
+      "rr": 3.3203,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 44（要 45–60）"
+        }
+      ],
+      "buyBelow": 833.351,
+      "gapPct": 7.1145244215938375,
+      "roomRR": 5.286595466959636,
+      "plan": null,
+      "text": "收盤 778 低於進場區下緣 812.72，等收盤站回 812.72 以上再看訊號。目前另外還卡：日線空頭、RSI 44（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 3,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（825.1）之下，還沒破失效價 719.93（距離 7.5%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "2439.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 62.7,
+      "ma20": 65.94,
+      "stop": 62.5286,
+      "target": 68.9543,
+      "entryLow": 64.9509,
+      "entryHigh": 66.5994,
+      "bias": -4.9136,
+      "high20": 73.4,
+      "rr": null,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比算不出來"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 39（要 45–60）"
+        }
+      ],
+      "buyBelow": 66.5994,
+      "gapPct": 6.2191387559808575,
+      "roomRR": 62.427071178527754,
+      "plan": null,
+      "text": "收盤 62.7 低於進場區下緣 64.95，等收盤站回 64.95 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 39（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 3,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（65.94）之下，還沒破失效價 62.53（距離 0.3%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "2327.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 373.0,
+      "ma20": 373.625,
+      "stop": 336.6821,
+      "target": 440.7286,
+      "entryLow": 368.0206,
+      "entryHigh": 377.3612,
+      "bias": -0.1673,
+      "high20": 491.0,
+      "rr": 1.8649,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 44（要 45–60）"
+        }
+      ],
+      "buyBelow": 377.3612,
+      "gapPct": 1.169222520107227,
+      "roomRR": 3.249086538593916,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（373.62）之下，還沒破失效價 336.68（距離 9.7%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "4919.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 92.1,
+      "ma20": 94.74,
+      "stop": 84.6429,
+      "target": 110.6114,
+      "entryLow": 93.3189,
+      "entryHigh": 95.6874,
+      "bias": -2.7866,
+      "high20": 115.5,
+      "rr": 2.4824,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 44（要 45–60）"
+        }
+      ],
+      "buyBelow": 95.6874,
+      "gapPct": 3.895114006514655,
+      "roomRR": 3.1379490686728104,
+      "plan": null,
+      "text": "收盤 92.1 低於進場區下緣 93.32，等收盤站回 93.32 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（94.74）之下，還沒破失效價 84.64（距離 8.1%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "1569.TWO": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 81.7,
+      "ma20": 83.01,
+      "stop": 73.8214,
+      "target": 98.5457,
+      "entryLow": 81.7649,
+      "entryHigh": 83.8401,
+      "bias": -1.5781,
+      "high20": 109.0,
+      "rr": 2.1382,
+      "code": "avoid",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        }
+      ],
+      "buyBelow": 83.8401,
+      "gapPct": 2.6194614443084463,
+      "roomRR": 3.4650826288934553,
       "plan": null,
       "text": "處置股 2026-11-24～2026-11-30，不碰。",
       "notes": [],
@@ -1611,19 +1386,19 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（83.35）之下，還沒破失效價 74.06（距離 0.3%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（83.01）之下，還沒破失效價 73.82（距離 9.6%）。收盤跌破失效價就是出場優先。"
       }
     },
     "2221.TWO": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 113.0,
-      "ma20": 137.35,
-      "stop": 119.3929,
-      "target": 145.9214,
-      "entryLow": 135.2897,
-      "entryHigh": 138.7235,
-      "bias": -17.7284,
+      "date": "2026-11-30",
+      "close": 121.0,
+      "ma20": 136.475,
+      "stop": 118.9464,
+      "target": 153.1357,
+      "entryLow": 134.4279,
+      "entryHigh": 137.8398,
+      "bias": -11.3391,
       "high20": 181.0,
       "rr": null,
       "code": "avoid",
@@ -1631,32 +1406,20 @@
       "blockers": [
         {
           "key": "zone",
-          "text": "收盤已跌破失效價"
+          "text": "價格低於進場區"
         },
         {
           "key": "rr",
           "text": "報酬風險比算不出來"
         },
         {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
           "key": "rsi",
-          "text": "RSI 39（要 45–60）"
-        },
-        {
-          "key": "macd",
-          "text": "MACD 轉弱"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 43（要 45–60）"
         }
       ],
-      "buyBelow": 138.7235,
-      "gapPct": 22.76415929203539,
-      "roomRR": null,
+      "buyBelow": 137.8398,
+      "gapPct": 13.917190082644627,
+      "roomRR": 29.216984807167858,
       "plan": null,
       "text": "列入注意股（2026-11-27），不碰。",
       "notes": [],
@@ -1670,22 +1433,22 @@
         ]
       },
       "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 119.39，規則上這個部位已經失效，出場優先。"
+        "code": "watch",
+        "text": "收盤在 SMA20（136.47）之下，還沒破失效價 118.95（距離 1.7%）。收盤跌破失效價就是出場優先。"
       }
     },
     "2313.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 184.5,
-      "ma20": 178.25,
-      "stop": 157.3786,
-      "target": 222.7643,
-      "entryLow": 175.5762,
-      "entryHigh": 180.0325,
-      "bias": 3.5063,
+      "date": "2026-11-30",
+      "close": 202.5,
+      "ma20": 178.125,
+      "stop": 156.9536,
+      "target": 241.3143,
+      "entryLow": 175.4531,
+      "entryHigh": 179.9062,
+      "bias": 13.6842,
       "high20": 215.5,
-      "rr": 1.4109,
+      "rr": 0.8522,
       "code": "trend",
       "signal": false,
       "blockers": [
@@ -1699,44 +1462,44 @@
         },
         {
           "key": "rr",
-          "text": "報酬風險比 1.41（要 ≥1.5）"
+          "text": "報酬風險比 0.85（要 ≥1.5）"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "distance",
+          "text": "離進場區 1.3 倍 ATR（上限 1.0）"
         }
       ],
-      "buyBelow": 180.0325,
-      "gapPct": -2.4214092140921406,
-      "roomRR": 1.14300884172646,
+      "buyBelow": 179.9062,
+      "gapPct": -11.15743209876543,
+      "roomRR": 0.28542321676356414,
       "plan": null,
-      "text": "週線空頭、大盤空頭，不進場。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
       "hold": {
         "code": "keep",
-        "text": "續抱。失效價 157.38（距離 14.7%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "text": "續抱。失效價 156.95（距離 22.5%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "3491.TWO": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 1480.0,
-      "ma20": 1328.5,
-      "stop": 1148.5,
-      "target": 1810.0,
-      "entryLow": 1308.5725,
-      "entryHigh": 1341.785,
-      "bias": 11.4038,
-      "high20": 1585.0,
-      "rr": 0.9955,
-      "code": "trend",
+      "date": "2026-11-30",
+      "close": 1625.0,
+      "ma20": 1344.75,
+      "stop": 1162.1786,
+      "target": 1959.7143,
+      "entryLow": 1324.5787,
+      "entryHigh": 1358.1975,
+      "bias": 20.8403,
+      "high20": 1625.0,
+      "rr": 0.7232,
+      "code": "no_chase",
       "signal": false,
       "blockers": [
         {
@@ -1745,18 +1508,22 @@
         },
         {
           "key": "rr",
-          "text": "報酬風險比 1.00（要 ≥1.5）"
+          "text": "報酬風險比 0.72（要 ≥1.5）"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rsi",
+          "text": "RSI 61（要 45–60）"
+        },
+        {
+          "key": "distance",
+          "text": "離進場區 1.8 倍 ATR（上限 1.0）"
         }
       ],
-      "buyBelow": 1341.785,
-      "gapPct": -9.338851351351341,
-      "roomRR": 0.3167420814479638,
+      "buyBelow": 1358.1975,
+      "gapPct": -16.418615384615386,
+      "roomRR": 0.0,
       "plan": null,
-      "text": "大盤空頭，不進場。",
+      "text": "過熱，乖離 +20.8%，不追。收盤回到 1,358.2 以下（還差 −16.4%）才會進入進場區。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -1768,23 +1535,23 @@
         ]
       },
       "hold": {
-        "code": "keep",
-        "text": "續抱。失效價 1,148.5（距離 22.4%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "code": "hot",
+        "text": "過熱（乖離 +20.8%），不加碼。出場參考：收盤跌破 SMA20（1,344.75），目前在它上方 20.8%。失效價 1,162.18。"
       }
     },
     "6285.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 201.0,
-      "ma20": 189.375,
-      "stop": 168.4607,
-      "target": 239.3429,
-      "entryLow": 186.5344,
-      "entryHigh": 191.2688,
-      "bias": 6.1386,
-      "high20": 223.0,
-      "rr": 1.1784,
-      "code": "trend",
+      "date": "2026-11-30",
+      "close": 216.0,
+      "ma20": 189.2,
+      "stop": 168.1143,
+      "target": 254.6571,
+      "entryLow": 186.362,
+      "entryHigh": 191.092,
+      "bias": 14.1649,
+      "high20": 221.0,
+      "rr": 0.8073,
+      "code": "no_chase",
       "signal": false,
       "blockers": [
         {
@@ -1792,23 +1559,19 @@
           "text": "價格高於進場區"
         },
         {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
           "key": "rr",
-          "text": "報酬風險比 1.18（要 ≥1.5）"
+          "text": "報酬風險比 0.81（要 ≥1.5）"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "distance",
+          "text": "離進場區 1.4 倍 ATR（上限 1.0）"
         }
       ],
-      "buyBelow": 191.2688,
-      "gapPct": -4.841393034825869,
-      "roomRR": 0.6761055093379391,
+      "buyBelow": 191.092,
+      "gapPct": -11.531481481481476,
+      "roomRR": 0.10441530561315797,
       "plan": null,
-      "text": "週線空頭、大盤空頭，不進場。",
+      "text": "乖離 +14.2%，不追。收盤回到 191.09 以下（還差 −11.5%）才會進入進場區。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -1819,100 +1582,88 @@
       },
       "hold": {
         "code": "keep",
-        "text": "續抱。失效價 168.46（距離 16.2%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "text": "續抱。失效價 168.11（距離 22.2%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "6271.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 185.5,
-      "ma20": 191.625,
-      "stop": 170.7107,
-      "target": 223.8429,
-      "entryLow": 188.7506,
-      "entryHigh": 193.5412,
-      "bias": -3.1963,
+      "date": "2026-11-30",
+      "close": 204.0,
+      "ma20": 191.0,
+      "stop": 170.0857,
+      "target": 242.3429,
+      "entryLow": 188.135,
+      "entryHigh": 192.91,
+      "bias": 6.8063,
       "high20": 232.0,
-      "rr": 2.5926,
-      "code": "below",
+      "rr": 1.1306,
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
+          "text": "價格高於進場區"
         },
         {
           "key": "weekly",
           "text": "週線空頭"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.13（要 ≥1.5）"
         }
       ],
-      "buyBelow": 193.5412,
-      "gapPct": 4.334878706199463,
-      "roomRR": 3.1441650382371042,
+      "buyBelow": 192.91,
+      "gapPct": -5.436274509803917,
+      "roomRR": 0.8256104357159075,
       "plan": null,
-      "text": "收盤 185.5 低於進場區下緣 188.75，等收盤站回 188.75 以上再看訊號。目前另外還卡：日線空頭、週線空頭、大盤空頭。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（191.62）之下，還沒破失效價 170.71（距離 8.0%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 170.09（距離 16.6%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "2367.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 34.1,
-      "ma20": 35.66,
-      "stop": 31.6614,
-      "target": 41.4307,
-      "entryLow": 35.1251,
-      "entryHigh": 36.0166,
-      "bias": -4.3746,
+      "date": "2026-11-30",
+      "close": 37.5,
+      "ma20": 35.46,
+      "stop": 31.4357,
+      "target": 44.8779,
+      "entryLow": 34.9281,
+      "entryHigh": 35.8146,
+      "bias": 5.753,
       "high20": 42.5,
-      "rr": 3.0062,
-      "code": "below",
+      "rr": 1.2166,
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
+          "text": "價格高於進場區"
         },
         {
           "key": "weekly",
           "text": "週線空頭"
         },
         {
-          "key": "rsi",
-          "text": "RSI 44（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.22（要 ≥1.5）"
         }
       ],
-      "buyBelow": 36.0166,
-      "gapPct": 5.620527859237523,
-      "roomRR": 3.4445993602886884,
+      "buyBelow": 35.8146,
+      "gapPct": -4.494399999999999,
+      "roomRR": 0.8244974687927709,
       "plan": null,
-      "text": "收盤 34.1 低於進場區下緣 35.13，等收盤站回 35.13 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）、大盤空頭。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -1922,23 +1673,23 @@
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（35.66）之下，還沒破失效價 31.66（距離 7.2%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 31.44（距離 16.2%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "2355.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 59.2,
-      "ma20": 54.6475,
-      "stop": 48.0432,
-      "target": 71.3079,
-      "entryLow": 53.8278,
-      "entryHigh": 55.194,
-      "bias": 8.3307,
+      "date": "2026-11-30",
+      "close": 65.1,
+      "ma20": 55.3425,
+      "stop": 48.5925,
+      "target": 77.475,
+      "entryLow": 54.5124,
+      "entryHigh": 55.8959,
+      "bias": 17.6311,
       "high20": 66.7,
-      "rr": 1.0852,
-      "code": "trend",
+      "rr": 0.7497,
+      "code": "no_chase",
       "signal": false,
       "blockers": [
         {
@@ -1947,72 +1698,66 @@
         },
         {
           "key": "rr",
-          "text": "報酬風險比 1.09（要 ≥1.5）"
+          "text": "報酬風險比 0.75（要 ≥1.5）"
         },
         {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rsi",
+          "text": "RSI 62（要 45–60）"
+        },
+        {
+          "key": "distance",
+          "text": "離進場區 1.6 倍 ATR（上限 1.0）"
         }
       ],
-      "buyBelow": 55.194,
-      "gapPct": -6.766891891891891,
-      "roomRR": 0.6722357665280365,
+      "buyBelow": 55.8959,
+      "gapPct": -14.138402457757293,
+      "roomRR": 0.09692563986066995,
       "plan": null,
-      "text": "大盤空頭，不進場。",
+      "text": "過熱，乖離 +17.6%，不追。收盤回到 55.9 以下（還差 −14.1%）才會進入進場區。",
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 3,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "風險中"
+        ]
       },
       "hold": {
-        "code": "keep",
-        "text": "續抱。失效價 48.04（距離 18.8%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "code": "hot",
+        "text": "過熱（乖離 +17.6%），不加碼。出場參考：收盤跌破 SMA20（55.34），目前在它上方 17.6%。失效價 48.59。"
       }
     },
     "2049.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 274.0,
-      "ma20": 285.75,
-      "stop": 261.15,
-      "target": 319.1,
-      "entryLow": 281.4638,
-      "entryHigh": 288.6075,
-      "bias": -4.112,
+      "date": "2026-11-30",
+      "close": 301.0,
+      "ma20": 284.725,
+      "stop": 259.3964,
+      "target": 347.4357,
+      "entryLow": 280.4541,
+      "entryHigh": 287.5723,
+      "bias": 5.716,
       "high20": 328.0,
-      "rr": 3.5097,
-      "code": "below",
+      "rr": 1.1161,
+      "code": "pullback",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
+          "text": "價格高於進場區"
         },
         {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 44（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rr",
+          "text": "報酬風險比 1.12（要 ≥1.5）"
         }
       ],
-      "buyBelow": 288.6075,
-      "gapPct": 5.331204379562049,
-      "roomRR": 4.202334630350187,
+      "buyBelow": 287.5723,
+      "gapPct": -4.461029900332236,
+      "roomRR": 0.6489822996086881,
       "plan": null,
-      "text": "收盤 274 低於進場區下緣 281.46，等收盤站回 281.46 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）、大盤空頭。",
+      "text": "等收盤回到 287.57 以下（還差 −4.5%）再看訊號。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2022,21 +1767,21 @@
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（285.75）之下，還沒破失效價 261.15（距離 4.7%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 259.4（距離 13.8%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "2233.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 90.4,
-      "ma20": 106.955,
-      "stop": 98.7521,
-      "target": 105.4386,
-      "entryLow": 105.3507,
-      "entryHigh": 108.0245,
-      "bias": -15.4785,
-      "high20": 141.5,
+      "date": "2026-11-30",
+      "close": 93.9,
+      "ma20": 104.65,
+      "stop": 96.9786,
+      "target": 107.9643,
+      "entryLow": 103.0802,
+      "entryHigh": 105.6965,
+      "bias": -10.2723,
+      "high20": 138.5,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -2063,18 +1808,14 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 29（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 33（要 45–60）"
         }
       ],
-      "buyBelow": 108.0245,
-      "gapPct": 19.49612831858407,
+      "buyBelow": 105.6965,
+      "gapPct": 12.562832800851954,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 98.75，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 29（要 45–60）、大盤空頭。",
+      "text": "收盤已跌破失效價 96.98，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 33（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2085,203 +1826,21 @@
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 98.75，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 96.98，規則上這個部位已經失效，出場優先。"
       }
     },
     "1536.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 31.8,
-      "ma20": 35.68,
-      "stop": 33.3143,
-      "target": 36.1371,
-      "entryLow": 35.1448,
-      "entryHigh": 36.0368,
-      "bias": -10.8744,
-      "high20": 43.05,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 34（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 36.0368,
-      "gapPct": 13.323270440251566,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 33.31，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 34（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 33.31，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "2464.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 135.0,
-      "ma20": 144.45,
-      "stop": 129.2786,
-      "target": 162.8143,
-      "entryLow": 142.2832,
-      "entryHigh": 145.8945,
-      "bias": -6.5421,
-      "high20": 171.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 43（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 145.8945,
-      "gapPct": 8.07,
-      "roomRR": 6.292166253015009,
-      "plan": null,
-      "text": "收盤 135 低於進場區下緣 142.28，等收盤站回 142.28 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 43（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（144.45）之下，還沒破失效價 129.28（距離 4.2%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "1597.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 96.5,
-      "ma20": 106.835,
-      "stop": 97.0636,
-      "target": 114.4143,
-      "entryLow": 105.2325,
-      "entryHigh": 107.9033,
-      "bias": -9.6738,
-      "high20": 140.5,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 40（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 107.9033,
-      "gapPct": 11.816891191709855,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 97.06，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 40（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 97.06，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "4583.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 341.0,
-      "ma20": 342.675,
-      "stop": 316.4464,
-      "target": 389.0857,
-      "entryLow": 337.5349,
-      "entryHigh": 346.1018,
-      "bias": -0.4888,
-      "high20": 388.0,
-      "rr": 1.9584,
+      "date": "2026-11-30",
+      "close": 34.95,
+      "ma20": 35.2975,
+      "stop": 32.7904,
+      "target": 39.5464,
+      "entryLow": 34.768,
+      "entryHigh": 35.6505,
+      "bias": -0.9845,
+      "high20": 42.25,
+      "rr": 2.1283,
       "code": "trend",
       "signal": false,
       "blockers": [
@@ -2292,17 +1851,97 @@
         {
           "key": "weekly",
           "text": "週線空頭"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
         }
       ],
-      "buyBelow": 346.1018,
-      "gapPct": 1.4961290322580645,
-      "roomRR": 1.9141795907728385,
+      "buyBelow": 35.6505,
+      "gapPct": 2.0042918454935554,
+      "roomRR": 3.3802556028894153,
       "plan": null,
-      "text": "日線空頭、週線空頭、大盤空頭，不進場。",
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（35.3）之下，還沒破失效價 32.79（距離 6.2%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "2464.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 148.5,
+      "ma20": 143.7,
+      "stop": 128.5714,
+      "target": 176.2357,
+      "entryLow": 141.5445,
+      "entryHigh": 145.137,
+      "bias": 3.3403,
+      "high20": 171.0,
+      "rr": 1.3918,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 1.39（要 ≥1.5）"
+        }
+      ],
+      "buyBelow": 145.137,
+      "gapPct": -2.2646464646464692,
+      "roomRR": 1.1290306393825964,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 128.57（距離 13.4%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "1597.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 106.0,
+      "ma20": 105.435,
+      "stop": 95.4921,
+      "target": 124.2286,
+      "entryLow": 103.8535,
+      "entryHigh": 106.4893,
+      "bias": 0.5359,
+      "high20": 132.5,
+      "rr": 1.7348,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 106.4893,
+      "gapPct": 0.46160377358490656,
+      "roomRR": 2.5219120851930437,
+      "plan": null,
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2312,55 +1951,81 @@
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（342.68）之下，還沒破失效價 316.45（距離 7.2%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 95.49（距離 9.9%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "4583.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 371.0,
+      "ma20": 342.1,
+      "stop": 314.9714,
+      "target": 420.7357,
+      "entryLow": 336.9685,
+      "entryHigh": 345.521,
+      "bias": 8.4478,
+      "high20": 382.5,
+      "rr": 0.8877,
+      "code": "no_chase",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 0.89（要 ≥1.5）"
+        },
+        {
+          "key": "distance",
+          "text": "離進場區 1.1 倍 ATR（上限 1.0）"
+        }
+      ],
+      "buyBelow": 345.521,
+      "gapPct": -6.867654986522909,
+      "roomRR": 0.2052523175663858,
+      "plan": null,
+      "text": "乖離 +8.4%，不追。收盤回到 345.52 以下（還差 −6.9%）才會進入進場區。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 314.97（距離 15.1%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "4540.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 43.75,
-      "ma20": 48.12,
-      "stop": 43.7357,
-      "target": 51.7879,
-      "entryLow": 47.3982,
-      "entryHigh": 48.6012,
-      "bias": -9.0815,
-      "high20": 59.4,
-      "rr": null,
-      "code": "below",
+      "date": "2026-11-30",
+      "close": 48.1,
+      "ma20": 47.7,
+      "stop": 43.1829,
+      "target": 56.3814,
+      "entryLow": 46.9845,
+      "entryHigh": 48.177,
+      "bias": 0.8386,
+      "high20": 56.2,
+      "rr": 1.6842,
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
           "key": "weekly",
           "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 41（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
         }
       ],
-      "buyBelow": 48.6012,
-      "gapPct": 11.088457142857134,
-      "roomRR": 1094.405594405698,
+      "buyBelow": 48.177,
+      "gapPct": 0.1600831600831576,
+      "roomRR": 1.6473124402595012,
       "plan": null,
-      "text": "收盤 43.75 低於進場區下緣 47.4，等收盤站回 47.4 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）、大盤空頭。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2370,86 +2035,28 @@
         "reasons": []
       },
       "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（48.12）之下，還沒破失效價 43.74（距離 0.0%）。收盤跌破失效價就是出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 43.18（距離 10.2%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "4576.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 174.0,
-      "ma20": 180.675,
-      "stop": 162.2464,
-      "target": 207.7857,
-      "entryLow": 177.9649,
-      "entryHigh": 182.4818,
-      "bias": -3.6945,
+      "date": "2026-11-30",
+      "close": 191.0,
+      "ma20": 179.95,
+      "stop": 161.3071,
+      "target": 225.1786,
+      "entryLow": 177.2507,
+      "entryHigh": 181.7495,
+      "bias": 6.1406,
       "high20": 214.5,
-      "rr": 2.8745,
-      "code": "below",
+      "rr": 1.1511,
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
           "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 45（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 182.4818,
-      "gapPct": 4.874597701149419,
-      "roomRR": 3.4457527906343572,
-      "plan": null,
-      "text": "收盤 174 低於進場區下緣 177.96，等收盤站回 177.96 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 45（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（180.68）之下，還沒破失效價 162.25（距離 6.8%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "1504.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 57.9,
-      "ma20": 60.84,
-      "stop": 56.4686,
-      "target": 65.9143,
-      "entryLow": 59.9274,
-      "entryHigh": 61.4484,
-      "bias": -4.8323,
-      "high20": 71.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
+          "text": "價格高於進場區"
         },
         {
           "key": "weekly",
@@ -2457,196 +2064,14 @@
         },
         {
           "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 43（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "報酬風險比 1.15（要 ≥1.5）"
         }
       ],
-      "buyBelow": 61.4484,
-      "gapPct": 6.128497409326417,
-      "roomRR": 9.151879279027549,
+      "buyBelow": 181.7495,
+      "gapPct": -4.843193717277483,
+      "roomRR": 0.7914349895092764,
       "plan": null,
-      "text": "收盤 57.9 低於進場區下緣 59.93，等收盤站回 59.93 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 43（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（60.84）之下，還沒破失效價 56.47（距離 2.5%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "1590.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 985.0,
-      "ma20": 1028.35,
-      "stop": 951.8929,
-      "target": 1125.1714,
-      "entryLow": 1012.9247,
-      "entryHigh": 1038.6335,
-      "bias": -4.2155,
-      "high20": 1140.0,
-      "rr": 4.2339,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 40（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 1038.6335,
-      "gapPct": 5.445025380710655,
-      "roomRR": 4.681775208339005,
-      "plan": null,
-      "text": "收盤 985 低於進場區下緣 1,012.92，等收盤站回 1,012.92 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 40（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（1,028.35）之下，還沒破失效價 951.89（距離 3.4%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "3019.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 111.5,
-      "ma20": 121.35,
-      "stop": 110.2929,
-      "target": 131.7714,
-      "entryLow": 119.5297,
-      "entryHigh": 122.5635,
-      "bias": -8.117,
-      "high20": 142.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 41（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 122.5635,
-      "gapPct": 9.922421524663672,
-      "roomRR": 25.26716924861244,
-      "plan": null,
-      "text": "收盤 111.5 低於進場區下緣 119.53，等收盤站回 119.53 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（121.35）之下，還沒破失效價 110.29（距離 1.1%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "2359.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 75.1,
-      "ma20": 89.75,
-      "stop": 82.6271,
-      "target": 88.1586,
-      "entryLow": 88.4037,
-      "entryHigh": 90.6475,
-      "bias": -16.3231,
-      "high20": 115.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 32（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 90.6475,
-      "gapPct": 20.70239680426098,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 82.63，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 32（要 45–60）、大盤空頭。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2656,47 +2081,89 @@
         "reasons": []
       },
       "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 82.63，規則上這個部位已經失效，出場優先。"
+        "code": "keep",
+        "text": "續抱。失效價 161.31（距離 15.5%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
-    "3023.TW": {
+    "1504.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 267.5,
-      "ma20": 262.225,
-      "stop": 246.2821,
-      "target": 296.7286,
-      "entryLow": 258.2916,
-      "entryHigh": 264.8473,
-      "bias": 2.0116,
-      "high20": 303.0,
-      "rr": 1.3775,
+      "date": "2026-11-30",
+      "close": 59.9,
+      "ma20": 60.37,
+      "stop": 55.9643,
+      "target": 67.9771,
+      "entryLow": 59.4645,
+      "entryHigh": 60.9737,
+      "bias": -0.7785,
+      "high20": 68.9,
+      "rr": 2.0523,
       "code": "trend",
       "signal": false,
       "blockers": [
         {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 60.9737,
+      "gapPct": 1.792487479131899,
+      "roomRR": 2.2867596615595738,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（60.37）之下，還沒破失效價 55.96（距離 6.6%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "1590.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 1005.0,
+      "ma20": 1024.1,
+      "stop": 950.3,
+      "target": 1140.3,
+      "entryLow": 1008.7385,
+      "entryHigh": 1034.341,
+      "bias": -1.8651,
+      "high20": 1110.0,
+      "rr": 2.4735,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
           "key": "zone",
-          "text": "價格高於進場區"
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
         },
         {
           "key": "weekly",
           "text": "週線空頭"
         },
         {
-          "key": "rr",
-          "text": "報酬風險比 1.38（要 ≥1.5）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "key": "rsi",
+          "text": "RSI 44（要 45–60）"
         }
       ],
-      "buyBelow": 264.8473,
-      "gapPct": -0.9916635514018668,
-      "roomRR": 1.673115624072129,
+      "buyBelow": 1034.341,
+      "gapPct": 2.9195024875621867,
+      "roomRR": 1.9195612431444224,
       "plan": null,
-      "text": "週線空頭、大盤空頭，不進場。",
+      "text": "收盤 1,005 低於進場區下緣 1,008.74，等收盤站回 1,008.74 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2706,51 +2173,35 @@
         "reasons": []
       },
       "hold": {
-        "code": "keep",
-        "text": "續抱。失效價 246.28（距離 7.9%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "code": "watch",
+        "text": "收盤在 SMA20（1,024.1）之下，還沒破失效價 950.3（距離 5.4%）。收盤跌破失效價就是出場優先。"
       }
     },
-    "3665.TW": {
+    "3019.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 1680.0,
-      "ma20": 1520.0,
-      "stop": 1355.0,
-      "target": 1982.5,
-      "entryLow": 1497.2,
-      "entryHigh": 1535.2,
-      "bias": 10.5263,
-      "high20": 1790.0,
-      "rr": 0.9308,
+      "date": "2026-11-30",
+      "close": 122.5,
+      "ma20": 121.3,
+      "stop": 109.9429,
+      "target": 143.3214,
+      "entryLow": 119.4805,
+      "entryHigh": 122.513,
+      "bias": 0.9893,
+      "high20": 142.0,
+      "rr": 1.6581,
       "code": "trend",
       "signal": false,
       "blockers": [
         {
-          "key": "zone",
-          "text": "價格高於進場區"
-        },
-        {
           "key": "weekly",
           "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比 0.93（要 ≥1.5）"
-        },
-        {
-          "key": "distance",
-          "text": "離進場區 1.1 倍 ATR（上限 1.0）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
         }
       ],
-      "buyBelow": 1535.2,
-      "gapPct": -8.619047619047615,
-      "roomRR": 0.3384615384615385,
+      "buyBelow": 122.513,
+      "gapPct": 0.010612244897956202,
+      "roomRR": 1.5529063239123677,
       "plan": null,
-      "text": "週線空頭、大盤空頭，不進場。",
+      "text": "週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -2761,206 +2212,20 @@
       },
       "hold": {
         "code": "keep",
-        "text": "續抱。失效價 1,355（距離 19.3%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+        "text": "續抱。失效價 109.94（距離 10.3%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
-    "4585.TW": {
+    "2359.TW": {
       "market": "TW",
-      "date": "2026-11-27",
-      "close": 188.5,
-      "ma20": 204.55,
-      "stop": 190.0214,
-      "target": 215.1357,
-      "entryLow": 201.4818,
-      "entryHigh": 206.5955,
-      "bias": -7.8465,
-      "high20": 249.0,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 36（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 206.5955,
-      "gapPct": 9.599734748010613,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 190.02，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 36（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 190.02，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "6215.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 64.6,
-      "ma20": 72.04,
-      "stop": 65.8171,
-      "target": 76.0086,
-      "entryLow": 70.9594,
-      "entryHigh": 72.7604,
-      "bias": -10.3276,
-      "high20": 89.2,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 37（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 72.7604,
-      "gapPct": 12.632198142414875,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 65.82，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 37（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 65.82，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "8374.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 51.6,
-      "ma20": 58.7525,
-      "stop": 54.1625,
-      "target": 60.015,
-      "entryLow": 57.8712,
-      "entryHigh": 59.34,
-      "bias": -12.174,
-      "high20": 71.3,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 34（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 59.34,
-      "gapPct": 15.000000000000014,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 54.16，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 34（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 2,
-        "max": 10,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 54.16，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "2317.TW": {
-      "market": "TW",
-      "date": "2026-11-27",
-      "close": 219.0,
-      "ma20": 228.15,
-      "stop": 213.8786,
-      "target": 245.1643,
-      "entryLow": 224.7278,
-      "entryHigh": 230.4315,
-      "bias": -4.0105,
-      "high20": 252.0,
+      "date": "2026-11-30",
+      "close": 82.6,
+      "ma20": 88.18,
+      "stop": 80.9543,
+      "target": 95.8471,
+      "entryLow": 86.8573,
+      "entryHigh": 89.0618,
+      "bias": -6.328,
+      "high20": 113.5,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -2983,18 +2248,152 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 44（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
+          "text": "RSI 41（要 45–60）"
         }
       ],
-      "buyBelow": 230.4315,
-      "gapPct": 5.2198630136986335,
-      "roomRR": 6.443550591635107,
+      "buyBelow": 89.0618,
+      "gapPct": 7.823002421307512,
+      "roomRR": 18.7762046545544,
       "plan": null,
-      "text": "收盤 219 低於進場區下緣 224.73，等收盤站回 224.73 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）、大盤空頭。",
+      "text": "收盤 82.6 低於進場區下緣 86.86，等收盤站回 86.86 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 3,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（88.18）之下，還沒破失效價 80.95（距離 2.0%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "3023.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 270.5,
+      "ma20": 263.375,
+      "stop": 247.8179,
+      "target": 299.0214,
+      "entryLow": 259.4244,
+      "entryHigh": 266.0088,
+      "bias": 2.7053,
+      "high20": 303.0,
+      "rr": 1.2574,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 1.26（要 ≥1.5）"
+        }
+      ],
+      "buyBelow": 266.0088,
+      "gapPct": -1.6603327171903826,
+      "roomRR": 1.4328479285427722,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 247.82（距離 8.4%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "3665.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 1825.0,
+      "ma20": 1530.0,
+      "stop": 1363.2857,
+      "target": 2130.6429,
+      "entryLow": 1507.05,
+      "entryHigh": 1545.3,
+      "bias": 19.281,
+      "high20": 1830.0,
+      "rr": 0.662,
+      "code": "no_chase",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 0.66（要 ≥1.5）"
+        },
+        {
+          "key": "distance",
+          "text": "離進場區 2.0 倍 ATR（上限 1.0）"
+        }
+      ],
+      "buyBelow": 1545.3,
+      "gapPct": -15.326027397260278,
+      "roomRR": 0.010829207585729961,
+      "plan": null,
+      "text": "過熱，乖離 +19.3%，不追。收盤回到 1,545.3 以下（還差 −15.3%）才會進入進場區。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 3,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "hot",
+        "text": "過熱（乖離 +19.3%），不加碼。出場參考：收盤跌破 SMA20（1,530），目前在它上方 19.3%。失效價 1,363.29。"
+      }
+    },
+    "4585.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 200.0,
+      "ma20": 202.45,
+      "stop": 187.7929,
+      "target": 226.8714,
+      "entryLow": 199.4132,
+      "entryHigh": 204.4745,
+      "bias": -1.2102,
+      "high20": 245.0,
+      "rr": 2.2013,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 42（要 45–60）"
+        }
+      ],
+      "buyBelow": 204.4745,
+      "gapPct": 2.237250000000013,
+      "roomRR": 3.6863792383121305,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -3005,7 +2404,137 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（228.15）之下，還沒破失效價 213.88（距離 2.3%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（202.45）之下，還沒破失效價 187.79（距離 6.1%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "6215.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 70.4,
+      "ma20": 71.185,
+      "stop": 64.8936,
+      "target": 81.9343,
+      "entryLow": 70.1172,
+      "entryHigh": 71.8968,
+      "bias": -1.1028,
+      "high20": 87.0,
+      "rr": 2.0947,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 71.8968,
+      "gapPct": 2.126136363636344,
+      "roomRR": 3.0146738340839745,
+      "plan": null,
+      "text": "日線空頭、週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（71.19）之下，還沒破失效價 64.89（距離 7.8%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "8374.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 56.7,
+      "ma20": 58.1025,
+      "stop": 53.2982,
+      "target": 65.5079,
+      "entryLow": 57.231,
+      "entryHigh": 58.6835,
+      "bias": -2.4138,
+      "high20": 69.6,
+      "rr": 2.5892,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 44（要 45–60）"
+        }
+      ],
+      "buyBelow": 58.6835,
+      "gapPct": 3.4982363315696707,
+      "roomRR": 3.792110059380324,
+      "plan": null,
+      "text": "收盤 56.7 低於進場區下緣 57.23，等收盤站回 57.23 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 44（要 45–60）。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 2,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（58.1）之下，還沒破失效價 53.3（距離 6.0%）。收盤跌破失效價就是出場優先。"
+      }
+    },
+    "2317.TW": {
+      "market": "TW",
+      "date": "2026-11-30",
+      "close": 227.5,
+      "ma20": 226.975,
+      "stop": 212.7464,
+      "target": 253.5857,
+      "entryLow": 223.5704,
+      "entryHigh": 229.2448,
+      "bias": 0.2313,
+      "high20": 250.0,
+      "rr": 1.7681,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        }
+      ],
+      "buyBelow": 229.2448,
+      "gapPct": 0.7669450549450563,
+      "roomRR": 1.5250515128511002,
+      "plan": null,
+      "text": "週線空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 10,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 212.75（距離 6.5%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
       }
     },
     "TSM": {
@@ -3224,7 +2753,7 @@
       "plan": null,
       "text": "收盤 312.34 低於進場區下緣 320.48，等收盤站回 320.48 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 45（要 45–60）、大盤空頭。",
       "notes": [
-        "財報 2026-12-09，還有 8 個交易日（Yahoo，已確認）"
+        "財報 2026-12-09，還有 7 個交易日（Yahoo，已確認）"
       ],
       "mismatch": null,
       "risk": {
@@ -3235,7 +2764,7 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（325.36）之下，還沒破失效價 298.41（距離 4.5%）。收盤跌破失效價就是出場優先。財報 2026-12-09，還有 8 個交易日（Yahoo，已確認）。"
+        "text": "收盤在 SMA20（325.36）之下，還沒破失效價 298.41（距離 4.5%）。收盤跌破失效價就是出場優先。財報 2026-12-09，還有 7 個交易日（Yahoo，已確認）。"
       }
     },
     "MSFT": {
@@ -3664,15 +3193,15 @@
     },
     "BTC-USD": {
       "market": "CRYPTO",
-      "date": "2026-11-28",
-      "close": 59321.4219,
-      "ma20": 64382.3199,
-      "stop": 60700.8522,
-      "target": 66070.7794,
-      "entryLow": 63416.5851,
-      "entryHigh": 65026.1431,
-      "bias": -7.8607,
-      "high20": 75505.3359,
+      "date": "2026-11-29",
+      "close": 59959.4844,
+      "ma20": 63619.1367,
+      "stop": 60058.9369,
+      "target": 66486.5173,
+      "entryLow": 62664.8497,
+      "entryHigh": 64255.3281,
+      "bias": -5.7524,
+      "high20": 75320.9062,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -3695,18 +3224,18 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 26（要 45–60）"
+          "text": "RSI 29（要 45–60）"
         },
         {
           "key": "regime",
           "text": "大盤空頭"
         }
       ],
-      "buyBelow": 65026.1431,
-      "gapPct": 9.61662923322477,
+      "buyBelow": 64255.3281,
+      "gapPct": 7.16457745257062,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 60,700.85，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 26（要 45–60）、大盤空頭。",
+      "text": "收盤已跌破失效價 60,058.94，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 29（要 45–60）、大盤空頭。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -3717,20 +3246,20 @@
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 60,700.85，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 60,058.94，規則上這個部位已經失效，出場優先。"
       }
     },
     "ETH-USD": {
       "market": "CRYPTO",
-      "date": "2026-11-28",
-      "close": 1645.991,
-      "ma20": 1802.6805,
-      "stop": 1680.8531,
-      "target": 1869.3412,
-      "entryLow": 1775.6403,
-      "entryHigh": 1820.7073,
-      "bias": -8.692,
-      "high20": 2157.2268,
+      "date": "2026-11-29",
+      "close": 1654.6525,
+      "ma20": 1778.8382,
+      "stop": 1661.9279,
+      "target": 1868.9881,
+      "entryLow": 1752.1556,
+      "entryHigh": 1796.6266,
+      "bias": -6.9813,
+      "high20": 2133.8511,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -3753,18 +3282,18 @@
         },
         {
           "key": "rsi",
-          "text": "RSI 27（要 45–60）"
+          "text": "RSI 29（要 45–60）"
         },
         {
           "key": "regime",
           "text": "大盤空頭"
         }
       ],
-      "buyBelow": 1820.7073,
-      "gapPct": 10.614657066776179,
+      "buyBelow": 1796.6266,
+      "gapPct": 8.58029707143948,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 1,680.85，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 27（要 45–60）、大盤空頭。",
+      "text": "收盤已跌破失效價 1,661.93，不進場。目前另外還卡：日線空頭、收盤不在失效價和目標價之間、RSI 29（要 45–60）、大盤空頭。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -3775,21 +3304,21 @@
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 1,680.85，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 1,661.93，規則上這個部位已經失效，出場優先。"
       }
     },
     "SOL-USD": {
       "market": "CRYPTO",
-      "date": "2026-11-28",
-      "close": 70.4583,
-      "ma20": 74.1779,
-      "stop": 69.2168,
-      "target": 79.5536,
-      "entryLow": 73.0652,
-      "entryHigh": 74.9197,
-      "bias": -5.0145,
-      "high20": 88.2285,
-      "rr": null,
+      "date": "2026-11-29",
+      "close": 71.3433,
+      "ma20": 73.4176,
+      "stop": 68.6437,
+      "target": 80.0955,
+      "entryLow": 72.3163,
+      "entryHigh": 74.1517,
+      "bias": -2.8253,
+      "high20": 86.6618,
+      "rr": 3.242,
       "code": "below",
       "signal": false,
       "blockers": [
@@ -3802,23 +3331,19 @@
           "text": "日線空頭"
         },
         {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
           "key": "rsi",
-          "text": "RSI 33（要 45–60）"
+          "text": "RSI 35（要 45–60）"
         },
         {
           "key": "regime",
           "text": "大盤空頭"
         }
       ],
-      "buyBelow": 74.9197,
-      "gapPct": 6.33197224457589,
-      "roomRR": 14.313491743858378,
+      "buyBelow": 74.1517,
+      "gapPct": 3.9364593451662655,
+      "roomRR": 5.674359164320633,
       "plan": null,
-      "text": "收盤 70.46 低於進場區下緣 73.07，等收盤站回 73.07 以上再看訊號。目前另外還卡：日線空頭、RSI 33（要 45–60）、大盤空頭。",
+      "text": "收盤 71.34 低於進場區下緣 72.32，等收盤站回 72.32 以上再看訊號。目前另外還卡：日線空頭、RSI 35（要 45–60）、大盤空頭。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -3829,7 +3354,7 @@
       },
       "hold": {
         "code": "watch",
-        "text": "收盤在 SMA20（74.18）之下，還沒破失效價 69.22（距離 1.8%）。收盤跌破失效價就是出場優先。"
+        "text": "收盤在 SMA20（73.42）之下，還沒破失效價 68.64（距離 3.8%）。收盤跌破失效價就是出場優先。"
       }
     }
   }
