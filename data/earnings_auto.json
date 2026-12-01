@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-30T19:28:26.787310+00:00",
+  "updatedAt": "2026-12-01T09:55:21.103459+00:00",
   "note": "scripts/risk.py 自動抓到的美股財報日。要指定日期請改 data/events.json 的 earnings，那邊永遠優先。",
   "symbols": {
     "AMD": {
       "date": "2027-02-02",
       "dateEnd": null,
-      "estimated": false,
+      "estimated": true,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/AMD/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "ASTS": {
-      "date": "2026-11-09",
+      "date": "2027-03-01",
       "dateEnd": null,
       "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/ASTS/",
-      "fetchedAt": "2026-11-09"
+      "fetchedAt": "2026-12-01"
     },
     "AVGO": {
       "date": "2026-12-09",
@@ -24,15 +24,15 @@
       "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/AVGO/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "ECHO": {
-      "date": "2026-11-06",
+      "date": "2027-03-01",
       "dateEnd": null,
       "estimated": true,
-      "provider": "Nasdaq",
-      "source": "https://www.nasdaq.com/market-activity/stocks/echo/earnings",
-      "fetchedAt": "2026-11-05"
+      "provider": "Yahoo",
+      "source": "https://finance.yahoo.com/quote/ECHO/",
+      "fetchedAt": "2026-12-01"
     },
     "META": {
       "date": "2027-01-27",
@@ -40,15 +40,15 @@
       "estimated": true,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/META/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "MSFT": {
       "date": "2027-01-27",
       "dateEnd": null,
-      "estimated": true,
+      "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/MSFT/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "MU": {
       "date": "2026-12-17",
@@ -56,23 +56,23 @@
       "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/MU/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "NVDA": {
-      "date": "2026-11-17",
+      "date": "2027-02-24",
       "dateEnd": null,
       "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/NVDA/",
-      "fetchedAt": "2026-11-17"
+      "fetchedAt": "2026-12-01"
     },
     "RKLB": {
-      "date": "2026-11-09",
+      "date": "2027-02-25",
       "dateEnd": null,
-      "estimated": false,
+      "estimated": true,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/RKLB/",
-      "fetchedAt": "2026-11-09"
+      "fetchedAt": "2026-12-01"
     },
     "SPCX": {
       "date": "2027-02-09",
@@ -80,23 +80,23 @@
       "estimated": true,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/SPCX/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "TSLA": {
       "date": "2027-01-27",
       "dateEnd": null,
-      "estimated": true,
+      "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/TSLA/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     },
     "TSM": {
       "date": "2027-01-14",
       "dateEnd": null,
-      "estimated": true,
+      "estimated": false,
       "provider": "Yahoo",
       "source": "https://finance.yahoo.com/quote/TSM/",
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-01"
     }
   }
 }
