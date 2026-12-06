@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:19:25.244455+00:00",
+ "generatedAt": "2026-12-06T08:03:56.760911+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -740,7 +740,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 51,
+   "seconds": 39,
    "session": "2026-12-04"
   },
   "US": {
@@ -1466,7 +1466,7 @@
     }
    ],
    "universe": "Nasdaq 全市場名單，市值前 300 名",
-   "seconds": 25,
+   "seconds": 15,
    "session": "2026-12-04"
   },
   "CRYPTO": {
@@ -1483,12 +1483,155 @@
     "EURSAFO-USD：HTTPError",
     "TAO-USD：HTTPError"
    ],
-   "candidates": 0,
+   "candidates": 2,
    "signals": 0,
-   "picks": [],
+   "picks": [
+    {
+     "code": "ZEC-USD",
+     "name": "Zcash",
+     "market": "CRYPTO",
+     "date": "2026-12-05",
+     "close": 826.8801,
+     "pct": -9.3029,
+     "entryLow": 802.7353,
+     "entryHigh": 823.1093,
+     "stop": 692.2562,
+     "target1": 1051.8366,
+     "rr": 1.671,
+     "rsi": 45.9782,
+     "volRatio": 1.7306,
+     "bias": 1.4627,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 8,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.5%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.67 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.73 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "HBAR-USD",
+     "name": "Hedera",
+     "market": "CRYPTO",
+     "date": "2026-12-05",
+     "close": 0.0534,
+     "pct": 21.4175,
+     "entryLow": 0.0516,
+     "entryHigh": 0.0529,
+     "stop": 0.0473,
+     "target1": 0.0627,
+     "rr": 1.5258,
+     "rsi": 45.7048,
+     "volRatio": 3.2836,
+     "bias": 1.9581,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 2.0%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.53 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 3.28 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    }
+   ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 8,
-   "session": null
+   "seconds": 6,
+   "session": "2026-12-05"
   }
  }
 }
