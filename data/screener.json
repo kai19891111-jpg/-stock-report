@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:55:41.061153+00:00",
+ "generatedAt": "2026-12-08T11:13:18.240780+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -25,7 +25,7 @@
    "failedSample": [
     "7856.TWO：只有 63 根日 K"
    ],
-   "candidates": 17,
+   "candidates": 15,
    "signals": 0,
    "picks": [
     {
@@ -384,77 +384,6 @@
      "watched": false
     },
     {
-     "code": "6829.TWO",
-     "name": "千附精密",
-     "market": "TW",
-     "date": "2026-12-08",
-     "close": 160.5,
-     "pct": -2.7273,
-     "entryLow": 156.5165,
-     "entryHigh": 160.489,
-     "stop": 144.0286,
-     "target1": 187.7643,
-     "rr": 1.6552,
-     "rsi": 46.9485,
-     "volRatio": 1.5417,
-     "bias": 1.0069,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.0%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.66 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 47（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": false,
-       "t": "日線盤整、週線空頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.54 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
      "code": "1216.TW",
      "name": "統一",
      "market": "TW",
@@ -738,10 +667,81 @@
      ],
      "watched": true,
      "group": "TW|AI伺服器／散熱"
+    },
+    {
+     "code": "2455.TW",
+     "name": "全新",
+     "market": "TW",
+     "date": "2026-12-08",
+     "close": 332.5,
+     "pct": 6.0606,
+     "entryLow": 320.3466,
+     "entryHigh": 328.4773,
+     "stop": 286.3107,
+     "target1": 403.8429,
+     "rr": 1.5446,
+     "rsi": 46.4128,
+     "volRatio": 1.8049,
+     "bias": 2.2369,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 2.2%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.54 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.80 ≥ 1.2"
+      }
+     ],
+     "watched": false
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 39,
+   "seconds": 43,
    "session": "2026-12-08"
   },
   "US": {
@@ -1467,7 +1467,7 @@
     }
    ],
    "universe": "Nasdaq 全市場名單，市值前 300 名",
-   "seconds": 17,
+   "seconds": 22,
    "session": "2026-12-07"
   },
   "CRYPTO": {
@@ -1487,7 +1487,7 @@
    "signals": 0,
    "picks": [],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 6,
+   "seconds": 7,
    "session": null
   }
  }
