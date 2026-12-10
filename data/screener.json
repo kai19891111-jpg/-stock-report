@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:49:33.981270+00:00",
+ "generatedAt": "2026-12-10T23:05:41.489827+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -25,7 +25,7 @@
    "failedSample": [
     "7856.TWO：只有 65 根日 K"
    ],
-   "candidates": 12,
+   "candidates": 11,
    "signals": 0,
    "picks": [
     {
@@ -41,7 +41,7 @@
      "target1": 220.3,
      "rr": 1.7183,
      "rsi": 46.3054,
-     "volRatio": 1.352,
+     "volRatio": 1.3418,
      "bias": 0.7253,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
@@ -94,7 +94,7 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 1.35 ≥ 1.2"
+       "t": "量比 1.34 ≥ 1.2"
       }
      ],
      "watched": false
@@ -112,7 +112,7 @@
      "target1": 61.4486,
      "rr": 1.786,
      "rsi": 47.5965,
-     "volRatio": 0.6726,
+     "volRatio": 0.6703,
      "bias": 0.1048,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
@@ -171,77 +171,6 @@
      "watched": false
     },
     {
-     "code": "6112.TW",
-     "name": "邁達特",
-     "market": "TW",
-     "date": "2026-12-10",
-     "close": 48.15,
-     "pct": 1.6895,
-     "entryLow": 47.0338,
-     "entryHigh": 48.2275,
-     "stop": 42.8257,
-     "target1": 57.1779,
-     "rr": 1.6956,
-     "rsi": 49.6452,
-     "volRatio": 0.3172,
-     "bias": 0.8377,
-     "zone": "IN_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.8%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.70 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 50（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.32 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
      "code": "1802.TW",
      "name": "台玻",
      "market": "TW",
@@ -254,7 +183,7 @@
      "target1": 77.6429,
      "rr": 1.6702,
      "rsi": 50.9785,
-     "volRatio": 1.1992,
+     "volRatio": 1.1957,
      "bias": 1.0876,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "多頭",
@@ -325,7 +254,7 @@
      "target1": 117.06,
      "rr": 1.6519,
      "rsi": 46.7499,
-     "volRatio": 0.7662,
+     "volRatio": 0.7636,
      "bias": 1.2016,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
@@ -378,7 +307,7 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.77 ≥ 1.2"
+       "t": "量比 0.76 ≥ 1.2"
       }
      ],
      "watched": false
@@ -396,7 +325,7 @@
      "target1": 81.2571,
      "rr": 1.6307,
      "rsi": 50.7226,
-     "volRatio": 0.6137,
+     "volRatio": 0.6119,
      "bias": 1.4889,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
@@ -455,77 +384,6 @@
      "watched": false
     },
     {
-     "code": "4939.TWO",
-     "name": "亞電",
-     "market": "TW",
-     "date": "2026-12-10",
-     "close": 49.5,
-     "pct": 10.0,
-     "entryLow": 48.0852,
-     "entryHigh": 49.3057,
-     "stop": 44.3775,
-     "target1": 57.64,
-     "rr": 1.5891,
-     "rsi": 45.2827,
-     "volRatio": 1.7907,
-     "bias": 1.3981,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.4%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.59 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 45（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": false,
-       "t": "日線盤整、週線空頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.79 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
      "code": "5876.TW",
      "name": "上海商銀",
      "market": "TW",
@@ -538,7 +396,7 @@
      "target1": 57.1329,
      "rr": 1.5873,
      "rsi": 51.8514,
-     "volRatio": 0.409,
+     "volRatio": 0.4072,
      "bias": 0.8599,
      "zone": "IN_ZONE",
      "dailyTrend": "多頭",
@@ -609,7 +467,7 @@
      "target1": 575.5714,
      "rr": 1.5656,
      "rsi": 51.6898,
-     "volRatio": 0.8457,
+     "volRatio": 0.8124,
      "bias": 0.8084,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
@@ -662,7 +520,7 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.85 ≥ 1.2"
+       "t": "量比 0.81 ≥ 1.2"
       }
      ],
      "watched": false
@@ -680,7 +538,7 @@
      "target1": 270.4857,
      "rr": 1.4415,
      "rsi": 48.8366,
-     "volRatio": 1.2368,
+     "volRatio": 1.2235,
      "bias": 2.7597,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
@@ -733,256 +591,27 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 1.24 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    }
-   ],
-   "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 43,
-   "session": "2026-12-10"
-  },
-  "US": {
-   "scanned": 300,
-   "ok": 298,
-   "failed": 2,
-   "failedSample": [
-    "ANT：只有 14 根日 K",
-    "METAM：只有 31 根日 K"
-   ],
-   "candidates": 21,
-   "signals": 0,
-   "picks": [
-    {
-     "code": "SPG",
-     "name": "Simon Property Group Inc. Common Stock",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 231.85,
-     "pct": 0.368,
-     "entryLow": 227.7586,
-     "entryHigh": 233.5393,
-     "stop": 226.5907,
-     "target1": 240.3499,
-     "rr": 1.6162,
-     "rsi": 58.6357,
-     "volRatio": 1.6009,
-     "bias": 0.2694,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "多頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 8,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.3%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.62 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 59（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線多頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.60 ≥ 1.2"
+       "t": "量比 1.22 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "SOMN",
-     "name": "Southern Company (The) 2025 Series A Cor",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 48.85,
-     "pct": -1.0933,
-     "entryLow": 48.1138,
-     "entryHigh": 49.335,
-     "stop": 48.0047,
-     "target1": 50.3933,
-     "rr": 1.8257,
-     "rsi": 51.1787,
-     "volRatio": 0.1499,
-     "bias": 0.0072,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.0%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.83 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 51（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.15 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "EQIX",
-     "name": "Equinix Inc. Common Stock REIT",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 1015.58,
-     "pct": 2.2163,
-     "entryLow": 999.3928,
-     "entryHigh": 1024.7581,
-     "stop": 977.3871,
-     "target1": 1083.8256,
-     "rr": 1.7869,
-     "rsi": 51.3527,
-     "volRatio": 0.6551,
-     "bias": 0.0954,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.1%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.79 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 51（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.66 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "CVX",
-     "name": "Chevron Corporation Common Stock",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 212.37,
-     "pct": -0.0377,
-     "entryLow": 209.0461,
-     "entryHigh": 214.3518,
-     "stop": 207.7406,
-     "target1": 220.5996,
-     "rr": 1.7777,
-     "rsi": 47.4633,
-     "volRatio": 0.8087,
-     "bias": 0.0662,
-     "zone": "IN_ZONE",
+     "code": "6933.TW",
+     "name": "AMAX-KY",
+     "market": "TW",
+     "date": "2026-12-10",
+     "close": 269.0,
+     "pct": 7.8156,
+     "entryLow": 257.6021,
+     "entryHigh": 264.1402,
+     "stop": 235.0821,
+     "target1": 317.4786,
+     "rr": 1.4293,
+     "rsi": 46.5171,
+     "volRatio": 1.6091,
+     "bias": 2.8582,
+     "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "盤整",
      "regime": "BEAR",
@@ -993,7 +622,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.1%）"
+       "t": "收在 SMA20 之上（乖離 2.9%）"
       },
       {
        "k": "bias",
@@ -1007,8 +636,8 @@
       },
       {
        "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.78 ≥ 1.5"
+       "ok": false,
+       "t": "報酬風險比 1.43 ≥ 1.5"
       },
       {
        "k": "rsi",
@@ -1032,27 +661,186 @@
       },
       {
        "k": "vol",
-       "ok": false,
-       "t": "量比 0.81 ≥ 1.2"
+       "ok": true,
+       "t": "量比 1.61 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "MRK",
-     "name": "Merck & Company Inc. Common Stock (new)",
+     "code": "2355.TW",
+     "name": "敬鵬",
+     "market": "TW",
+     "date": "2026-12-10",
+     "close": 66.3,
+     "pct": 1.2214,
+     "entryLow": 61.7226,
+     "entryHigh": 63.2891,
+     "stop": 55.1582,
+     "target1": 80.0579,
+     "rr": 1.2348,
+     "rsi": 55.7656,
+     "volRatio": 1.5873,
+     "bias": 5.8049,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 5.8%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 1.23 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 56（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.59 ≥ 1.2"
+      }
+     ],
+     "watched": true,
+     "group": "TW|低軌衛星"
+    }
+   ],
+   "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
+   "seconds": 64,
+   "session": "2026-12-10"
+  },
+  "US": {
+   "scanned": 300,
+   "ok": 298,
+   "failed": 2,
+   "failedSample": [
+    "ANT：只有 15 根日 K",
+    "METAM：只有 32 根日 K"
+   ],
+   "candidates": 17,
+   "signals": 0,
+   "picks": [
+    {
+     "code": "GSK",
+     "name": "GSK plc American Depositary Shares (Each",
      "market": "US",
-     "date": "2026-12-09",
-     "close": 141.91,
-     "pct": -1.3486,
-     "entryLow": 139.6129,
-     "entryHigh": 143.1564,
-     "stop": 136.8147,
-     "target1": 150.9379,
-     "rr": 1.7718,
-     "rsi": 48.1943,
-     "volRatio": 0.6763,
-     "bias": 0.1206,
+     "date": "2026-12-10",
+     "close": 50.49,
+     "pct": -1.7131,
+     "entryLow": 49.5524,
+     "entryHigh": 50.8101,
+     "stop": 48.9086,
+     "target1": 53.0538,
+     "rr": 1.6212,
+     "rsi": 50.174,
+     "volRatio": 1.5798,
+     "bias": 0.3638,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 8,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.62 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 50（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.58 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "CRWD",
+     "name": "CrowdStrike Holdings Inc. Class A Common",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 234.57,
+     "pct": -4.7895,
+     "entryLow": 230.7638,
+     "entryHigh": 236.6208,
+     "stop": 213.0312,
+     "target1": 273.5224,
+     "rr": 1.8085,
+     "rsi": 48.3372,
+     "volRatio": 0.6959,
+     "bias": 0.1246,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "盤整",
@@ -1079,7 +867,7 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.77 ≥ 1.5"
+       "t": "報酬風險比 1.81 ≥ 1.5"
       },
       {
        "k": "rsi",
@@ -1104,28 +892,28 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.68 ≥ 1.2"
+       "t": "量比 0.70 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "AAPL",
-     "name": "Apple Inc. Common Stock",
+     "code": "ANET",
+     "name": "Arista Networks Inc. Common Stock",
      "market": "US",
-     "date": "2026-12-09",
-     "close": 352.27,
-     "pct": -0.5028,
-     "entryLow": 346.6018,
-     "entryHigh": 355.3988,
-     "stop": 342.8303,
-     "target1": 368.8611,
-     "rr": 1.7576,
-     "rsi": 53.3375,
-     "volRatio": 0.7658,
-     "bias": 0.1108,
+     "date": "2026-12-10",
+     "close": 188.07,
+     "pct": -3.5538,
+     "entryLow": 184.9786,
+     "entryHigh": 189.6735,
+     "stop": 172.8414,
+     "target1": 215.4859,
+     "rr": 1.8003,
+     "rsi": 50.2193,
+     "volRatio": 0.8065,
+     "bias": 0.1462,
      "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
+     "dailyTrend": "盤整",
      "weeklyTrend": "多頭",
      "regime": "BEAR",
      "entrySignal": false,
@@ -1150,159 +938,17 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.76 ≥ 1.5"
+       "t": "報酬風險比 1.80 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 53（45–60）"
+       "t": "RSI 50（45–60）"
       },
       {
        "k": "trend",
        "ok": true,
-       "t": "日線多頭、週線多頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.77 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "CTAS",
-     "name": "Cintas Corporation Common Stock",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 224.02,
-     "pct": 1.0237,
-     "entryLow": 220.3573,
-     "entryHigh": 225.9501,
-     "stop": 217.5699,
-     "target1": 235.2824,
-     "rr": 1.7461,
-     "rsi": 53.6591,
-     "volRatio": 0.9144,
-     "bias": 0.1372,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "多頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.1%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.75 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 54（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線多頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.91 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "BTI",
-     "name": "British American Tobacco  Industries p.l",
-     "market": "US",
-     "date": "2026-12-09",
-     "close": 59.91,
-     "pct": -0.3161,
-     "entryLow": 58.9276,
-     "entryHigh": 60.4233,
-     "stop": 58.4467,
-     "target1": 62.4369,
-     "rr": 1.7268,
-     "rsi": 50.7819,
-     "volRatio": 0.9993,
-     "bias": 0.1421,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "多頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.1%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.73 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 51（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線多頭（不能是空頭）"
+       "t": "日線盤整、週線多頭（不能是空頭）"
       },
       {
        "k": "macd",
@@ -1317,26 +963,26 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 1.00 ≥ 1.2"
+       "t": "量比 0.81 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "PSX",
-     "name": "Phillips 66 Common Stock",
+     "code": "NEM",
+     "name": "Newmont Corporation",
      "market": "US",
-     "date": "2026-12-09",
-     "close": 249.67,
-     "pct": 1.036,
-     "entryLow": 245.4034,
-     "entryHigh": 251.6319,
-     "stop": 241.1074,
-     "target1": 264.3974,
-     "rr": 1.72,
-     "rsi": 46.6318,
-     "volRatio": 0.7292,
-     "bias": 0.2125,
+     "date": "2026-12-10",
+     "close": 107.53,
+     "pct": -6.1529,
+     "entryLow": 105.7146,
+     "entryHigh": 108.3977,
+     "stop": 101.7856,
+     "target1": 117.6846,
+     "rr": 1.7677,
+     "rsi": 46.9508,
+     "volRatio": 0.9787,
+     "bias": 0.1915,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "盤整",
@@ -1363,7 +1009,7 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.72 ≥ 1.5"
+       "t": "報酬風險比 1.77 ≥ 1.5"
       },
       {
        "k": "rsi",
@@ -1388,26 +1034,311 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.73 ≥ 1.2"
+       "t": "量比 0.98 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "TMO",
-     "name": "Thermo Fisher Scientific Inc Common Stoc",
+     "code": "ACN",
+     "name": "Accenture plc Class A Ordinary Shares (I",
      "market": "US",
-     "date": "2026-12-09",
-     "close": 696.4,
-     "pct": -2.4855,
-     "entryLow": 683.9082,
-     "entryHigh": 701.2662,
-     "stop": 671.2161,
-     "target1": 738.7626,
-     "rr": 1.6821,
-     "rsi": 51.1393,
-     "volRatio": 0.9446,
-     "bias": 0.2991,
+     "date": "2026-12-10",
+     "close": 240.05,
+     "pct": -1.4977,
+     "entryLow": 235.5637,
+     "entryHigh": 241.5425,
+     "stop": 226.035,
+     "target1": 264.096,
+     "rr": 1.7157,
+     "rsi": 49.8233,
+     "volRatio": 0.7872,
+     "bias": 0.3759,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.72 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 50（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.79 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "HON",
+     "name": "Honeywell International Inc. Common Stoc",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 227.16,
+     "pct": -3.6764,
+     "entryLow": 223.0872,
+     "entryHigh": 228.7493,
+     "stop": 218.3241,
+     "target1": 242.1208,
+     "rr": 1.6932,
+     "rsi": 50.7836,
+     "volRatio": 0.9777,
+     "bias": 0.2983,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.3%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.69 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 51（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.98 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "HWM",
+     "name": "Howmet Aerospace Inc. Common Stock",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 222.01,
+     "pct": -4.7862,
+     "entryLow": 217.8436,
+     "entryHigh": 223.3726,
+     "stop": 212.017,
+     "target1": 238.774,
+     "rr": 1.6776,
+     "rsi": 50.6941,
+     "volRatio": 0.9459,
+     "bias": 0.3839,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.68 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 51（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.95 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "MU",
+     "name": "Micron Technology Inc. Common Stock",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 709.77,
+     "pct": -3.9657,
+     "entryLow": 689.793,
+     "entryHigh": 707.3005,
+     "stop": 617.423,
+     "target1": 861.7067,
+     "rr": 1.6453,
+     "rsi": 47.4537,
+     "volRatio": 1.2395,
+     "bias": 1.3526,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.65 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 47（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.24 ≥ 1.2"
+      }
+     ],
+     "watched": true,
+     "group": "US|AI雲端／記憶體"
+    },
+    {
+     "code": "AZN",
+     "name": "AstraZeneca PLC Ordinary Shares",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 183.92,
+     "pct": -2.409,
+     "entryLow": 180.5998,
+     "entryHigh": 185.1835,
+     "stop": 179.0324,
+     "target1": 191.8357,
+     "rr": 1.6195,
+     "rsi": 52.5823,
+     "volRatio": 1.0761,
+     "bias": 0.3109,
      "zone": "IN_ZONE",
      "dailyTrend": "多頭",
      "weeklyTrend": "多頭",
@@ -1434,12 +1365,83 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.68 ≥ 1.5"
+       "t": "報酬風險比 1.62 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 51（45–60）"
+       "t": "RSI 53（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸下（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 1.08 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "MO",
+     "name": "Altria Group Inc.",
+     "market": "US",
+     "date": "2026-12-10",
+     "close": 77.32,
+     "pct": -1.5784,
+     "entryLow": 75.8642,
+     "entryHigh": 77.7897,
+     "stop": 75.1048,
+     "target1": 80.8303,
+     "rr": 1.5846,
+     "rsi": 52.9568,
+     "volRatio": 0.8762,
+     "bias": 0.3902,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.58 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 53（45–60）"
       },
       {
        "k": "trend",
@@ -1459,15 +1461,15 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.94 ≥ 1.2"
+       "t": "量比 0.88 ≥ 1.2"
       }
      ],
      "watched": false
     }
    ],
    "universe": "Nasdaq 全市場名單，市值前 300 名",
-   "seconds": 19,
-   "session": "2026-12-09"
+   "seconds": 27,
+   "session": "2026-12-10"
   },
   "CRYPTO": {
    "scanned": 30,
@@ -1477,10 +1479,10 @@
     "FIGR_HELOC-USD：HTTPError",
     "CC-USD：HTTPError",
     "SUI-USD：HTTPError",
-    "RAIN-USD：HTTPError",
+    "USYC-USD：HTTPError",
     "UNI-USD：HTTPError",
     "EURSAFO-USD：HTTPError",
-    "USYC-USD：HTTPError",
+    "BTW-USD：HTTPError",
     "TAO-USD：HTTPError"
    ],
    "candidates": 1,
@@ -1559,7 +1561,7 @@
     }
    ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 6,
+   "seconds": 8,
    "session": "2026-12-09"
   }
  }
