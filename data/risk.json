@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:31:49.881808+00:00",
+  "generatedAt": "2026-12-10T10:47:46.827004+00:00",
   "today": {
     "TW": "2026-12-10",
     "US": "2026-12-10",
@@ -98,14 +98,6 @@
     },
     "sec_facts": {
       "ok": 11,
-      "fail": 0
-    },
-    "nasdaq_earnings": {
-      "ok": 1,
-      "fail": 0
-    },
-    "sec_submissions": {
-      "ok": 1,
       "fail": 0
     },
     "okx_funding": {
@@ -1289,15 +1281,19 @@
       "group": "TW|零組件／廠務"
     },
     "2221.TWO": {
-      "total": 1,
+      "total": 3,
       "max": 10,
       "scored": 5,
-      "score10": 1.0,
+      "score10": 3.0,
       "level": "low",
-      "flags": [],
+      "flags": [
+        "attention"
+      ],
       "gate": {
-        "block": false,
-        "reasons": []
+        "block": true,
+        "reasons": [
+          "注意股"
+        ]
       },
       "items": {
         "tech": {
@@ -1320,9 +1316,10 @@
           "date": "2026-10"
         },
         "chips": {
-          "score": 0,
-          "why": "近 5 日法人 +493 張、融資 -6 張",
-          "date": "2026-12-10"
+          "score": 2,
+          "why": "列入注意股（2026-12-10）",
+          "date": "2026-12-10",
+          "flag": "attention"
         },
         "policy": {
           "score": 1,
@@ -2625,12 +2622,12 @@
         },
         "earnings": {
           "score": 0,
-          "why": "財報約 2027-03-03（SEC 歷年發布日推估預估，公司尚未確認），還有 59 個交易日",
+          "why": "財報約 2027-03-03（Yahoo預估，公司尚未確認），還有 59 個交易日",
           "estimated": true,
           "date": "2027-03-03",
-          "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=8-K&CIK=0001730168",
+          "source": "https://finance.yahoo.com/quote/AVGO/",
           "days": 59,
-          "provider": "SEC 歷年發布日推估"
+          "provider": "Yahoo"
         },
         "fundamentals": {
           "score": 0,
@@ -3060,7 +3057,7 @@
         },
         "chips": {
           "score": 0,
-          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 +0.0014%、未平倉量 7 日 -24.5%",
+          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 +0.0015%、未平倉量 7 日 -24.6%",
           "date": "2026-12-10",
           "source": "https://alternative.me/crypto/fear-and-greed-index/",
           "label": "情緒／槓桿"
@@ -3105,7 +3102,7 @@
         },
         "chips": {
           "score": 0,
-          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 -0.0020%、未平倉量 7 日 -13.1%",
+          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 -0.0028%、未平倉量 7 日 -12.4%",
           "date": "2026-12-10",
           "source": "https://alternative.me/crypto/fear-and-greed-index/",
           "label": "情緒／槓桿"
@@ -3150,7 +3147,7 @@
         },
         "chips": {
           "score": 0,
-          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 +0.0100%、未平倉量 7 日 -25.4%",
+          "why": "恐懼與貪婪指數 5（極度恐懼）；資金費率 +0.0100%、未平倉量 7 日 -24.6%",
           "date": "2026-12-10",
           "source": "https://alternative.me/crypto/fear-and-greed-index/",
           "label": "情緒／槓桿"
