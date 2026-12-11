@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T23:02:37.437870+00:00",
+  "updated": "2026-12-11T10:53:52.221932+00:00",
   "source": "backtest.py",
   "isFinalClose": true,
   "meta": {
     "symbols": 62,
     "from": "2025-03-11",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "splitDate": "2026-06-03",
     "maxHoldDays": 20,
     "costs": {
@@ -50,48 +50,48 @@
     "CRYPTO": "BEAR"
   },
   "all": {
-    "sampleSize": 406,
+    "sampleSize": 405,
     "wins": 148,
-    "losses": 258,
-    "winRate": 0.3645,
-    "lossRate": 0.6355,
+    "losses": 257,
+    "winRate": 0.3654,
+    "lossRate": 0.6346,
     "avgWinR": 2.107,
-    "avgLossR": -1.2085,
-    "expectancyR": 0.0001,
-    "expLow": -0.1698,
-    "expHigh": 0.1823,
-    "profitFactor": 1.0001,
+    "avgLossR": -1.2087,
+    "expectancyR": 0.0029,
+    "expLow": -0.1561,
+    "expHigh": 0.1847,
+    "profitFactor": 1.0038,
     "maxDrawdownR": -38.1107,
-    "medianR": -1.0663,
-    "avgHoldingDays": 6.1084,
+    "medianR": -1.066,
+    "avgHoldingDays": 6.1185,
     "recent20WinRate": 0.1,
     "recent50WinRate": 0.4,
-    "ciLow": 0.3192,
-    "ciHigh": 0.4124,
+    "ciLow": 0.32,
+    "ciHigh": 0.4134,
     "maxSingleR": 15.4196,
-    "expectancyExMaxR": -0.038
+    "expectancyExMaxR": -0.0352
   },
   "insample": {
-    "sampleSize": 275,
+    "sampleSize": 274,
     "wins": 106,
-    "losses": 169,
-    "winRate": 0.3855,
-    "lossRate": 0.6145,
+    "losses": 168,
+    "winRate": 0.3869,
+    "lossRate": 0.6131,
     "avgWinR": 2.155,
-    "avgLossR": -1.2251,
-    "expectancyR": 0.0777,
-    "expLow": -0.1225,
-    "expHigh": 0.3094,
-    "profitFactor": 1.1033,
+    "avgLossR": -1.2256,
+    "expectancyR": 0.0822,
+    "expLow": -0.1344,
+    "expHigh": 0.313,
+    "profitFactor": 1.1094,
     "maxDrawdownR": -38.1107,
-    "medianR": -1.0447,
-    "avgHoldingDays": 6.0291,
+    "medianR": -1.0439,
+    "avgHoldingDays": 6.0438,
     "recent20WinRate": 0.65,
     "recent50WinRate": 0.5,
-    "ciLow": 0.3299,
-    "ciHigh": 0.4442,
+    "ciLow": 0.3311,
+    "ciHigh": 0.4457,
     "maxSingleR": 15.4196,
-    "expectancyExMaxR": 0.0217
+    "expectancyExMaxR": 0.026
   },
   "oos": {
     "sampleSize": 131,
@@ -139,16 +139,16 @@
   },
   "benchmark": {
     "draws": 300,
-    "trades": 406,
-    "meanR": 0.0151,
-    "p05": -0.1217,
-    "p95": 0.1415,
-    "actualR": 0.0001,
-    "beats": 0.4133,
+    "trades": 405,
+    "meanR": 0.0162,
+    "p05": -0.1245,
+    "p95": 0.1417,
+    "actualR": 0.0029,
+    "beats": 0.44,
     "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
   },
   "bySymbol": {
-    "totalR": 0.0439,
+    "totalR": 1.1863,
     "top": [
       {
         "symbol": "AMD",
@@ -186,26 +186,26 @@
   },
   "byRegime": {
     "BULL": {
-      "sampleSize": 300,
+      "sampleSize": 299,
       "wins": 106,
-      "losses": 194,
-      "winRate": 0.3533,
-      "lossRate": 0.6467,
+      "losses": 193,
+      "winRate": 0.3545,
+      "lossRate": 0.6455,
       "avgWinR": 2.1518,
-      "avgLossR": -1.2303,
-      "expectancyR": -0.0353,
+      "avgLossR": -1.2307,
+      "expectancyR": -0.0316,
       "expLow": null,
       "expHigh": null,
-      "profitFactor": 0.9557,
+      "profitFactor": 0.9603,
       "maxDrawdownR": -34.1084,
-      "medianR": -1.0804,
-      "avgHoldingDays": 5.98,
+      "medianR": -1.0802,
+      "avgHoldingDays": 5.9933,
       "recent20WinRate": 0.3,
       "recent50WinRate": 0.36,
-      "ciLow": 0.3014,
-      "ciHigh": 0.409,
+      "ciLow": 0.3025,
+      "ciHigh": 0.4103,
       "maxSingleR": 15.4196,
-      "expectancyExMaxR": -0.087
+      "expectancyExMaxR": -0.0834
     },
     "NEUTRAL": {
       "sampleSize": 106,
@@ -252,26 +252,26 @@
   },
   "byMarket": {
     "TW": {
-      "sampleSize": 316,
+      "sampleSize": 315,
       "wins": 115,
-      "losses": 201,
-      "winRate": 0.3639,
-      "lossRate": 0.6361,
+      "losses": 200,
+      "winRate": 0.3651,
+      "lossRate": 0.6349,
       "avgWinR": 1.9985,
-      "avgLossR": -1.2253,
-      "expectancyR": -0.0521,
+      "avgLossR": -1.2257,
+      "expectancyR": -0.0486,
       "expLow": null,
       "expHigh": null,
-      "profitFactor": 0.9332,
+      "profitFactor": 0.9375,
       "maxDrawdownR": -39.0962,
-      "medianR": -1.0994,
-      "avgHoldingDays": 6.0759,
+      "medianR": -1.099,
+      "avgHoldingDays": 6.0889,
       "recent20WinRate": 0.1,
       "recent50WinRate": 0.32,
-      "ciLow": 0.3128,
-      "ciHigh": 0.4183,
+      "ciLow": 0.3138,
+      "ciHigh": 0.4196,
       "maxSingleR": 5.3943,
-      "expectancyExMaxR": -0.0694
+      "expectancyExMaxR": -0.0659
     },
     "US": {
       "sampleSize": 90,
@@ -321,48 +321,48 @@
   "byMarketDetail": {
     "TW": {
       "all": {
-        "sampleSize": 316,
+        "sampleSize": 315,
         "wins": 115,
-        "losses": 201,
-        "winRate": 0.3639,
-        "lossRate": 0.6361,
+        "losses": 200,
+        "winRate": 0.3651,
+        "lossRate": 0.6349,
         "avgWinR": 1.9985,
-        "avgLossR": -1.2253,
-        "expectancyR": -0.0521,
-        "expLow": -0.241,
-        "expHigh": 0.1328,
-        "profitFactor": 0.9332,
+        "avgLossR": -1.2257,
+        "expectancyR": -0.0486,
+        "expLow": -0.2377,
+        "expHigh": 0.1367,
+        "profitFactor": 0.9375,
         "maxDrawdownR": -39.0962,
-        "medianR": -1.0994,
-        "avgHoldingDays": 6.0759,
+        "medianR": -1.099,
+        "avgHoldingDays": 6.0889,
         "recent20WinRate": 0.1,
         "recent50WinRate": 0.32,
-        "ciLow": 0.3128,
-        "ciHigh": 0.4183,
+        "ciLow": 0.3138,
+        "ciHigh": 0.4196,
         "maxSingleR": 5.3943,
-        "expectancyExMaxR": -0.0694
+        "expectancyExMaxR": -0.0659
       },
       "insample": {
-        "sampleSize": 208,
+        "sampleSize": 207,
         "wins": 81,
-        "losses": 127,
-        "winRate": 0.3894,
-        "lossRate": 0.6106,
+        "losses": 126,
+        "winRate": 0.3913,
+        "lossRate": 0.6087,
         "avgWinR": 1.9577,
-        "avgLossR": -1.2647,
-        "expectancyR": -0.0099,
-        "expLow": -0.2291,
-        "expHigh": 0.2235,
-        "profitFactor": 0.9872,
+        "avgLossR": -1.2657,
+        "expectancyR": -0.0044,
+        "expLow": -0.2421,
+        "expHigh": 0.2337,
+        "profitFactor": 0.9943,
         "maxDrawdownR": -39.0962,
-        "medianR": -1.1067,
-        "avgHoldingDays": 5.9519,
+        "medianR": -1.1051,
+        "avgHoldingDays": 5.971,
         "recent20WinRate": 0.65,
         "recent50WinRate": 0.42,
-        "ciLow": 0.3257,
-        "ciHigh": 0.4571,
+        "ciLow": 0.3274,
+        "ciHigh": 0.4592,
         "maxSingleR": 5.3943,
-        "expectancyExMaxR": -0.036
+        "expectancyExMaxR": -0.0306
       },
       "oos": {
         "sampleSize": 108,
@@ -388,36 +388,36 @@
       },
       "benchmark": {
         "draws": 300,
-        "trades": 316,
-        "meanR": -0.0127,
-        "p05": -0.1665,
-        "p95": 0.1363,
-        "actualR": -0.0521,
-        "beats": 0.3233,
+        "trades": 315,
+        "meanR": -0.0269,
+        "p05": -0.1743,
+        "p95": 0.1303,
+        "actualR": -0.0486,
+        "beats": 0.39,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
       },
       "byRegime": {
         "BULL": {
-          "sampleSize": 234,
+          "sampleSize": 233,
           "wins": 82,
-          "losses": 152,
-          "winRate": 0.3504,
-          "lossRate": 0.6496,
+          "losses": 151,
+          "winRate": 0.3519,
+          "lossRate": 0.6481,
           "avgWinR": 1.9767,
-          "avgLossR": -1.2662,
-          "expectancyR": -0.1298,
-          "expLow": -0.3401,
-          "expHigh": 0.0902,
-          "profitFactor": 0.8422,
+          "avgLossR": -1.2671,
+          "expectancyR": -0.1255,
+          "expLow": -0.348,
+          "expHigh": 0.0922,
+          "profitFactor": 0.8472,
           "maxDrawdownR": -42.1327,
-          "medianR": -1.1164,
-          "avgHoldingDays": 6.0299,
+          "medianR": -1.1151,
+          "avgHoldingDays": 6.0472,
           "recent20WinRate": 0.35,
           "recent50WinRate": 0.38,
-          "ciLow": 0.2922,
-          "ciHigh": 0.4135,
+          "ciLow": 0.2935,
+          "ciHigh": 0.4152,
           "maxSingleR": 4.7782,
-          "expectancyExMaxR": -0.1509
+          "expectancyExMaxR": -0.1466
         },
         "NEUTRAL": {
           "sampleSize": 82,
@@ -677,11 +677,11 @@
       "benchmark": {
         "draws": 300,
         "trades": 43,
-        "meanR": -0.0853,
-        "p05": -0.4033,
-        "p95": 0.2493,
+        "meanR": -0.0929,
+        "p05": -0.3607,
+        "p95": 0.242,
         "actualR": 0.1689,
-        "beats": 0.89,
+        "beats": 0.9267,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
       },
       "byRegime": {
@@ -756,26 +756,26 @@
     "definition": "訊號當天收盤到 20 日高的距離 ÷ 收盤到失效價的距離。小於 1 代表前高比停損還近。",
     "buckets": [
       {
-        "sampleSize": 12,
+        "sampleSize": 11,
         "wins": 8,
-        "losses": 4,
-        "winRate": 0.6667,
-        "lossRate": 0.3333,
+        "losses": 3,
+        "winRate": 0.7273,
+        "lossRate": 0.2727,
         "avgWinR": 1.9647,
-        "avgLossR": -1.2495,
-        "expectancyR": 0.8933,
-        "expLow": -0.0768,
-        "expHigh": 1.7399,
-        "profitFactor": 3.145,
-        "maxDrawdownR": -2.9251,
-        "medianR": 1.6879,
-        "avgHoldingDays": 5.9167,
-        "recent20WinRate": 0.6667,
-        "recent50WinRate": 0.6667,
-        "ciLow": 0.3906,
-        "ciHigh": 0.8619,
+        "avgLossR": -1.2852,
+        "expectancyR": 1.0784,
+        "expLow": 0.114,
+        "expHigh": 1.9296,
+        "profitFactor": 4.0768,
+        "maxDrawdownR": -1.7827,
+        "medianR": 1.7794,
+        "avgHoldingDays": 6.2727,
+        "recent20WinRate": 0.7273,
+        "recent50WinRate": 0.7273,
+        "ciLow": 0.4343,
+        "ciHigh": 0.9025,
         "maxSingleR": 2.6992,
-        "expectancyExMaxR": 0.7292,
+        "expectancyExMaxR": 0.9163,
         "key": "lt1",
         "label": "不到 1 倍風險"
       },
@@ -861,10 +861,10 @@
       "profitFactor": 3.0928
     },
     "記憶體": {
-      "n": 11,
-      "winRate": 0.6364,
-      "expectancyR": 0.6999,
-      "profitFactor": 2.6316
+      "n": 10,
+      "winRate": 0.7,
+      "expectancyR": 0.8841,
+      "profitFactor": 3.4722
     },
     "光電／CPO": {
       "n": 15,
@@ -942,7 +942,7 @@
   "byExit": {
     "gap_target": 38,
     "gap_stop": 51,
-    "stop": 202,
+    "stop": 201,
     "target": 102,
     "time": 13
   },
@@ -970,42 +970,42 @@
     "byStatus": {
       "go": {
         "5": {
-          "n": 2553,
-          "mean": 0.5492,
-          "median": -0.3676,
-          "hitRate": 0.4665
+          "n": 2561,
+          "mean": 0.4918,
+          "median": -0.3922,
+          "hitRate": 0.4643
         },
         "10": {
-          "n": 2499,
-          "mean": 1.7343,
-          "median": 0.1408,
-          "hitRate": 0.5026
+          "n": 2498,
+          "mean": 1.7207,
+          "median": 0.1491,
+          "hitRate": 0.5028
         },
         "20": {
-          "n": 2472,
-          "mean": 4.3395,
-          "median": 1.1088,
-          "hitRate": 0.5311
+          "n": 2475,
+          "mean": 4.3115,
+          "median": 1.1065,
+          "hitRate": 0.5309
         }
       },
       "hold": {
         "5": {
-          "n": 1752,
-          "mean": 1.1275,
+          "n": 1757,
+          "mean": 1.1008,
           "median": 0.0,
-          "hitRate": 0.4943
+          "hitRate": 0.4923
         },
         "10": {
-          "n": 1714,
-          "mean": 3.0781,
-          "median": 1.4778,
-          "hitRate": 0.5525
+          "n": 1717,
+          "mean": 3.0464,
+          "median": 1.4599,
+          "hitRate": 0.5515
         },
         "20": {
-          "n": 1702,
-          "mean": 6.122,
-          "median": 2.1737,
-          "hitRate": 0.5511
+          "n": 1705,
+          "mean": 6.0748,
+          "median": 2.0561,
+          "hitRate": 0.5501
         }
       },
       "trim": {
@@ -1030,50 +1030,50 @@
       },
       "wait": {
         "5": {
-          "n": 1524,
-          "mean": 0.704,
-          "median": 0.2747,
-          "hitRate": 0.5131
+          "n": 1528,
+          "mean": 0.6162,
+          "median": 0.1901,
+          "hitRate": 0.5065
         },
         "10": {
-          "n": 1513,
-          "mean": 1.4725,
-          "median": -0.1538,
-          "hitRate": 0.4851
+          "n": 1510,
+          "mean": 1.3376,
+          "median": -0.1928,
+          "hitRate": 0.4841
         },
         "20": {
-          "n": 1488,
-          "mean": 3.413,
-          "median": 0.455,
-          "hitRate": 0.5148
+          "n": 1484,
+          "mean": 3.3922,
+          "median": 0.4691,
+          "hitRate": 0.5162
         }
       }
     },
     "baseline": {
       "5": {
         "n": 25969,
-        "mean": 0.7511,
+        "mean": 0.7349,
         "median": 0.0,
-        "hitRate": 0.4983
+        "hitRate": 0.4976
       },
       "10": {
         "n": 25659,
-        "mean": 1.9884,
-        "median": 0.4878,
-        "hitRate": 0.5188
+        "mean": 1.9926,
+        "median": 0.4975,
+        "hitRate": 0.5193
       },
       "20": {
         "n": 25039,
-        "mean": 4.9209,
-        "median": 1.7242,
-        "hitRate": 0.5463
+        "mean": 4.9267,
+        "median": 1.7391,
+        "hitRate": 0.5466
       }
     }
   },
   "exitStudy": {
     "definition": "進入過熱後隔日開盤賣出，對比續抱到收盤跌破 SMA20 的隔日開盤才賣；數字是續抱多賺（或少賺）的百分比，未扣成本",
     "n": 260,
-    "stillOpen": 9,
+    "stillOpen": 13,
     "meanExtra": 12.6231,
     "medianExtra": -0.3081,
     "betterRate": 0.4769,
