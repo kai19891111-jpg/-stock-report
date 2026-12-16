@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T10:01:26.878690+00:00",
-  "dataTimestamp": "2026-12-16T09:57:02.440558+00:00",
+  "generatedAt": "2026-12-16T11:56:55.706980+00:00",
+  "dataTimestamp": "2026-12-16T11:52:44.891759+00:00",
   "sessions": {
     "TW": "2026-12-16",
     "US": "2026-12-14",
@@ -115,8 +115,8 @@
     "pullback": 0,
     "no_chase": 0,
     "below": 36,
-    "trend": 26,
-    "avoid": 3,
+    "trend": 25,
+    "avoid": 4,
     "nodata": 0
   },
   "groups": {
@@ -168,7 +168,6 @@
       "3653.TW",
       "2383.TW",
       "4919.TW",
-      "2221.TWO",
       "3491.TWO",
       "6285.TW",
       "2049.TW",
@@ -195,7 +194,8 @@
     "avoid": [
       "8046.TW",
       "6213.TW",
-      "6274.TW"
+      "6274.TW",
+      "2221.TWO"
     ],
     "nodata": []
   },
@@ -1654,7 +1654,7 @@
       "bias": 9.9698,
       "high20": 146.0,
       "rr": 1.0059,
-      "code": "trend",
+      "code": "avoid",
       "signal": false,
       "blockers": [
         {
@@ -1674,14 +1674,17 @@
       "gapPct": -8.156556776556778,
       "roomRR": 0.34648897253254257,
       "plan": null,
-      "text": "大盤空頭，不進場。",
+      "text": "列入注意股（2026-12-16），不碰。",
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 2,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "注意股",
+          "風險中"
+        ]
       },
       "hold": {
         "code": "keep",
