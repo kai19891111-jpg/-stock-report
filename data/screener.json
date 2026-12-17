@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T02:51:17.598891+00:00",
+ "generatedAt": "2026-12-17T06:28:19.982801+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -25,27 +25,27 @@
    "ok": 300,
    "failed": 0,
    "failedSample": [],
-   "candidates": 16,
+   "candidates": 17,
    "signals": 0,
    "picks": [
     {
-     "code": "6669.TW",
-     "name": "緯穎",
+     "code": "2637.TW",
+     "name": "慧洋-KY",
      "market": "TW",
-     "date": "2026-12-16",
-     "close": 1505.0,
-     "pct": 9.854,
-     "entryLow": 1477.9925,
-     "entryHigh": 1515.505,
-     "stop": 1362.0714,
-     "target1": 1758.7857,
-     "rr": 1.7756,
-     "rsi": 47.2431,
-     "volRatio": 1.472,
-     "bias": 0.2999,
+     "date": "2026-12-17",
+     "close": 89.0,
+     "pct": 2.8902,
+     "entryLow": 87.6502,
+     "entryHigh": 89.8749,
+     "stop": 85.2479,
+     "target1": 95.8514,
+     "rr": 1.826,
+     "rsi": 45.2143,
+     "volRatio": 0.9762,
+     "bias": 0.0169,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
+     "weeklyTrend": "盤整",
      "regime": "BEAR",
      "entrySignal": false,
      "passed": 7,
@@ -54,7 +54,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.3%）"
+       "t": "收在 SMA20 之上（乖離 0.0%）"
       },
       {
        "k": "bias",
@@ -69,17 +69,17 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.78 ≥ 1.5"
+       "t": "報酬風險比 1.83 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 47（45–60）"
+       "t": "RSI 45（45–60）"
       },
       {
        "k": "trend",
-       "ok": false,
-       "t": "日線盤整、週線空頭（不能是空頭）"
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
       },
       {
        "k": "macd",
@@ -93,27 +93,98 @@
       },
       {
        "k": "vol",
-       "ok": true,
-       "t": "量比 1.47 ≥ 1.2"
+       "ok": false,
+       "t": "量比 0.98 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "3563.TW",
-     "name": "牧德",
+     "code": "4526.TW",
+     "name": "東台",
      "market": "TW",
-     "date": "2026-12-16",
-     "close": 525.0,
-     "pct": 9.9476,
-     "entryLow": 515.4259,
-     "entryHigh": 528.5077,
-     "stop": 474.4179,
-     "target1": 614.5714,
-     "rr": 1.7708,
-     "rsi": 46.5553,
-     "volRatio": 2.0311,
-     "bias": 0.3297,
+     "date": "2026-12-17",
+     "close": 36.5,
+     "pct": 9.9398,
+     "entryLow": 35.8663,
+     "entryHigh": 36.7766,
+     "stop": 32.4182,
+     "target1": 43.8229,
+     "rr": 1.794,
+     "rsi": 46.042,
+     "volRatio": 0.8818,
+     "bias": 0.2403,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.2%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.79 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸下（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.88 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "2408.TW",
+     "name": "南亞科",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 317.5,
+     "pct": 5.8333,
+     "entryLow": 311.6048,
+     "entryHigh": 319.5135,
+     "stop": 281.6357,
+     "target1": 381.1429,
+     "rr": 1.7745,
+     "rsi": 46.1604,
+     "volRatio": 1.2724,
+     "bias": 0.3635,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "空頭",
@@ -125,7 +196,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.3%）"
+       "t": "收在 SMA20 之上（乖離 0.4%）"
       },
       {
        "k": "bias",
@@ -145,7 +216,7 @@
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 47（45–60）"
+       "t": "RSI 46（45–60）"
       },
       {
        "k": "trend",
@@ -155,7 +226,7 @@
       {
        "k": "macd",
        "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
+       "t": "MACD 零軸上（不能轉弱）"
       },
       {
        "k": "market",
@@ -165,29 +236,30 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 2.03 ≥ 1.2"
+       "t": "量比 1.27 ≥ 1.2"
       }
      ],
-     "watched": false
+     "watched": true,
+     "group": "TW|記憶體"
     },
     {
-     "code": "6446.TW",
-     "name": "藥華藥",
+     "code": "2455.TW",
+     "name": "全新",
      "market": "TW",
-     "date": "2026-12-16",
-     "close": 1220.0,
-     "pct": 0.8264,
-     "entryLow": 1198.0062,
-     "entryHigh": 1228.4125,
-     "stop": 1131.3929,
-     "target1": 1375.5714,
-     "rr": 1.7557,
-     "rsi": 48.3139,
-     "volRatio": 0.9137,
-     "bias": 0.3083,
+     "date": "2026-12-17",
+     "close": 311.0,
+     "pct": 7.4266,
+     "entryLow": 304.8329,
+     "entryHigh": 312.5697,
+     "stop": 273.8179,
+     "target1": 376.3714,
+     "rr": 1.7581,
+     "rsi": 45.3334,
+     "volRatio": 1.4083,
+     "bias": 0.4928,
      "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
      "regime": "BEAR",
      "entrySignal": false,
      "passed": 7,
@@ -196,7 +268,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.3%）"
+       "t": "收在 SMA20 之上（乖離 0.5%）"
       },
       {
        "k": "bias",
@@ -216,12 +288,154 @@
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 48（45–60）"
+       "t": "RSI 45（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.41 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "8271.TW",
+     "name": "宇瞻",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 145.0,
+     "pct": 2.1127,
+     "entryLow": 142.234,
+     "entryHigh": 145.844,
+     "stop": 135.4429,
+     "target1": 161.4214,
+     "rr": 1.7182,
+     "rsi": 46.385,
+     "volRatio": 1.5621,
+     "bias": 0.4155,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.72 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.56 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "2355.TW",
+     "name": "敬鵬",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 63.4,
+     "pct": 8.1911,
+     "entryLow": 61.8851,
+     "entryHigh": 63.4558,
+     "stop": 55.1218,
+     "target1": 77.5271,
+     "rr": 1.7065,
+     "rsi": 53.1018,
+     "volRatio": 0.972,
+     "bias": 0.9112,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.9%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.71 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 53（45–60）"
       },
       {
        "k": "trend",
        "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
+       "t": "日線多頭、週線多頭（不能是空頭）"
       },
       {
        "k": "macd",
@@ -236,29 +450,172 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.91 ≥ 1.2"
+       "t": "量比 0.97 ≥ 1.2"
+      }
+     ],
+     "watched": true,
+     "group": "TW|低軌衛星"
+    },
+    {
+     "code": "2618.TW",
+     "name": "長榮航",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 45.6,
+     "pct": 2.8185,
+     "entryLow": 44.719,
+     "entryHigh": 45.854,
+     "stop": 42.8157,
+     "target1": 50.3379,
+     "rr": 1.7016,
+     "rsi": 51.9377,
+     "volRatio": 0.9567,
+     "bias": 0.4405,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.70 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 52（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸下（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.96 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "1503.TW",
-     "name": "士電",
+     "code": "2474.TW",
+     "name": "可成",
      "market": "TW",
-     "date": "2026-12-16",
-     "close": 160.5,
-     "pct": 3.8835,
-     "entryLow": 157.4276,
-     "entryHigh": 161.4232,
-     "stop": 152.1107,
-     "target1": 174.6429,
-     "rr": 1.6858,
-     "rsi": 46.8917,
-     "volRatio": 1.337,
-     "bias": 0.4223,
+     "date": "2026-12-17",
+     "close": 200.0,
+     "pct": -3.6145,
+     "entryLow": 196.5814,
+     "entryHigh": 201.5708,
+     "stop": 194.2607,
+     "target1": 209.7429,
+     "rr": 1.6976,
+     "rsi": 51.4041,
+     "volRatio": 0.7244,
+     "bias": 0.213,
      "zone": "IN_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "盤整",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.2%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.70 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 51（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.72 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "2610.TW",
+     "name": "華航",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 21.65,
+     "pct": 0.6977,
+     "entryLow": 21.2391,
+     "entryHigh": 21.7781,
+     "stop": 20.5039,
+     "target1": 23.5907,
+     "rr": 1.6934,
+     "rsi": 50.8647,
+     "volRatio": 0.5324,
+     "bias": 0.4058,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
      "regime": "BEAR",
      "entrySignal": false,
      "passed": 7,
@@ -287,6 +644,77 @@
       {
        "k": "rsi",
        "ok": true,
+       "t": "RSI 51（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸下（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": false,
+       "t": "大盤空頭"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.53 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "3010.TW",
+     "name": "華立",
+     "market": "TW",
+     "date": "2026-12-17",
+     "close": 108.0,
+     "pct": 4.3478,
+     "entryLow": 105.789,
+     "entryHigh": 108.474,
+     "stop": 102.4371,
+     "target1": 117.0986,
+     "rr": 1.6356,
+     "rsi": 46.9454,
+     "volRatio": 1.8784,
+     "bias": 0.5587,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "BEAR",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.6%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.64 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
        "t": "RSI 47（45–60）"
       },
       {
@@ -307,442 +735,15 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 1.34 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "6213.TW",
-     "name": "聯茂",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 470.5,
-     "pct": 9.9299,
-     "entryLow": 456.6952,
-     "entryHigh": 468.2865,
-     "stop": 406.4357,
-     "target1": 575.3929,
-     "rr": 1.6373,
-     "rsi": 46.2362,
-     "volRatio": 0.269,
-     "bias": 1.4774,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.5%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.64 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 46（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.27 ≥ 1.2"
-      }
-     ],
-     "watched": true,
-     "group": "TW|CCL／材料"
-    },
-    {
-     "code": "3044.TW",
-     "name": "健鼎",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 495.0,
-     "pct": 4.3203,
-     "entryLow": 480.5815,
-     "entryHigh": 492.779,
-     "stop": 446.3714,
-     "target1": 571.1357,
-     "rr": 1.5657,
-     "rsi": 49.8393,
-     "volRatio": 0.7407,
-     "bias": 1.4552,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.5%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.57 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 50（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.74 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "1409.TW",
-     "name": "新纖",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 21.05,
-     "pct": 2.6829,
-     "entryLow": 20.5299,
-     "entryHigh": 21.0509,
-     "stop": 19.6896,
-     "target1": 23.1636,
-     "rr": 1.5537,
-     "rsi": 47.5104,
-     "volRatio": 1.3761,
-     "bias": 0.9956,
-     "zone": "IN_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.0%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.55 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 48（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": false,
-       "t": "日線盤整、週線空頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.38 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "3533.TW",
-     "name": "嘉澤",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 1570.0,
-     "pct": 9.7902,
-     "entryLow": 1519.1163,
-     "entryHigh": 1557.6725,
-     "stop": 1409.3929,
-     "target1": 1813.5714,
-     "rr": 1.5166,
-     "rsi": 48.9891,
-     "volRatio": 1.3801,
-     "bias": 1.7993,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "空頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.8%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.52 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 49（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": false,
-       "t": "日線盤整、週線空頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.38 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "2468.TW",
-     "name": "華經",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 70.7,
-     "pct": -3.1507,
-     "entryLow": 67.9158,
-     "entryHigh": 69.6395,
-     "stop": 60.6957,
-     "target1": 85.8329,
-     "rr": 1.5126,
-     "rsi": 53.9326,
-     "volRatio": 1.5384,
-     "bias": 2.5381,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "多頭",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 2.5%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.51 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 54（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線多頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": false,
-       "t": "MACD 轉弱（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": true,
-       "t": "量比 1.54 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "4916.TW",
-     "name": "事欣科",
-     "market": "TW",
-     "date": "2026-12-16",
-     "close": 105.0,
-     "pct": -1.8692,
-     "entryLow": 100.7458,
-     "entryHigh": 103.3028,
-     "stop": 89.7914,
-     "target1": 127.8957,
-     "rr": 1.5054,
-     "rsi": 50.9011,
-     "volRatio": 1.1683,
-     "bias": 2.6594,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
-     "regime": "BEAR",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 2.7%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.51 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 51（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": false,
-       "t": "大盤空頭"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 1.17 ≥ 1.2"
+       "t": "量比 1.88 ≥ 1.2"
       }
      ],
      "watched": false
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 57,
-   "session": "2026-12-16"
+   "seconds": 107,
+   "session": "2026-12-17"
   },
   "US": {
    "scanned": 300,
@@ -1467,7 +1468,7 @@
     }
    ],
    "universe": "Nasdaq 全市場名單，市值前 300 名",
-   "seconds": 25,
+   "seconds": 23,
    "session": "2026-12-16"
   },
   "CRYPTO": {
