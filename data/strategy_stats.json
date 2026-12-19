@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:26:30.217155+00:00",
+  "updated": "2026-12-19T01:39:11.572259+00:00",
   "source": "backtest.py",
   "isFinalClose": true,
   "meta": {
@@ -38,7 +38,7 @@
       "market": "BULL_NEUTRAL"
     },
     "paramsLabel": "報酬風險比≥1.5｜量比不限｜停損距離不限｜大盤多頭或盤整",
-    "openTrades": 2,
+    "openTrades": 1,
     "minSample": 30,
     "outliers": [
       "AMD-2025-09-24"
@@ -140,9 +140,9 @@
   "benchmark": {
     "draws": 300,
     "trades": 404,
-    "meanR": 0.0321,
-    "p05": -0.122,
-    "p95": 0.1714,
+    "meanR": 0.0346,
+    "p05": -0.1054,
+    "p95": 0.2003,
     "actualR": -0.0028,
     "beats": 0.3533,
     "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
@@ -533,9 +533,9 @@
       "benchmark": {
         "draws": 300,
         "trades": 90,
-        "meanR": 0.2079,
-        "p05": -0.1201,
-        "p95": 0.5573,
+        "meanR": 0.1899,
+        "p05": -0.1486,
+        "p95": 0.5326,
         "actualR": 0.1833,
         "beats": 0.47,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
@@ -976,24 +976,24 @@
           "hitRate": 0.4659
         },
         "10": {
-          "n": 2547,
-          "mean": 1.5155,
+          "n": 2544,
+          "mean": 1.5041,
           "median": 0.0,
-          "hitRate": 0.4998
+          "hitRate": 0.4992
         },
         "20": {
-          "n": 2470,
-          "mean": 4.4556,
-          "median": 1.2504,
-          "hitRate": 0.5344
+          "n": 2469,
+          "mean": 4.4517,
+          "median": 1.2456,
+          "hitRate": 0.5342
         }
       },
       "hold": {
         "5": {
-          "n": 1777,
-          "mean": 1.1178,
+          "n": 1773,
+          "mean": 1.1056,
           "median": 0.0,
-          "hitRate": 0.4935
+          "hitRate": 0.4924
         },
         "10": {
           "n": 1749,
@@ -1036,44 +1036,44 @@
           "hitRate": 0.5045
         },
         "10": {
-          "n": 1519,
-          "mean": 0.9519,
-          "median": -0.1761,
-          "hitRate": 0.4845
+          "n": 1514,
+          "mean": 0.9079,
+          "median": -0.2249,
+          "hitRate": 0.4828
         },
         "20": {
-          "n": 1491,
-          "mean": 3.6931,
-          "median": 0.6342,
-          "hitRate": 0.5211
+          "n": 1488,
+          "mean": 3.6753,
+          "median": 0.6176,
+          "hitRate": 0.5202
         }
       }
     },
     "baseline": {
       "5": {
-        "n": 25975,
-        "mean": 0.7437,
+        "n": 25963,
+        "mean": 0.74,
         "median": 0.0,
-        "hitRate": 0.499
+        "hitRate": 0.4988
       },
       "10": {
-        "n": 25665,
-        "mean": 2.0447,
-        "median": 0.551,
-        "hitRate": 0.5218
+        "n": 25653,
+        "mean": 2.0404,
+        "median": 0.5408,
+        "hitRate": 0.5216
       },
       "20": {
-        "n": 25045,
-        "mean": 5.1965,
+        "n": 25033,
+        "mean": 5.1939,
         "median": 1.9231,
-        "hitRate": 0.5522
+        "hitRate": 0.552
       }
     }
   },
   "exitStudy": {
     "definition": "進入過熱後隔日開盤賣出，對比續抱到收盤跌破 SMA20 的隔日開盤才賣；數字是續抱多賺（或少賺）的百分比，未扣成本",
     "n": 267,
-    "stillOpen": 12,
+    "stillOpen": 9,
     "meanExtra": 11.8416,
     "medianExtra": -0.7921,
     "betterRate": 0.4644,
