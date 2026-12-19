@@ -3,48 +3,48 @@
   "reason": "前段期望值最高的參數；後段期望值為負，視為不穩定",
   "unstable": true,
   "insample": {
-    "sampleSize": 94,
-    "wins": 38,
+    "sampleSize": 95,
+    "wins": 39,
     "losses": 56,
-    "winRate": 0.4043,
-    "lossRate": 0.5957,
-    "avgWinR": 2.3315,
+    "winRate": 0.4105,
+    "lossRate": 0.5895,
+    "avgWinR": 2.3314,
     "avgLossR": -1.1936,
-    "expectancyR": 0.2315,
+    "expectancyR": 0.2535,
     "expLow": null,
     "expHigh": null,
-    "profitFactor": 1.3255,
+    "profitFactor": 1.3603,
     "maxDrawdownR": -13.3502,
-    "medianR": -1.0323,
-    "avgHoldingDays": 5.7766,
-    "recent20WinRate": 0.4,
-    "recent50WinRate": 0.44,
-    "ciLow": 0.3107,
-    "ciHigh": 0.5053,
+    "medianR": -1.0299,
+    "avgHoldingDays": 5.7474,
+    "recent20WinRate": 0.45,
+    "recent50WinRate": 0.46,
+    "ciLow": 0.317,
+    "ciHigh": 0.511,
     "maxSingleR": 5.3943,
-    "expectancyExMaxR": 0.1759
+    "expectancyExMaxR": 0.1988
   },
   "oos": {
-    "sampleSize": 33,
-    "wins": 9,
+    "sampleSize": 32,
+    "wins": 8,
     "losses": 24,
-    "winRate": 0.2727,
-    "lossRate": 0.7273,
-    "avgWinR": 2.2701,
+    "winRate": 0.25,
+    "lossRate": 0.75,
+    "avgWinR": 2.263,
     "avgLossR": -1.2144,
-    "expectancyR": -0.2641,
+    "expectancyR": -0.3451,
     "expLow": null,
     "expHigh": null,
-    "profitFactor": 0.701,
+    "profitFactor": 0.6211,
     "maxDrawdownR": -17.5062,
-    "medianR": -1.1064,
-    "avgHoldingDays": 6.2727,
+    "medianR": -1.1111,
+    "avgHoldingDays": 6.375,
     "recent20WinRate": 0.2,
-    "recent50WinRate": 0.2727,
-    "ciLow": 0.1507,
-    "ciHigh": 0.4422,
+    "recent50WinRate": 0.25,
+    "ciLow": 0.1325,
+    "ciHigh": 0.4211,
     "maxSingleR": 3.2502,
-    "expectancyExMaxR": -0.3739
+    "expectancyExMaxR": -0.4611
   },
   "params": {
     "rsi_lo": 45,
@@ -62,381 +62,381 @@
   "candidates": [
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 357,
-      "insampleExpectancyR": 0.0348,
-      "oosN": 139,
-      "oosExpectancyR": -0.1594
+      "insampleN": 362,
+      "insampleExpectancyR": 0.0551,
+      "oosN": 134,
+      "oosExpectancyR": -0.2217
     },
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離不限｜大盤不限",
-      "insampleN": 372,
-      "insampleExpectancyR": -0.0006,
-      "oosN": 154,
-      "oosExpectancyR": -0.1498
+      "insampleN": 377,
+      "insampleExpectancyR": 0.0195,
+      "oosN": 149,
+      "oosExpectancyR": -0.2056
     },
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 348,
-      "insampleExpectancyR": 0.0691,
-      "oosN": 136,
-      "oosExpectancyR": -0.2001
+      "insampleN": 353,
+      "insampleExpectancyR": 0.0895,
+      "oosN": 131,
+      "oosExpectancyR": -0.2654
     },
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 363,
-      "insampleExpectancyR": 0.0314,
-      "oosN": 151,
-      "oosExpectancyR": -0.1863
+      "insampleN": 368,
+      "insampleExpectancyR": 0.0515,
+      "oosN": 146,
+      "oosExpectancyR": -0.2444
     },
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 318,
-      "insampleExpectancyR": 0.0583,
-      "oosN": 131,
-      "oosExpectancyR": -0.1979
+      "insampleN": 323,
+      "insampleExpectancyR": 0.0808,
+      "oosN": 126,
+      "oosExpectancyR": -0.2657
     },
     {
       "label": "報酬風險比≥1.2｜量比不限｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 330,
-      "insampleExpectancyR": 0.0387,
-      "oosN": 145,
-      "oosExpectancyR": -0.2033
+      "insampleN": 335,
+      "insampleExpectancyR": 0.0607,
+      "oosN": 140,
+      "oosExpectancyR": -0.2645
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 321,
-      "insampleExpectancyR": 0.0942,
-      "oosN": 126,
-      "oosExpectancyR": -0.1739
+      "insampleN": 325,
+      "insampleExpectancyR": 0.1093,
+      "oosN": 122,
+      "oosExpectancyR": -0.2228
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離不限｜大盤不限",
-      "insampleN": 337,
-      "insampleExpectancyR": 0.0474,
-      "oosN": 137,
-      "oosExpectancyR": -0.1534
+      "insampleN": 341,
+      "insampleExpectancyR": 0.0624,
+      "oosN": 133,
+      "oosExpectancyR": -0.1977
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 312,
-      "insampleExpectancyR": 0.1333,
-      "oosN": 123,
-      "oosExpectancyR": -0.2192
+      "insampleN": 316,
+      "insampleExpectancyR": 0.1483,
+      "oosN": 119,
+      "oosExpectancyR": -0.271
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 328,
-      "insampleExpectancyR": 0.0833,
-      "oosN": 134,
-      "oosExpectancyR": -0.1946
+      "insampleN": 332,
+      "insampleExpectancyR": 0.0982,
+      "oosN": 130,
+      "oosExpectancyR": -0.2412
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 286,
-      "insampleExpectancyR": 0.111,
-      "oosN": 116,
-      "oosExpectancyR": -0.2209
+      "insampleN": 290,
+      "insampleExpectancyR": 0.1277,
+      "oosN": 112,
+      "oosExpectancyR": -0.2759
     },
     {
       "label": "報酬風險比≥1.2｜量比≤1.2｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 299,
-      "insampleExpectancyR": 0.0816,
-      "oosN": 126,
-      "oosExpectancyR": -0.2204
+      "insampleN": 303,
+      "insampleExpectancyR": 0.0979,
+      "oosN": 122,
+      "oosExpectancyR": -0.2709
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 230,
-      "insampleExpectancyR": 0.0593,
-      "oosN": 80,
-      "oosExpectancyR": -0.2447
+      "insampleN": 233,
+      "insampleExpectancyR": 0.0744,
+      "oosN": 77,
+      "oosExpectancyR": -0.3024
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離不限｜大盤不限",
-      "insampleN": 238,
-      "insampleExpectancyR": 0.0155,
-      "oosN": 83,
-      "oosExpectancyR": -0.2307
+      "insampleN": 241,
+      "insampleExpectancyR": 0.0307,
+      "oosN": 80,
+      "oosExpectancyR": -0.2857
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 222,
-      "insampleExpectancyR": 0.0968,
-      "oosN": 79,
-      "oosExpectancyR": -0.229
+      "insampleN": 225,
+      "insampleExpectancyR": 0.112,
+      "oosN": 76,
+      "oosExpectancyR": -0.2868
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 230,
-      "insampleExpectancyR": 0.0502,
-      "oosN": 82,
-      "oosExpectancyR": -0.2154
+      "insampleN": 233,
+      "insampleExpectancyR": 0.0655,
+      "oosN": 79,
+      "oosExpectancyR": -0.2705
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 207,
-      "insampleExpectancyR": 0.0831,
-      "oosN": 73,
-      "oosExpectancyR": -0.1702
+      "insampleN": 210,
+      "insampleExpectancyR": 0.0996,
+      "oosN": 70,
+      "oosExpectancyR": -0.2305
     },
     {
       "label": "報酬風險比≥1.2｜量比≤0.8｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 215,
-      "insampleExpectancyR": 0.0341,
-      "oosN": 76,
-      "oosExpectancyR": -0.1578
+      "insampleN": 218,
+      "insampleExpectancyR": 0.0506,
+      "oosN": 73,
+      "oosExpectancyR": -0.2151
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 283,
-      "insampleExpectancyR": 0.0353,
-      "oosN": 121,
-      "oosExpectancyR": -0.0919
+      "insampleN": 287,
+      "insampleExpectancyR": 0.0557,
+      "oosN": 117,
+      "oosExpectancyR": -0.1462
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離不限｜大盤不限",
-      "insampleN": 294,
-      "insampleExpectancyR": 0.0149,
-      "oosN": 134,
-      "oosExpectancyR": -0.1079
+      "insampleN": 298,
+      "insampleExpectancyR": 0.0348,
+      "oosN": 130,
+      "oosExpectancyR": -0.1573
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 275,
-      "insampleExpectancyR": 0.0607,
-      "oosN": 118,
-      "oosExpectancyR": -0.1337
+      "insampleN": 279,
+      "insampleExpectancyR": 0.0813,
+      "oosN": 114,
+      "oosExpectancyR": -0.1908
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 286,
-      "insampleExpectancyR": 0.0388,
-      "oosN": 131,
-      "oosExpectancyR": -0.1459
+      "insampleN": 290,
+      "insampleExpectancyR": 0.0589,
+      "oosN": 127,
+      "oosExpectancyR": -0.1976
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 246,
-      "insampleExpectancyR": 0.1056,
-      "oosN": 109,
-      "oosExpectancyR": -0.1391
+      "insampleN": 250,
+      "insampleExpectancyR": 0.1278,
+      "oosN": 105,
+      "oosExpectancyR": -0.2013
     },
     {
       "label": "報酬風險比≥1.5｜量比不限｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 256,
-      "insampleExpectancyR": 0.0839,
-      "oosN": 121,
-      "oosExpectancyR": -0.1609
+      "insampleN": 260,
+      "insampleExpectancyR": 0.1057,
+      "oosN": 117,
+      "oosExpectancyR": -0.2176
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 249,
-      "insampleExpectancyR": 0.1134,
-      "oosN": 108,
-      "oosExpectancyR": -0.0994
+      "insampleN": 252,
+      "insampleExpectancyR": 0.1268,
+      "oosN": 105,
+      "oosExpectancyR": -0.1376
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離不限｜大盤不限",
-      "insampleN": 262,
-      "insampleExpectancyR": 0.0764,
-      "oosN": 118,
-      "oosExpectancyR": -0.0925
+      "insampleN": 265,
+      "insampleExpectancyR": 0.0895,
+      "oosN": 115,
+      "oosExpectancyR": -0.1272
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 240,
-      "insampleExpectancyR": 0.1285,
-      "oosN": 105,
-      "oosExpectancyR": -0.1465
+      "insampleN": 243,
+      "insampleExpectancyR": 0.1421,
+      "oosN": 102,
+      "oosExpectancyR": -0.1872
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 253,
-      "insampleExpectancyR": 0.0893,
-      "oosN": 115,
-      "oosExpectancyR": -0.1354
+      "insampleN": 256,
+      "insampleExpectancyR": 0.1027,
+      "oosN": 112,
+      "oosExpectancyR": -0.1721
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 215,
-      "insampleExpectancyR": 0.1521,
-      "oosN": 96,
-      "oosExpectancyR": -0.1505
+      "insampleN": 218,
+      "insampleExpectancyR": 0.167,
+      "oosN": 93,
+      "oosExpectancyR": -0.1952
     },
     {
       "label": "報酬風險比≥1.5｜量比≤1.2｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 227,
-      "insampleExpectancyR": 0.1127,
-      "oosN": 105,
-      "oosExpectancyR": -0.1486
+      "insampleN": 230,
+      "insampleExpectancyR": 0.1274,
+      "oosN": 102,
+      "oosExpectancyR": -0.1893
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 173,
-      "insampleExpectancyR": 0.1201,
-      "oosN": 68,
-      "oosExpectancyR": -0.1654
+      "insampleN": 176,
+      "insampleExpectancyR": 0.1392,
+      "oosN": 65,
+      "oosExpectancyR": -0.2301
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離不限｜大盤不限",
-      "insampleN": 179,
-      "insampleExpectancyR": 0.0784,
-      "oosN": 70,
-      "oosExpectancyR": -0.1412
+      "insampleN": 182,
+      "insampleExpectancyR": 0.0975,
+      "oosN": 67,
+      "oosExpectancyR": -0.2028
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 168,
-      "insampleExpectancyR": 0.1371,
-      "oosN": 67,
-      "oosExpectancyR": -0.1457
+      "insampleN": 171,
+      "insampleExpectancyR": 0.1564,
+      "oosN": 64,
+      "oosExpectancyR": -0.2105
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 174,
-      "insampleExpectancyR": 0.0936,
-      "oosN": 69,
-      "oosExpectancyR": -0.1217
+      "insampleN": 177,
+      "insampleExpectancyR": 0.113,
+      "oosN": 66,
+      "oosExpectancyR": -0.1834
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 154,
-      "insampleExpectancyR": 0.1444,
-      "oosN": 60,
-      "oosExpectancyR": -0.0977
+      "insampleN": 157,
+      "insampleExpectancyR": 0.1653,
+      "oosN": 57,
+      "oosExpectancyR": -0.1679
     },
     {
       "label": "報酬風險比≥1.5｜量比≤0.8｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 160,
-      "insampleExpectancyR": 0.0972,
-      "oosN": 62,
-      "oosExpectancyR": -0.0725
+      "insampleN": 163,
+      "insampleExpectancyR": 0.1182,
+      "oosN": 59,
+      "oosExpectancyR": -0.1391
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 157,
-      "insampleExpectancyR": 0.0203,
-      "oosN": 62,
-      "oosExpectancyR": -0.2021
+      "insampleN": 159,
+      "insampleExpectancyR": 0.049,
+      "oosN": 60,
+      "oosExpectancyR": -0.2856
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離不限｜大盤不限",
-      "insampleN": 163,
-      "insampleExpectancyR": -0.0209,
-      "oosN": 66,
-      "oosExpectancyR": -0.2222
+      "insampleN": 165,
+      "insampleExpectancyR": 0.0072,
+      "oosN": 64,
+      "oosExpectancyR": -0.3011
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 148,
-      "insampleExpectancyR": 0.0119,
-      "oosN": 60,
-      "oosExpectancyR": -0.2604
+      "insampleN": 150,
+      "insampleExpectancyR": 0.0424,
+      "oosN": 58,
+      "oosExpectancyR": -0.3487
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 154,
-      "insampleExpectancyR": -0.0314,
-      "oosN": 64,
-      "oosExpectancyR": -0.2775
+      "insampleN": 156,
+      "insampleExpectancyR": -0.0015,
+      "oosN": 62,
+      "oosExpectancyR": -0.3606
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 121,
-      "insampleExpectancyR": 0.0423,
-      "oosN": 50,
-      "oosExpectancyR": -0.2794
+      "insampleN": 123,
+      "insampleExpectancyR": 0.079,
+      "oosN": 48,
+      "oosExpectancyR": -0.3869
     },
     {
       "label": "報酬風險比≥1.8｜量比不限｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 126,
-      "insampleExpectancyR": -0.0029,
-      "oosN": 53,
-      "oosExpectancyR": -0.3222
+      "insampleN": 128,
+      "insampleExpectancyR": 0.0331,
+      "oosN": 51,
+      "oosExpectancyR": -0.4251
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 142,
-      "insampleExpectancyR": 0.0695,
-      "oosN": 57,
-      "oosExpectancyR": -0.1925
+      "insampleN": 143,
+      "insampleExpectancyR": 0.0853,
+      "oosN": 56,
+      "oosExpectancyR": -0.2375
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離不限｜大盤不限",
-      "insampleN": 149,
-      "insampleExpectancyR": 0.0151,
-      "oosN": 60,
-      "oosExpectancyR": -0.2007
+      "insampleN": 150,
+      "insampleExpectancyR": 0.0305,
+      "oosN": 59,
+      "oosExpectancyR": -0.2436
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 131,
-      "insampleExpectancyR": 0.0743,
-      "oosN": 55,
-      "oosExpectancyR": -0.2557
+      "insampleN": 132,
+      "insampleExpectancyR": 0.0914,
+      "oosN": 54,
+      "oosExpectancyR": -0.3036
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 138,
-      "insampleExpectancyR": 0.0153,
-      "oosN": 58,
-      "oosExpectancyR": -0.2609
+      "insampleN": 139,
+      "insampleExpectancyR": 0.032,
+      "oosN": 57,
+      "oosExpectancyR": -0.3063
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 107,
-      "insampleExpectancyR": 0.0653,
-      "oosN": 46,
-      "oosExpectancyR": -0.2844
+      "insampleN": 108,
+      "insampleExpectancyR": 0.0863,
+      "oosN": 45,
+      "oosExpectancyR": -0.3425
     },
     {
       "label": "報酬風險比≥1.8｜量比≤1.2｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 113,
-      "insampleExpectancyR": 0.0044,
-      "oosN": 48,
-      "oosExpectancyR": -0.3152
+      "insampleN": 114,
+      "insampleExpectancyR": 0.0247,
+      "oosN": 47,
+      "oosExpectancyR": -0.3714
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離不限｜大盤多頭或盤整",
-      "insampleN": 98,
-      "insampleExpectancyR": 0.2101,
-      "oosN": 35,
-      "oosExpectancyR": -0.3337
+      "insampleN": 99,
+      "insampleExpectancyR": 0.2315,
+      "oosN": 34,
+      "oosExpectancyR": -0.412
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離不限｜大盤不限",
-      "insampleN": 102,
-      "insampleExpectancyR": 0.1577,
-      "oosN": 35,
-      "oosExpectancyR": -0.3337
+      "insampleN": 103,
+      "insampleExpectancyR": 0.1788,
+      "oosN": 34,
+      "oosExpectancyR": -0.412
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離≥1.5%｜大盤多頭或盤整",
-      "insampleN": 94,
-      "insampleExpectancyR": 0.2315,
-      "oosN": 33,
-      "oosExpectancyR": -0.2641
+      "insampleN": 95,
+      "insampleExpectancyR": 0.2535,
+      "oosN": 32,
+      "oosExpectancyR": -0.3451
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離≥1.5%｜大盤不限",
-      "insampleN": 98,
-      "insampleExpectancyR": 0.176,
-      "oosN": 33,
-      "oosExpectancyR": -0.2641
+      "insampleN": 99,
+      "insampleExpectancyR": 0.1978,
+      "oosN": 32,
+      "oosExpectancyR": -0.3451
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離≥2.5%｜大盤多頭或盤整",
-      "insampleN": 82,
-      "insampleExpectancyR": 0.1586,
-      "oosN": 27,
-      "oosExpectancyR": -0.1106
+      "insampleN": 83,
+      "insampleExpectancyR": 0.1848,
+      "oosN": 26,
+      "oosExpectancyR": -0.2044
     },
     {
       "label": "報酬風險比≥1.8｜量比≤0.8｜停損距離≥2.5%｜大盤不限",
-      "insampleN": 86,
-      "insampleExpectancyR": 0.0996,
-      "oosN": 27,
-      "oosExpectancyR": -0.1106
+      "insampleN": 87,
+      "insampleExpectancyR": 0.1252,
+      "oosN": 26,
+      "oosExpectancyR": -0.2044
     }
   ],
   "note": "每日訊號仍使用 scripts/strategy.py 的預設參數；這裡只是對照，不會自動切換參數。"
