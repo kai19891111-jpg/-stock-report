@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T05:41:35.016171+00:00",
-  "dataTimestamp": "2026-12-19T05:37:35.563480+00:00",
+  "generatedAt": "2026-12-20T05:35:37.885615+00:00",
+  "dataTimestamp": "2026-12-20T05:30:24.774518+00:00",
   "sessions": {
     "TW": "2026-12-18",
     "US": "2026-12-18",
-    "CRYPTO": "2026-12-17"
+    "CRYPTO": "2026-12-18"
   },
   "params": {
     "rsi_lo": 45,
@@ -98,8 +98,8 @@
       "expLow": -1.1081,
       "expHigh": 0.3154,
       "winRate": 0.2308,
-      "beats": 0.88,
-      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 88.0% 的隨機進場（要 95%）"
+      "beats": 0.89,
+      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 89.0% 的隨機進場（要 95%）"
     }
   },
   "regimeNotes": {
@@ -114,9 +114,9 @@
     "conditions": 0,
     "pullback": 1,
     "no_chase": 7,
-    "below": 22,
-    "trend": 29,
-    "avoid": 6,
+    "below": 21,
+    "trend": 32,
+    "avoid": 4,
     "nodata": 0
   },
   "groups": {
@@ -157,17 +157,18 @@
       "3665.TW",
       "MSFT",
       "BTC-USD",
-      "ETH-USD",
       "SOL-USD"
     ],
     "trend": [
       "2330.TW",
       "2371.TW",
+      "3324.TWO",
       "3653.TW",
       "6213.TW",
       "2383.TW",
       "2327.TW",
       "4919.TW",
+      "2221.TWO",
       "6285.TW",
       "6271.TW",
       "2049.TW",
@@ -189,14 +190,13 @@
       "2317.TW",
       "TSM",
       "NVDA",
-      "ASTS"
+      "ASTS",
+      "ETH-USD"
     ],
     "avoid": [
-      "3324.TWO",
       "8046.TW",
       "8358.TWO",
       "6274.TW",
-      "2221.TWO",
       "3491.TWO"
     ],
     "nodata": []
@@ -474,7 +474,7 @@
       "bias": 3.5531,
       "high20": 990.0,
       "rr": 1.3671,
-      "code": "avoid",
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
@@ -498,16 +498,14 @@
       "gapPct": -2.4654627539503426,
       "roomRR": 0.8699805676455897,
       "plan": null,
-      "text": "列入注意股（2026-12-17），不碰。",
+      "text": "週線空頭、大盤空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 3,
+        "total": 1,
         "max": 10,
-        "reasons": [
-          "注意股"
-        ]
+        "reasons": []
       },
       "hold": {
         "code": "keep",
@@ -1574,7 +1572,7 @@
       "bias": 1.7221,
       "high20": 141.5,
       "rr": 1.6052,
-      "code": "avoid",
+      "code": "trend",
       "signal": false,
       "blockers": [
         {
@@ -1590,16 +1588,14 @@
       "gapPct": -0.7098425196850333,
       "roomRR": 0.8391883601680693,
       "plan": null,
-      "text": "列入注意股（2026-12-17），不碰。",
+      "text": "大盤空頭，不進場。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 1,
         "max": 10,
-        "reasons": [
-          "注意股"
-        ]
+        "reasons": []
       },
       "hold": {
         "code": "keep",
@@ -3404,131 +3400,15 @@
     },
     "BTC-USD": {
       "market": "CRYPTO",
-      "date": "2026-12-17",
-      "close": 44772.5352,
-      "ma20": 49883.0354,
-      "stop": 45715.2167,
-      "target": 52413.536,
-      "entryLow": 49134.7898,
-      "entryHigh": 50381.8657,
-      "bias": -10.245,
+      "date": "2026-12-18",
+      "close": 45702.8281,
+      "ma20": 49202.1057,
+      "stop": 45825.5253,
+      "target": 51893.2254,
+      "entryLow": 48464.0741,
+      "entryHigh": 49694.1267,
+      "bias": -7.112,
       "high20": 61417.125,
-      "rr": null,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "收盤已跌破失效價"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rr",
-          "text": "報酬風險比算不出來"
-        },
-        {
-          "key": "levels",
-          "text": "收盤不在失效價和目標價之間"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 30（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 50381.8657,
-      "gapPct": 12.528507655291321,
-      "roomRR": null,
-      "plan": null,
-      "text": "收盤已跌破失效價 45,715.22，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 30（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 8,
-        "reasons": []
-      },
-      "hold": {
-        "code": "exit",
-        "text": "收盤已跌破失效價 45,715.22，規則上這個部位已經失效，出場優先。"
-      }
-    },
-    "ETH-USD": {
-      "market": "CRYPTO",
-      "date": "2026-12-17",
-      "close": 1435.2389,
-      "ma20": 1490.7206,
-      "stop": 1357.9163,
-      "target": 1678.7135,
-      "entryLow": 1468.3598,
-      "entryHigh": 1505.6278,
-      "bias": -3.7218,
-      "high20": 1722.6073,
-      "rr": 3.1488,
-      "code": "below",
-      "signal": false,
-      "blockers": [
-        {
-          "key": "zone",
-          "text": "價格低於進場區"
-        },
-        {
-          "key": "daily",
-          "text": "日線空頭"
-        },
-        {
-          "key": "weekly",
-          "text": "週線空頭"
-        },
-        {
-          "key": "rsi",
-          "text": "RSI 39（要 45–60）"
-        },
-        {
-          "key": "regime",
-          "text": "大盤空頭"
-        }
-      ],
-      "buyBelow": 1505.6278,
-      "gapPct": 4.904333348266965,
-      "roomRR": 3.716486512352145,
-      "plan": null,
-      "text": "收盤 1,435.24 低於進場區下緣 1,468.36，等收盤站回 1,468.36 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 39（要 45–60）、大盤空頭。",
-      "notes": [],
-      "mismatch": null,
-      "risk": {
-        "level": "low",
-        "total": 1,
-        "max": 8,
-        "reasons": []
-      },
-      "hold": {
-        "code": "watch",
-        "text": "收盤在 SMA20（1,490.72）之下，還沒破失效價 1,357.92（距離 5.4%）。收盤跌破失效價就是出場優先。"
-      }
-    },
-    "SOL-USD": {
-      "market": "CRYPTO",
-      "date": "2026-12-17",
-      "close": 55.9877,
-      "ma20": 61.6549,
-      "stop": 56.5531,
-      "target": 65.341,
-      "entryLow": 60.7301,
-      "entryHigh": 62.2714,
-      "bias": -9.1918,
-      "high20": 73.9334,
       "rr": null,
       "code": "below",
       "signal": false,
@@ -3562,11 +3442,11 @@
           "text": "大盤空頭"
         }
       ],
-      "buyBelow": 62.2714,
-      "gapPct": 11.22335798755798,
+      "buyBelow": 49694.1267,
+      "gapPct": 8.733154524413344,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 56.55，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 33（要 45–60）、大盤空頭。",
+      "text": "收盤已跌破失效價 45,825.53，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 33（要 45–60）、大盤空頭。",
       "notes": [],
       "mismatch": null,
       "risk": {
@@ -3577,7 +3457,115 @@
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 56.55，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 45,825.53，規則上這個部位已經失效，出場優先。"
+      }
+    },
+    "ETH-USD": {
+      "market": "CRYPTO",
+      "date": "2026-12-18",
+      "close": 1514.7931,
+      "ma20": 1484.1607,
+      "stop": 1366.0211,
+      "target": 1731.3825,
+      "entryLow": 1461.8983,
+      "entryHigh": 1499.0023,
+      "bias": 2.064,
+      "high20": 1722.6073,
+      "rr": 1.4558,
+      "code": "trend",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格高於進場區"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比 1.46（要 ≥1.5）"
+        },
+        {
+          "key": "regime",
+          "text": "大盤空頭"
+        }
+      ],
+      "buyBelow": 1499.0023,
+      "gapPct": -1.0424393932082165,
+      "roomRR": 1.3968636571397814,
+      "plan": null,
+      "text": "週線空頭、大盤空頭，不進場。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 8,
+        "reasons": []
+      },
+      "hold": {
+        "code": "keep",
+        "text": "續抱。失效價 1,366.02（距離 9.8%），收盤跌破就是出場優先。要加碼的話，條件和新進場一樣。"
+      }
+    },
+    "SOL-USD": {
+      "market": "CRYPTO",
+      "date": "2026-12-18",
+      "close": 57.6936,
+      "ma20": 61.0167,
+      "stop": 56.9309,
+      "target": 65.1842,
+      "entryLow": 60.1014,
+      "entryHigh": 61.6268,
+      "bias": -5.4461,
+      "high20": 73.9334,
+      "rr": null,
+      "code": "below",
+      "signal": false,
+      "blockers": [
+        {
+          "key": "zone",
+          "text": "價格低於進場區"
+        },
+        {
+          "key": "daily",
+          "text": "日線空頭"
+        },
+        {
+          "key": "weekly",
+          "text": "週線空頭"
+        },
+        {
+          "key": "rr",
+          "text": "報酬風險比算不出來"
+        },
+        {
+          "key": "rsi",
+          "text": "RSI 38（要 45–60）"
+        },
+        {
+          "key": "regime",
+          "text": "大盤空頭"
+        }
+      ],
+      "buyBelow": 61.6268,
+      "gapPct": 6.817393957042017,
+      "roomRR": 21.292513439097878,
+      "plan": null,
+      "text": "收盤 57.69 低於進場區下緣 60.10，等收盤站回 60.10 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 38（要 45–60）、大盤空頭。",
+      "notes": [],
+      "mismatch": null,
+      "risk": {
+        "level": "low",
+        "total": 1,
+        "max": 8,
+        "reasons": []
+      },
+      "hold": {
+        "code": "watch",
+        "text": "收盤在 SMA20（61.02）之下，還沒破失效價 56.93（距離 1.3%）。收盤跌破失效價就是出場優先。"
       }
     }
   }
