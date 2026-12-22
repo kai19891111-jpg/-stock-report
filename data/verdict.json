@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T02:44:25.129779+00:00",
-  "dataTimestamp": "2026-12-22T02:39:36.703135+00:00",
+  "generatedAt": "2026-12-22T03:33:00.570055+00:00",
+  "dataTimestamp": "2026-12-22T03:29:14.601636+00:00",
   "sessions": {
     "TW": "2026-12-21",
     "US": "2026-12-21",
@@ -118,11 +118,11 @@
     "signal_unproven": 1,
     "signal_blocked": 0,
     "conditions": 0,
-    "pullback": 7,
+    "pullback": 6,
     "no_chase": 23,
-    "below": 20,
+    "below": 19,
     "trend": 12,
-    "avoid": 2,
+    "avoid": 4,
     "nodata": 0
   },
   "groups": {
@@ -137,7 +137,6 @@
       "TSLA",
       "2454.TW",
       "1590.TW",
-      "3491.TWO",
       "2317.TW",
       "3653.TW"
     ],
@@ -171,7 +170,6 @@
       "3017.TW",
       "3189.TW",
       "3037.TW",
-      "8358.TWO",
       "4958.TW",
       "6213.TW",
       "2383.TW",
@@ -204,7 +202,9 @@
     ],
     "avoid": [
       "8046.TW",
-      "6274.TW"
+      "8358.TWO",
+      "6274.TW",
+      "3491.TWO"
     ],
     "nodata": []
   },
@@ -212,10 +212,6 @@
     {
       "level": "info",
       "text": "財報日只填了 62／65 檔，其餘沒辦法提醒財報前風險。"
-    },
-    {
-      "level": "warn",
-      "text": "資料來源 tpex_warning 這次完全沒抓到。"
     }
   ],
   "selfCheck": {
@@ -763,7 +759,7 @@
       "bias": -8.2321,
       "high20": 344.0,
       "rr": null,
-      "code": "below",
+      "code": "avoid",
       "signal": false,
       "blockers": [
         {
@@ -791,14 +787,16 @@
       "gapPct": 10.06031372549019,
       "roomRR": 8.607932838780181,
       "plan": null,
-      "text": "收盤 255 低於進場區下緣 273.71，等收盤站回 273.71 以上再看訊號。目前另外還卡：日線空頭、週線空頭、RSI 41（要 45–60）。",
+      "text": "列入注意股（2026-12-18），不碰。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 2,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "注意股"
+        ]
       },
       "hold": {
         "code": "watch",
@@ -1541,7 +1539,7 @@
       "bias": 4.6778,
       "high20": 1845.0,
       "rr": 1.32,
-      "code": "pullback",
+      "code": "avoid",
       "signal": false,
       "blockers": [
         {
@@ -1557,14 +1555,16 @@
       "gapPct": -3.513437499999994,
       "roomRR": 0.9594407204655757,
       "plan": null,
-      "text": "等收盤回到 1,543.79 以下（還差 −3.5%）再看訊號。",
+      "text": "列入注意股（2026-12-18），不碰。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "注意股"
+        ]
       },
       "hold": {
         "code": "keep",
