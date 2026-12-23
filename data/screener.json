@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:29:50.196968+00:00",
+ "generatedAt": "2026-12-23T14:03:35.356272+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -742,7 +742,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 158,
+   "seconds": 57,
    "session": "2026-12-23"
   },
   "US": {
@@ -1484,12 +1484,226 @@
     "TAO-USD：HTTPError",
     "SHIB-USD：歷史不足"
    ],
-   "candidates": 0,
+   "candidates": 3,
    "signals": 0,
-   "picks": [],
+   "picks": [
+    {
+     "code": "ADA-USD",
+     "name": "Cardano",
+     "market": "CRYPTO",
+     "date": "2026-12-22",
+     "close": 0.1302,
+     "pct": 3.2699,
+     "entryLow": 0.1249,
+     "entryHigh": 0.128,
+     "stop": 0.1189,
+     "target1": 0.1447,
+     "rr": 1.2756,
+     "rsi": 45.8983,
+     "volRatio": 1.2041,
+     "bias": 2.7269,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 2.7%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 1.28 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.20 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "QNT-USD",
+     "name": "Quant",
+     "market": "CRYPTO",
+     "date": "2026-12-22",
+     "close": 124.0899,
+     "pct": 7.1526,
+     "entryLow": 117.1212,
+     "entryHigh": 120.0939,
+     "stop": 108.8389,
+     "target1": 142.5441,
+     "rr": 1.21,
+     "rsi": 47.5416,
+     "volRatio": 0.8853,
+     "bias": 4.3607,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 4.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 1.21 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 48（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.89 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "ZEC-USD",
+     "name": "Zcash",
+     "market": "CRYPTO",
+     "date": "2026-12-22",
+     "close": 784.3264,
+     "pct": 28.4333,
+     "entryLow": 723.3126,
+     "entryHigh": 741.6708,
+     "stop": 654.7408,
+     "target1": 930.2355,
+     "rr": 1.126,
+     "rsi": 52.8909,
+     "volRatio": 1.6005,
+     "bias": 6.8088,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 6.8%）"
+      },
+      {
+       "k": "bias",
+       "ok": false,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 1.13 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 53（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.60 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    }
+   ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
    "seconds": 6,
-   "session": null
+   "session": "2026-12-22"
   }
  }
 }
