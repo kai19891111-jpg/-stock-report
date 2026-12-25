@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:53:25.946771+00:00",
+ "generatedAt": "2026-12-25T14:03:11.305440+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -742,7 +742,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 164,
+   "seconds": 34,
    "session": "2026-12-24"
   },
   "US": {
@@ -1467,7 +1467,7 @@
     }
    ],
    "universe": "內建大型股名單（67 檔）",
-   "seconds": 64,
+   "seconds": 63,
    "session": "2026-12-24"
   },
   "CRYPTO": {
@@ -1484,12 +1484,226 @@
     "TAO-USD：HTTPError",
     "SHIB-USD：歷史不足"
    ],
-   "candidates": 0,
+   "candidates": 3,
    "signals": 0,
-   "picks": [],
+   "picks": [
+    {
+     "code": "XLM-USD",
+     "name": "Stellar",
+     "market": "CRYPTO",
+     "date": "2026-12-24",
+     "close": 0.12,
+     "pct": 4.2174,
+     "entryLow": 0.1171,
+     "entryHigh": 0.12,
+     "stop": 0.1117,
+     "target1": 0.1331,
+     "rr": 1.5714,
+     "rsi": 48.6031,
+     "volRatio": 1.0048,
+     "bias": 0.9973,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.0%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.57 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 49（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 1.00 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "HBAR-USD",
+     "name": "Hedera",
+     "market": "CRYPTO",
+     "date": "2026-12-24",
+     "close": 0.0479,
+     "pct": 5.0913,
+     "entryLow": 0.0466,
+     "entryHigh": 0.0478,
+     "stop": 0.0446,
+     "target1": 0.053,
+     "rr": 1.5154,
+     "rsi": 47.2402,
+     "volRatio": 0.7835,
+     "bias": 1.2301,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.2%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.52 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 47（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.78 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "XRP-USD",
+     "name": "XRP",
+     "market": "CRYPTO",
+     "date": "2026-12-24",
+     "close": 0.8122,
+     "pct": 4.8574,
+     "entryLow": 0.7614,
+     "entryHigh": 0.7807,
+     "stop": 0.7314,
+     "target1": 0.8884,
+     "rr": 0.943,
+     "rsi": 48.5891,
+     "volRatio": 1.5812,
+     "bias": 5.0767,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 5.1%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 0.94 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 49（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.58 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    }
+   ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
    "seconds": 6,
-   "session": null
+   "session": "2026-12-24"
   }
  }
 }
