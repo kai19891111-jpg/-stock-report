@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:38:43.309921+00:00",
+ "generatedAt": "2026-12-29T15:15:36.865911+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -27,7 +27,7 @@
    "failedSample": [
     "7856.TWO：只有 77 根日 K"
    ],
-   "candidates": 65,
+   "candidates": 66,
    "signals": 3,
    "picks": [
     {
@@ -316,23 +316,23 @@
      "watched": false
     },
     {
-     "code": "4147.TWO",
-     "name": "中裕",
+     "code": "3707.TWO",
+     "name": "漢磊",
      "market": "TW",
      "date": "2026-12-29",
-     "close": 60.7,
-     "pct": -9.9407,
-     "entryLow": 59.1739,
-     "entryHigh": 60.6758,
-     "stop": 54.2893,
-     "target1": 71.3071,
-     "rr": 1.6546,
-     "rsi": 49.7049,
-     "volRatio": 0.6247,
-     "bias": 1.0404,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
+     "close": 46.5,
+     "pct": 7.7636,
+     "entryLow": 45.736,
+     "entryHigh": 46.8968,
+     "stop": 43.0382,
+     "target1": 52.7229,
+     "rr": 1.7976,
+     "rsi": 47.5408,
+     "volRatio": 2.0452,
+     "bias": 0.1454,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
      "regime": "NEUTRAL",
      "entrySignal": false,
      "passed": 8,
@@ -341,7 +341,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.0%）"
+       "t": "收在 SMA20 之上（乖離 0.1%）"
       },
       {
        "k": "bias",
@@ -356,17 +356,17 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.65 ≥ 1.5"
+       "t": "報酬風險比 1.80 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 50（45–60）"
+       "t": "RSI 48（45–60）"
       },
       {
        "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
       },
       {
        "k": "macd",
@@ -380,8 +380,8 @@
       },
       {
        "k": "vol",
-       "ok": false,
-       "t": "量比 0.62 ≥ 1.2"
+       "ok": true,
+       "t": "量比 2.05 ≥ 1.2"
       }
      ],
      "watched": false
@@ -743,7 +743,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 78,
+   "seconds": 52,
    "session": "2026-12-29"
   },
   "US": {
@@ -1468,7 +1468,7 @@
     }
    ],
    "universe": "內建大型股名單（67 檔）",
-   "seconds": 65,
+   "seconds": 66,
    "session": "2026-12-28"
   },
   "CRYPTO": {
