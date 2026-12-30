@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T15:15:36.405184+00:00",
-  "dataTimestamp": "2026-12-29T15:11:32.469059+00:00",
+  "generatedAt": "2026-12-30T01:55:38.392019+00:00",
+  "dataTimestamp": "2026-12-30T01:51:08.141274+00:00",
   "sessions": {
     "TW": "2026-12-29",
     "US": "2026-12-28",
@@ -98,8 +98,8 @@
       "expLow": -1.1081,
       "expHigh": 0.3154,
       "winRate": 0.2308,
-      "beats": 0.8733,
-      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 87.3% 的隨機進場（要 95%）"
+      "beats": 0.82,
+      "why": "加密貨幣回測：後段只有 13 筆（要 30 筆）、期望值區間下緣 −1.11R，沒有大於 0、只勝過 82.0% 的隨機進場（要 95%）"
     }
   },
   "regimeNotes": {
@@ -111,7 +111,13 @@
       "text": "大盤盤整時，這條規則在台股的期望值是 +0.19R（83 筆）"
     },
     "US": null,
-    "CRYPTO": null
+    "CRYPTO": {
+      "regime": "NEUTRAL",
+      "n": 30,
+      "expectancyR": 0.2507,
+      "expLow": -0.2918,
+      "text": "大盤盤整時，這條規則在加密貨幣的期望值是 +0.25R（30 筆）"
+    }
   },
   "counts": {
     "go": 0,
@@ -247,7 +253,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -285,7 +291,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -327,7 +333,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -369,7 +375,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -411,7 +417,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -457,7 +463,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -499,7 +505,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -541,7 +547,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -599,7 +605,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -649,7 +655,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -663,8 +669,8 @@
       "date": "2026-12-29",
       "close": 498.5,
       "ma20": 581.6,
-      "stop": 522.4143,
-      "target": 607.0071,
+      "stop": 522.3286,
+      "target": 607.1643,
       "entryLow": 572.876,
       "entryHigh": 587.416,
       "bias": -14.2882,
@@ -702,18 +708,18 @@
       "gapPct": 17.836710130391186,
       "roomRR": null,
       "plan": null,
-      "text": "收盤已跌破失效價 522.41，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 37（要 45–60）。",
+      "text": "收盤已跌破失效價 522.33，不進場。目前另外還卡：日線空頭、週線空頭、收盤不在失效價和目標價之間、RSI 37（要 45–60）。",
       "notes": [],
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
       "hold": {
         "code": "exit",
-        "text": "收盤已跌破失效價 522.41，規則上這個部位已經失效，出場優先。"
+        "text": "收盤已跌破失效價 522.33，規則上這個部位已經失效，出場優先。"
       }
     },
     "8358.TWO": {
@@ -761,7 +767,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -819,7 +825,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -869,7 +875,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -923,7 +929,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -981,7 +987,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -1035,7 +1041,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -1089,7 +1095,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -1135,7 +1141,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1189,7 +1195,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1226,10 +1232,12 @@
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 3,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "風險中"
+        ]
       },
       "hold": {
         "code": "keep",
@@ -1273,7 +1281,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -1319,7 +1327,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1365,7 +1373,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -1411,7 +1419,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1469,7 +1477,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1511,7 +1519,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1553,7 +1561,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1603,7 +1611,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -1647,7 +1655,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -1689,7 +1697,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -1735,7 +1743,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -1784,10 +1792,12 @@
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 3,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "風險中"
+        ]
       },
       "hold": {
         "code": "hot",
@@ -1835,7 +1845,7 @@
       "mismatch": null,
       "risk": {
         "level": "mid",
-        "total": 4,
+        "total": 5,
         "max": 10,
         "reasons": [
           "風險中"
@@ -1887,7 +1897,7 @@
       "mismatch": null,
       "risk": {
         "level": "mid",
-        "total": 4,
+        "total": 5,
         "max": 10,
         "reasons": [
           "風險中"
@@ -1939,7 +1949,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -1988,10 +1998,12 @@
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 3,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "風險中"
+        ]
       },
       "hold": {
         "code": "keep",
@@ -2031,7 +2043,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -2081,7 +2093,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -2130,10 +2142,12 @@
       "notes": [],
       "mismatch": null,
       "risk": {
-        "level": "low",
-        "total": 3,
+        "level": "mid",
+        "total": 4,
         "max": 10,
-        "reasons": []
+        "reasons": [
+          "風險中"
+        ]
       },
       "hold": {
         "code": "hot",
@@ -2148,7 +2162,7 @@
       "stop": 55.9279,
       "target": 65.7614,
       "entryLow": 57.6471,
-      "entryHigh": 59.1102,
+      "entryHigh": 59.1103,
       "bias": 4.229,
       "high20": 62.3,
       "rr": 0.9387,
@@ -2173,7 +2187,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -2215,7 +2229,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -2257,7 +2271,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -2307,7 +2321,7 @@
       "mismatch": null,
       "risk": {
         "level": "mid",
-        "total": 4,
+        "total": 5,
         "max": 10,
         "reasons": [
           "風險中"
@@ -2359,7 +2373,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -2417,7 +2431,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -2459,7 +2473,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 10,
         "reasons": []
       },
@@ -2475,7 +2489,7 @@
       "ma20": 78.13,
       "stop": 70.7329,
       "target": 103.7614,
-      "entryLow": 76.958,
+      "entryLow": 76.9581,
       "entryHigh": 78.9113,
       "bias": 15.4486,
       "high20": 94.0,
@@ -2509,7 +2523,7 @@
       "mismatch": null,
       "risk": {
         "level": "mid",
-        "total": 4,
+        "total": 5,
         "max": 10,
         "reasons": [
           "風險中"
@@ -2557,7 +2571,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 2,
+        "total": 3,
         "max": 10,
         "reasons": []
       },
@@ -2603,7 +2617,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 0,
+        "total": 1,
         "max": 10,
         "reasons": []
       },
@@ -3194,7 +3208,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 8,
         "reasons": []
       },
@@ -3240,7 +3254,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 8,
         "reasons": []
       },
@@ -3286,7 +3300,7 @@
       "mismatch": null,
       "risk": {
         "level": "low",
-        "total": 1,
+        "total": 2,
         "max": 8,
         "reasons": []
       },
