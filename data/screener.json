@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:06:30.211131+00:00",
+ "generatedAt": "2026-12-30T14:34:06.850963+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -17,7 +17,6 @@
  },
  "note": "自動選股只是提示：用同一套進場規則核對，不會自動加入觀察名單，也不下單。",
  "errors": [
-  "台股 TWO 全市場收盤抓不到：TimeoutError The read operation timed out",
   "美股名單抓不到（TimeoutError），改用內建大型股名單"
  ],
  "markets": {
@@ -26,10 +25,10 @@
    "ok": 299,
    "failed": 1,
    "failedSample": [
-    "7710.TW：只有 45 根日 K"
+    "7856.TWO：只有 78 根日 K"
    ],
-   "candidates": 76,
-   "signals": 3,
+   "candidates": 63,
+   "signals": 2,
    "picks": [
     {
      "code": "6271.TW",
@@ -175,77 +174,6 @@
      "watched": false
     },
     {
-     "code": "6957.TW",
-     "name": "裕慶-KY",
-     "market": "TW",
-     "date": "2026-12-30",
-     "close": 469.0,
-     "pct": 0.6438,
-     "entryLow": 464.0335,
-     "entryHigh": 475.811,
-     "stop": 432.8714,
-     "target1": 539.0857,
-     "rr": 1.9399,
-     "rsi": 53.8383,
-     "volRatio": 0.4858,
-     "bias": -0.4458,
-     "zone": "IN_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "多頭",
-     "regime": "NEUTRAL",
-     "entrySignal": true,
-     "passed": 6,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": false,
-       "t": "收在 SMA20 之上（乖離 -0.4%）"
-      },
-      {
-       "k": "bias",
-       "ok": false,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.94 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 54（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線多頭（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸下（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": true,
-       "t": "大盤盤整"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.49 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
      "code": "3450.TW",
      "name": "聯鈞",
      "market": "TW",
@@ -317,20 +245,20 @@
      "watched": false
     },
     {
-     "code": "8103.TW",
-     "name": "瀚荃",
+     "code": "6182.TWO",
+     "name": "合晶",
      "market": "TW",
      "date": "2026-12-30",
-     "close": 74.1,
-     "pct": -4.8781,
-     "entryLow": 72.5945,
-     "entryHigh": 74.437,
-     "stop": 68.42,
-     "target1": 83.78,
-     "rr": 1.7042,
-     "rsi": 48.3528,
-     "volRatio": 1.697,
-     "bias": 0.5427,
+     "close": 62.1,
+     "pct": 2.1382,
+     "entryLow": 60.6268,
+     "entryHigh": 62.1655,
+     "stop": 55.7857,
+     "target1": 72.6679,
+     "rr": 1.6736,
+     "rsi": 47.181,
+     "volRatio": 3.6847,
+     "bias": 0.8936,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "空頭",
@@ -342,7 +270,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.5%）"
+       "t": "收在 SMA20 之上（乖離 0.9%）"
       },
       {
        "k": "bias",
@@ -357,12 +285,12 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.70 ≥ 1.5"
+       "t": "報酬風險比 1.67 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 48（45–60）"
+       "t": "RSI 47（45–60）"
       },
       {
        "k": "trend",
@@ -382,7 +310,7 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 1.70 ≥ 1.2"
+       "t": "量比 3.68 ≥ 1.2"
       }
      ],
      "watched": false
@@ -459,23 +387,23 @@
      "watched": false
     },
     {
-     "code": "6933.TW",
-     "name": "AMAX-KY",
+     "code": "4908.TWO",
+     "name": "前鼎",
      "market": "TW",
      "date": "2026-12-30",
-     "close": 260.5,
-     "pct": -1.5123,
-     "entryLow": 253.2681,
-     "entryHigh": 259.6963,
-     "stop": 230.7679,
-     "target1": 308.8214,
-     "rr": 1.6252,
-     "rsi": 48.7336,
-     "volRatio": 0.4887,
-     "bias": 1.3126,
+     "close": 134.5,
+     "pct": 2.6718,
+     "entryLow": 131.0296,
+     "entryHigh": 134.3553,
+     "stop": 119.1821,
+     "target1": 159.8786,
+     "rr": 1.6568,
+     "rsi": 48.4576,
+     "volRatio": 2.7229,
+     "bias": 1.1088,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
+     "weeklyTrend": "空頭",
      "regime": "NEUTRAL",
      "entrySignal": false,
      "passed": 8,
@@ -484,7 +412,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.3%）"
+       "t": "收在 SMA20 之上（乖離 1.1%）"
       },
       {
        "k": "bias",
@@ -499,17 +427,17 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.63 ≥ 1.5"
+       "t": "報酬風險比 1.66 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 49（45–60）"
+       "t": "RSI 48（45–60）"
       },
       {
        "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
       },
       {
        "k": "macd",
@@ -523,8 +451,8 @@
       },
       {
        "k": "vol",
-       "ok": false,
-       "t": "量比 0.49 ≥ 1.2"
+       "ok": true,
+       "t": "量比 2.72 ≥ 1.2"
       }
      ],
      "watched": false
@@ -672,6 +600,77 @@
      "watched": false
     },
     {
+     "code": "3105.TWO",
+     "name": "穩懋",
+     "market": "TW",
+     "date": "2026-12-30",
+     "close": 566.0,
+     "pct": -1.9064,
+     "entryLow": 545.9855,
+     "entryHigh": 559.843,
+     "stop": 488.0429,
+     "target1": 687.4714,
+     "rr": 1.5582,
+     "rsi": 54.219,
+     "volRatio": 0.7161,
+     "bias": 2.1108,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 8,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 2.1%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.56 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 54（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸下（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.72 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
      "code": "6409.TW",
      "name": "旭隼",
      "market": "TW",
@@ -744,7 +743,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 110,
+   "seconds": 51,
    "session": "2026-12-30"
   },
   "US": {
@@ -1489,21 +1488,21 @@
    "signals": 0,
    "picks": [
     {
-     "code": "BCH-USD",
-     "name": "Bitcoin Cash",
+     "code": "OKB-USD",
+     "name": "OKB",
      "market": "CRYPTO",
-     "date": "2026-12-28",
-     "close": 183.4066,
-     "pct": -1.0759,
-     "entryLow": 180.3634,
-     "entryHigh": 184.9411,
-     "stop": 173.2458,
-     "target1": 201.491,
-     "rr": 1.7798,
-     "rsi": 45.1379,
-     "volRatio": 0.8539,
-     "bias": 0.162,
-     "zone": "IN_ZONE",
+     "date": "2026-12-29",
+     "close": 86.8185,
+     "pct": -0.5847,
+     "entryLow": 81.1208,
+     "entryHigh": 83.1797,
+     "stop": 78.3509,
+     "target1": 94.1615,
+     "rr": 0.8672,
+     "rsi": 56.8334,
+     "volRatio": 1.3052,
+     "bias": 5.4184,
+     "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "空頭",
      "regime": "NEUTRAL",
@@ -1514,7 +1513,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.2%）"
+       "t": "收在 SMA20 之上（乖離 5.4%）"
       },
       {
        "k": "bias",
@@ -1528,13 +1527,13 @@
       },
       {
        "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.78 ≥ 1.5"
+       "ok": false,
+       "t": "報酬風險比 0.87 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 45（45–60）"
+       "t": "RSI 57（45–60）"
       },
       {
        "k": "trend",
@@ -1553,16 +1552,16 @@
       },
       {
        "k": "vol",
-       "ok": false,
-       "t": "量比 0.85 ≥ 1.2"
+       "ok": true,
+       "t": "量比 1.31 ≥ 1.2"
       }
      ],
      "watched": false
     }
    ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 8,
-   "session": "2026-12-28"
+   "seconds": 7,
+   "session": "2026-12-29"
   }
  }
 }
