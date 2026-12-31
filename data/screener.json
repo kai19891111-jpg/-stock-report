@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:09:04.719507+00:00",
+ "generatedAt": "2026-12-31T14:46:40.265894+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -27,7 +27,7 @@
    "failedSample": [
     "7856.TWO：只有 79 根日 K"
    ],
-   "candidates": 63,
+   "candidates": 65,
    "signals": 6,
    "picks": [
     {
@@ -39,9 +39,9 @@
      "pct": -0.5291,
      "entryLow": 551.797,
      "entryHigh": 565.802,
-     "stop": 525.4,
-     "target1": 627.8,
-     "rr": 1.6528,
+     "stop": 525.4857,
+     "target1": 627.6429,
+     "rr": 1.6524,
      "rsi": 50.507,
      "volRatio": 2.9079,
      "bias": 0.6783,
@@ -743,7 +743,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 22,
+   "seconds": 43,
    "session": "2026-12-31"
   },
   "US": {
@@ -1468,7 +1468,7 @@
     }
    ],
    "universe": "內建大型股名單（67 檔）",
-   "seconds": 63,
+   "seconds": 64,
    "session": "2026-12-30"
   },
   "CRYPTO": {
@@ -1482,28 +1482,28 @@
     "USYC-USD：HTTPError",
     "EURSAFO-USD：HTTPError",
     "SUI-USD：HTTPError",
-    "U-USD：HTTPError",
-    "SHIB-USD：歷史不足"
+    "TAO-USD：HTTPError",
+    "U-USD：HTTPError"
    ],
-   "candidates": 1,
+   "candidates": 3,
    "signals": 0,
    "picks": [
     {
-     "code": "OKB-USD",
-     "name": "OKB",
+     "code": "ADA-USD",
+     "name": "Cardano",
      "market": "CRYPTO",
-     "date": "2026-12-29",
-     "close": 86.8185,
-     "pct": -0.5847,
-     "entryLow": 81.1208,
-     "entryHigh": 83.1797,
-     "stop": 78.3509,
-     "target1": 94.1615,
-     "rr": 0.8672,
-     "rsi": 56.8334,
-     "volRatio": 1.3052,
-     "bias": 5.4184,
-     "zone": "ABOVE_ZONE",
+     "date": "2026-12-30",
+     "close": 0.1266,
+     "pct": 3.2748,
+     "entryLow": 0.1242,
+     "entryHigh": 0.1274,
+     "stop": 0.1187,
+     "target1": 0.1402,
+     "rr": 1.7347,
+     "rsi": 44.9952,
+     "volRatio": 1.2499,
+     "bias": 0.3362,
+     "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "空頭",
      "regime": "NEUTRAL",
@@ -1514,7 +1514,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 5.4%）"
+       "t": "收在 SMA20 之上（乖離 0.3%）"
       },
       {
        "k": "bias",
@@ -1528,13 +1528,13 @@
       },
       {
        "k": "rr",
-       "ok": false,
-       "t": "報酬風險比 0.87 ≥ 1.5"
+       "ok": true,
+       "t": "報酬風險比 1.73 ≥ 1.5"
       },
       {
        "k": "rsi",
-       "ok": true,
-       "t": "RSI 57（45–60）"
+       "ok": false,
+       "t": "RSI 45（45–60）"
       },
       {
        "k": "trend",
@@ -1554,15 +1554,157 @@
       {
        "k": "vol",
        "ok": true,
-       "t": "量比 1.31 ≥ 1.2"
+       "t": "量比 1.25 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "LINK-USD",
+     "name": "Chainlink",
+     "market": "CRYPTO",
+     "date": "2026-12-30",
+     "close": 7.6227,
+     "pct": 2.9368,
+     "entryLow": 7.419,
+     "entryHigh": 7.6073,
+     "stop": 7.0987,
+     "target1": 8.417,
+     "rr": 1.5158,
+     "rsi": 45.5259,
+     "volRatio": 0.8503,
+     "bias": 1.2048,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.2%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.52 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 46（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.85 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "XMR-USD",
+     "name": "Monero",
+     "market": "CRYPTO",
+     "date": "2026-12-30",
+     "close": 395.9079,
+     "pct": -0.1043,
+     "entryLow": 368.1253,
+     "entryHigh": 377.4686,
+     "stop": 344.33,
+     "target1": 449.8101,
+     "rr": 1.0451,
+     "rsi": 52.5904,
+     "volRatio": 0.8911,
+     "bias": 5.9339,
+     "zone": "ABOVE_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 5.9%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": false,
+       "t": "報酬風險比 1.05 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 53（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線盤整（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.89 ≥ 1.2"
       }
      ],
      "watched": false
     }
    ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 6,
-   "session": "2026-12-29"
+   "seconds": 7,
+   "session": "2026-12-30"
   }
  }
 }
