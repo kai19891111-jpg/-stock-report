@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T14:30:53.569693+00:00",
+  "updated": "2026-12-31T01:41:58.959137+00:00",
   "source": "backtest.py",
   "isFinalClose": true,
   "meta": {
     "symbols": 62,
-    "from": "2025-03-27",
+    "from": "2025-03-28",
     "to": "2026-12-30",
-    "splitDate": "2026-06-22",
+    "splitDate": "2026-06-23",
     "maxHoldDays": 20,
     "costs": {
       "TW": {
@@ -140,11 +140,11 @@
   "benchmark": {
     "draws": 300,
     "trades": 404,
-    "meanR": 0.0498,
-    "p05": -0.0927,
-    "p95": 0.1966,
+    "meanR": 0.0525,
+    "p05": -0.093,
+    "p95": 0.2091,
     "actualR": 0.004,
-    "beats": 0.28,
+    "beats": 0.2967,
     "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
   },
   "bySymbol": {
@@ -389,11 +389,11 @@
       "benchmark": {
         "draws": 300,
         "trades": 314,
-        "meanR": 0.019,
-        "p05": -0.131,
-        "p95": 0.1588,
+        "meanR": 0.0175,
+        "p05": -0.1217,
+        "p95": 0.1679,
         "actualR": -0.0474,
-        "beats": 0.2367,
+        "beats": 0.2267,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
       },
       "byRegime": {
@@ -533,11 +533,11 @@
       "benchmark": {
         "draws": 300,
         "trades": 90,
-        "meanR": 0.2156,
-        "p05": -0.1199,
-        "p95": 0.5981,
+        "meanR": 0.2367,
+        "p05": -0.131,
+        "p95": 0.6026,
         "actualR": 0.1833,
-        "beats": 0.4767,
+        "beats": 0.3933,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
       },
       "byRegime": {
@@ -677,11 +677,11 @@
       "benchmark": {
         "draws": 300,
         "trades": 44,
-        "meanR": -0.0509,
-        "p05": -0.379,
-        "p95": 0.2701,
+        "meanR": -0.0683,
+        "p05": -0.3722,
+        "p95": 0.2548,
         "actualR": 0.1412,
-        "beats": 0.8467,
+        "beats": 0.84,
         "definition": "同樣的股票、同樣的停損停利距離與成本，但進場日隨機"
       },
       "byRegime": {
@@ -953,10 +953,10 @@
     "reason": "前段期望值最高的參數；後段樣本不足，尚不能確認",
     "unstable": true,
     "sameAsDefault": false,
-    "insampleN": 99,
-    "insampleExpectancyR": 0.2985,
-    "oosN": 27,
-    "oosExpectancyR": -0.5658
+    "insampleN": 101,
+    "insampleExpectancyR": 0.2709,
+    "oosN": 25,
+    "oosExpectancyR": -0.5236
   },
   "pageRule": {
     "horizons": [
@@ -970,42 +970,42 @@
     "byStatus": {
       "go": {
         "5": {
-          "n": 2588,
-          "mean": 0.6383,
-          "median": -0.3109,
-          "hitRate": 0.4718
+          "n": 2586,
+          "mean": 0.6446,
+          "median": -0.3101,
+          "hitRate": 0.4722
         },
         "10": {
-          "n": 2556,
-          "mean": 1.992,
-          "median": 0.3741,
-          "hitRate": 0.5094
+          "n": 2554,
+          "mean": 2.0005,
+          "median": 0.396,
+          "hitRate": 0.5098
         },
         "20": {
-          "n": 2476,
-          "mean": 4.722,
-          "median": 1.4788,
+          "n": 2474,
+          "mean": 4.7288,
+          "median": 1.4954,
           "hitRate": 0.5416
         }
       },
       "hold": {
         "5": {
-          "n": 1802,
-          "mean": 1.1648,
+          "n": 1801,
+          "mean": 1.1671,
           "median": 0.0,
-          "hitRate": 0.4961
+          "hitRate": 0.4964
         },
         "10": {
-          "n": 1776,
-          "mean": 3.0908,
-          "median": 1.4784,
-          "hitRate": 0.5524
+          "n": 1775,
+          "mean": 3.0972,
+          "median": 1.4789,
+          "hitRate": 0.5527
         },
         "20": {
-          "n": 1720,
-          "mean": 6.1809,
-          "median": 2.2422,
-          "hitRate": 0.5517
+          "n": 1719,
+          "mean": 6.1825,
+          "median": 2.2371,
+          "hitRate": 0.5515
         }
       },
       "trim": {
@@ -1031,42 +1031,42 @@
       "wait": {
         "5": {
           "n": 1558,
-          "mean": 1.1156,
-          "median": 0.4323,
-          "hitRate": 0.5308
+          "mean": 1.4594,
+          "median": 0.5133,
+          "hitRate": 0.5379
         },
         "10": {
           "n": 1544,
-          "mean": 2.1265,
-          "median": 0.3402,
-          "hitRate": 0.5136
+          "mean": 2.3119,
+          "median": 0.4707,
+          "hitRate": 0.5207
         },
         "20": {
           "n": 1477,
-          "mean": 4.918,
-          "median": 1.9704,
-          "hitRate": 0.5579
+          "mean": 5.1643,
+          "median": 2.0063,
+          "hitRate": 0.5592
         }
       }
     },
     "baseline": {
       "5": {
-        "n": 25931,
-        "mean": 0.9987,
-        "median": 0.2188,
-        "hitRate": 0.5084
+        "n": 25870,
+        "mean": 0.9941,
+        "median": 0.2153,
+        "hitRate": 0.5081
       },
       "10": {
-        "n": 25621,
-        "mean": 2.4198,
-        "median": 0.7968,
-        "hitRate": 0.5326
+        "n": 25560,
+        "mean": 2.4216,
+        "median": 0.7928,
+        "hitRate": 0.5324
       },
       "20": {
-        "n": 25001,
-        "mean": 5.4764,
-        "median": 2.2125,
-        "hitRate": 0.5592
+        "n": 24940,
+        "mean": 5.4623,
+        "median": 2.1805,
+        "hitRate": 0.5585
       }
     }
   },
