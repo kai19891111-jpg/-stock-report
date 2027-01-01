@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:57:27.272886+00:00",
+ "generatedAt": "2027-01-01T03:15:54.824972+00:00",
  "params": {
   "rsi_lo": 45,
   "rsi_hi": 60,
@@ -742,7 +742,7 @@
     }
    ],
    "universe": "證交所＋櫃買中心全市場日收盤，成交金額前 300 名",
-   "seconds": 59,
+   "seconds": 79,
    "session": "2026-12-31"
   },
   "US": {
@@ -750,30 +750,30 @@
    "ok": 67,
    "failed": 0,
    "failedSample": [],
-   "candidates": 23,
-   "signals": 5,
+   "candidates": 22,
+   "signals": 6,
    "picks": [
     {
-     "code": "MRVL",
-     "name": "MRVL",
+     "code": "V",
+     "name": "V",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 157.96,
-     "pct": -1.04,
-     "entryLow": 155.5074,
-     "entryHigh": 159.4543,
-     "stop": 146.7918,
-     "target1": 178.2801,
-     "rr": 1.8195,
-     "rsi": 47.9281,
-     "volRatio": 0.621,
-     "bias": 0.0535,
+     "date": "2026-12-31",
+     "close": 434.24,
+     "pct": -2.0018,
+     "entryLow": 427.4619,
+     "entryHigh": 438.3112,
+     "stop": 425.9949,
+     "target1": 448.8637,
+     "rr": 1.7736,
+     "rsi": 52.5614,
+     "volRatio": 1.2592,
+     "bias": 0.0619,
      "zone": "IN_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
+     "dailyTrend": "多頭",
+     "weeklyTrend": "多頭",
      "regime": "NEUTRAL",
      "entrySignal": true,
-     "passed": 8,
+     "passed": 9,
      "total": 9,
      "checks": [
       {
@@ -794,12 +794,83 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.82 ≥ 1.5"
+       "t": "報酬風險比 1.77 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 48（45–60）"
+       "t": "RSI 53（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線多頭、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.26 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "ACN",
+     "name": "ACN",
+     "market": "US",
+     "date": "2026-12-31",
+     "close": 234.04,
+     "pct": 1.2065,
+     "entryLow": 229.6621,
+     "entryHigh": 235.4911,
+     "stop": 223.4704,
+     "target1": 251.8034,
+     "rr": 1.6806,
+     "rsi": 51.9854,
+     "volRatio": 0.495,
+     "bias": 0.3776,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "NEUTRAL",
+     "entrySignal": true,
+     "passed": 8,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 0.4%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.68 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 52（45–60）"
       },
       {
        "k": "trend",
@@ -819,103 +890,32 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.62 ≥ 1.2"
+       "t": "量比 0.49 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "PEP",
-     "name": "PEP",
+     "code": "MA",
+     "name": "MA",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 138.78,
-     "pct": -2.1643,
-     "entryLow": 136.2329,
-     "entryHigh": 139.6906,
-     "stop": 134.9826,
-     "target1": 144.8756,
-     "rr": 1.6052,
-     "rsi": 49.2799,
-     "volRatio": 0.6015,
-     "bias": 0.3416,
-     "zone": "IN_ZONE",
-     "dailyTrend": "多頭",
-     "weeklyTrend": "盤整",
-     "regime": "NEUTRAL",
-     "entrySignal": true,
-     "passed": 8,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 0.3%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": true,
-       "t": "報酬風險比 1.61 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 49（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線多頭、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": true,
-       "t": "大盤盤整"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.60 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "WMT",
-     "name": "WMT",
-     "market": "US",
-     "date": "2026-12-30",
-     "close": 123.3,
-     "pct": -1.0513,
-     "entryLow": 121.9267,
-     "entryHigh": 125.0213,
-     "stop": 121.3552,
-     "target1": 127.7519,
-     "rr": 2.2891,
-     "rsi": 47.4263,
-     "volRatio": 0.6155,
-     "bias": -0.3906,
+     "date": "2026-12-31",
+     "close": 663.6,
+     "pct": -1.9098,
+     "entryLow": 656.0602,
+     "entryHigh": 672.7115,
+     "stop": 653.5299,
+     "target1": 686.5554,
+     "rr": 2.2796,
+     "rsi": 50.727,
+     "volRatio": 1.3863,
+     "bias": -0.368,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
+     "weeklyTrend": "多頭",
      "regime": "NEUTRAL",
      "entrySignal": true,
-     "passed": 6,
+     "passed": 7,
      "total": 9,
      "checks": [
       {
@@ -936,12 +936,83 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 2.29 ≥ 1.5"
+       "t": "報酬風險比 2.28 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 47（45–60）"
+       "t": "RSI 51（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": true,
+       "t": "日線盤整、週線多頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": true,
+       "t": "量比 1.39 ≥ 1.2"
+      }
+     ],
+     "watched": false
+    },
+    {
+     "code": "COST",
+     "name": "COST",
+     "market": "US",
+     "date": "2026-12-31",
+     "close": 1051.37,
+     "pct": -0.2334,
+     "entryLow": 1038.8642,
+     "entryHigh": 1065.2313,
+     "stop": 1036.1514,
+     "target1": 1085.3474,
+     "rr": 2.2326,
+     "rsi": 49.0435,
+     "volRatio": 0.5132,
+     "bias": -0.3143,
+     "zone": "IN_ZONE",
+     "dailyTrend": "盤整",
+     "weeklyTrend": "盤整",
+     "regime": "NEUTRAL",
+     "entrySignal": true,
+     "passed": 6,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": false,
+       "t": "收在 SMA20 之上（乖離 -0.3%）"
+      },
+      {
+       "k": "bias",
+       "ok": false,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 2.23 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 49（45–60）"
       },
       {
        "k": "trend",
@@ -961,26 +1032,26 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.62 ≥ 1.2"
+       "t": "量比 0.51 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "KO",
-     "name": "KO",
+     "code": "WMT",
+     "name": "WMT",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 94.11,
-     "pct": -0.623,
-     "entryLow": 92.9564,
-     "entryHigh": 95.3157,
-     "stop": 92.854,
-     "target1": 96.893,
-     "rr": 2.2158,
-     "rsi": 47.7461,
-     "volRatio": 0.507,
-     "bias": -0.2776,
+     "date": "2026-12-31",
+     "close": 123.21,
+     "pct": -0.073,
+     "entryLow": 121.7578,
+     "entryHigh": 124.8481,
+     "stop": 121.3251,
+     "target1": 127.4026,
+     "rr": 2.2243,
+     "rsi": 47.1155,
+     "volRatio": 0.5263,
+     "bias": -0.3252,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "盤整",
@@ -1012,7 +1083,7 @@
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 48（45–60）"
+       "t": "RSI 47（45–60）"
       },
       {
        "k": "trend",
@@ -1032,26 +1103,26 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.51 ≥ 1.2"
+       "t": "量比 0.53 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "COST",
-     "name": "COST",
+     "code": "GE",
+     "name": "GE",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 1053.83,
-     "pct": -0.2839,
-     "entryLow": 1040.781,
-     "entryHigh": 1067.1968,
-     "stop": 1037.3551,
-     "target1": 1089.1682,
-     "rr": 2.145,
-     "rsi": 50.088,
-     "volRatio": 0.6695,
-     "bias": -0.265,
+     "date": "2026-12-31",
+     "close": 340.96,
+     "pct": -2.9793,
+     "entryLow": 337.3349,
+     "entryHigh": 345.8967,
+     "stop": 331.7886,
+     "target1": 360.5463,
+     "rr": 2.1356,
+     "rsi": 50.567,
+     "volRatio": 0.8234,
+     "bias": -0.4415,
      "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "盤整",
@@ -1063,7 +1134,7 @@
       {
        "k": "above",
        "ok": false,
-       "t": "收在 SMA20 之上（乖離 -0.3%）"
+       "t": "收在 SMA20 之上（乖離 -0.4%）"
       },
       {
        "k": "bias",
@@ -1083,7 +1154,7 @@
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 50（45–60）"
+       "t": "RSI 51（45–60）"
       },
       {
        "k": "trend",
@@ -1103,27 +1174,27 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.67 ≥ 1.2"
+       "t": "量比 0.82 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "ARM",
-     "name": "ARM",
+     "code": "CAT",
+     "name": "CAT",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 175.4,
-     "pct": -2.4417,
-     "entryLow": 170.3232,
-     "entryHigh": 174.6462,
-     "stop": 159.9955,
-     "target1": 199.0894,
-     "rr": 1.5378,
-     "rsi": 47.5288,
-     "volRatio": 0.6424,
-     "bias": 1.4359,
-     "zone": "ABOVE_ZONE",
+     "date": "2026-12-31",
+     "close": 567.74,
+     "pct": -1.1113,
+     "entryLow": 558.1946,
+     "entryHigh": 572.362,
+     "stop": 550.0493,
+     "target1": 598.2571,
+     "rr": 1.725,
+     "rsi": 46.5208,
+     "volRatio": 0.587,
+     "bias": 0.1844,
+     "zone": "IN_ZONE",
      "dailyTrend": "盤整",
      "weeklyTrend": "空頭",
      "regime": "NEUTRAL",
@@ -1134,7 +1205,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.4%）"
+       "t": "收在 SMA20 之上（乖離 0.2%）"
       },
       {
        "k": "bias",
@@ -1149,12 +1220,12 @@
       {
        "k": "rr",
        "ok": true,
-       "t": "報酬風險比 1.54 ≥ 1.5"
+       "t": "報酬風險比 1.73 ≥ 1.5"
       },
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 48（45–60）"
+       "t": "RSI 47（45–60）"
       },
       {
        "k": "trend",
@@ -1174,28 +1245,100 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.64 ≥ 1.2"
+       "t": "量比 0.59 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "TXN",
-     "name": "TXN",
+     "code": "AMD",
+     "name": "AMD",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 287.08,
-     "pct": -1.6883,
-     "entryLow": 279.7302,
-     "entryHigh": 286.8299,
-     "stop": 270.4609,
-     "target1": 311.8834,
-     "rr": 1.4925,
-     "rsi": 50.2365,
-     "volRatio": 0.5959,
-     "bias": 1.0881,
+     "date": "2026-12-31",
+     "close": 466.37,
+     "pct": -1.4121,
+     "entryLow": 453.2655,
+     "entryHigh": 464.7697,
+     "stop": 429.2706,
+     "target1": 523.0153,
+     "rr": 1.5269,
+     "rsi": 48.9497,
+     "volRatio": 0.7046,
+     "bias": 1.3478,
      "zone": "ABOVE_ZONE",
      "dailyTrend": "盤整",
+     "weeklyTrend": "空頭",
+     "regime": "NEUTRAL",
+     "entrySignal": false,
+     "passed": 7,
+     "total": 9,
+     "checks": [
+      {
+       "k": "above",
+       "ok": true,
+       "t": "收在 SMA20 之上（乖離 1.3%）"
+      },
+      {
+       "k": "bias",
+       "ok": true,
+       "t": "乖離 0–6%"
+      },
+      {
+       "k": "high",
+       "ok": true,
+       "t": "未貼近 20 日高"
+      },
+      {
+       "k": "rr",
+       "ok": true,
+       "t": "報酬風險比 1.53 ≥ 1.5"
+      },
+      {
+       "k": "rsi",
+       "ok": true,
+       "t": "RSI 49（45–60）"
+      },
+      {
+       "k": "trend",
+       "ok": false,
+       "t": "日線盤整、週線空頭（不能是空頭）"
+      },
+      {
+       "k": "macd",
+       "ok": true,
+       "t": "MACD 零軸上（不能轉弱）"
+      },
+      {
+       "k": "market",
+       "ok": true,
+       "t": "大盤盤整"
+      },
+      {
+       "k": "vol",
+       "ok": false,
+       "t": "量比 0.70 ≥ 1.2"
+      }
+     ],
+     "watched": true,
+     "group": "US|AI晶片"
+    },
+    {
+     "code": "IBM",
+     "name": "IBM",
+     "market": "US",
+     "date": "2026-12-31",
+     "close": 279.22,
+     "pct": -2.2305,
+     "entryLow": 273.1553,
+     "entryHigh": 280.0881,
+     "stop": 268.927,
+     "target1": 294.598,
+     "rr": 1.494,
+     "rsi": 58.278,
+     "volRatio": 0.4992,
+     "bias": 0.6869,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
      "weeklyTrend": "多頭",
      "regime": "NEUTRAL",
      "entrySignal": false,
@@ -1205,7 +1348,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.1%）"
+       "t": "收在 SMA20 之上（乖離 0.7%）"
       },
       {
        "k": "bias",
@@ -1225,17 +1368,17 @@
       {
        "k": "rsi",
        "ok": true,
-       "t": "RSI 50（45–60）"
+       "t": "RSI 58（45–60）"
       },
       {
        "k": "trend",
        "ok": true,
-       "t": "日線盤整、週線多頭（不能是空頭）"
+       "t": "日線多頭、週線多頭（不能是空頭）"
       },
       {
        "k": "macd",
        "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
+       "t": "MACD 零軸下（不能轉弱）"
       },
       {
        "k": "market",
@@ -1245,28 +1388,28 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.60 ≥ 1.2"
+       "t": "量比 0.50 ≥ 1.2"
       }
      ],
      "watched": false
     },
     {
-     "code": "CAT",
-     "name": "CAT",
+     "code": "ABBV",
+     "name": "ABBV",
      "market": "US",
-     "date": "2026-12-30",
-     "close": 574.12,
-     "pct": -1.6918,
-     "entryLow": 559.1018,
-     "entryHigh": 573.2922,
-     "stop": 547.9746,
-     "target1": 610.1293,
-     "rr": 1.3773,
-     "rsi": 48.6578,
-     "volRatio": 0.5108,
-     "bias": 1.1458,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
+     "date": "2026-12-31",
+     "close": 290.78,
+     "pct": -0.4144,
+     "entryLow": 284.7798,
+     "entryHigh": 292.0077,
+     "stop": 282.5782,
+     "target1": 302.7669,
+     "rr": 1.4615,
+     "rsi": 52.3948,
+     "volRatio": 0.7265,
+     "bias": 0.5754,
+     "zone": "IN_ZONE",
+     "dailyTrend": "多頭",
      "weeklyTrend": "盤整",
      "regime": "NEUTRAL",
      "entrySignal": false,
@@ -1276,7 +1419,7 @@
       {
        "k": "above",
        "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.1%）"
+       "t": "收在 SMA20 之上（乖離 0.6%）"
       },
       {
        "k": "bias",
@@ -1291,78 +1434,7 @@
       {
        "k": "rr",
        "ok": false,
-       "t": "報酬風險比 1.38 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 49（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": true,
-       "t": "大盤盤整"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.51 ≥ 1.2"
-      }
-     ],
-     "watched": false
-    },
-    {
-     "code": "TSLA",
-     "name": "TSLA",
-     "market": "US",
-     "date": "2026-12-30",
-     "close": 387.54,
-     "pct": 0.8588,
-     "entryLow": 375.7479,
-     "entryHigh": 385.2847,
-     "stop": 365.7191,
-     "target1": 416.4166,
-     "rr": 1.3233,
-     "rsi": 52.3528,
-     "volRatio": 0.6316,
-     "bias": 1.5912,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "多頭",
-     "regime": "NEUTRAL",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 1.6%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": false,
-       "t": "報酬風險比 1.32 ≥ 1.5"
+       "t": "報酬風險比 1.46 ≥ 1.5"
       },
       {
        "k": "rsi",
@@ -1372,7 +1444,7 @@
       {
        "k": "trend",
        "ok": true,
-       "t": "日線盤整、週線多頭（不能是空頭）"
+       "t": "日線多頭、週線盤整（不能是空頭）"
       },
       {
        "k": "macd",
@@ -1387,88 +1459,15 @@
       {
        "k": "vol",
        "ok": false,
-       "t": "量比 0.63 ≥ 1.2"
+       "t": "量比 0.73 ≥ 1.2"
       }
      ],
-     "watched": true,
-     "group": "US|AI機器人"
-    },
-    {
-     "code": "AMD",
-     "name": "AMD",
-     "market": "US",
-     "date": "2026-12-30",
-     "close": 473.05,
-     "pct": -0.8177,
-     "entryLow": 452.8409,
-     "entryHigh": 464.3344,
-     "stop": 426.4653,
-     "target1": 534.0481,
-     "rr": 1.3094,
-     "rsi": 50.3208,
-     "volRatio": 0.5731,
-     "bias": 2.8958,
-     "zone": "ABOVE_ZONE",
-     "dailyTrend": "盤整",
-     "weeklyTrend": "盤整",
-     "regime": "NEUTRAL",
-     "entrySignal": false,
-     "passed": 7,
-     "total": 9,
-     "checks": [
-      {
-       "k": "above",
-       "ok": true,
-       "t": "收在 SMA20 之上（乖離 2.9%）"
-      },
-      {
-       "k": "bias",
-       "ok": true,
-       "t": "乖離 0–6%"
-      },
-      {
-       "k": "high",
-       "ok": true,
-       "t": "未貼近 20 日高"
-      },
-      {
-       "k": "rr",
-       "ok": false,
-       "t": "報酬風險比 1.31 ≥ 1.5"
-      },
-      {
-       "k": "rsi",
-       "ok": true,
-       "t": "RSI 50（45–60）"
-      },
-      {
-       "k": "trend",
-       "ok": true,
-       "t": "日線盤整、週線盤整（不能是空頭）"
-      },
-      {
-       "k": "macd",
-       "ok": true,
-       "t": "MACD 零軸上（不能轉弱）"
-      },
-      {
-       "k": "market",
-       "ok": true,
-       "t": "大盤盤整"
-      },
-      {
-       "k": "vol",
-       "ok": false,
-       "t": "量比 0.57 ≥ 1.2"
-      }
-     ],
-     "watched": true,
-     "group": "US|AI晶片"
+     "watched": false
     }
    ],
    "universe": "內建大型股名單（67 檔）",
-   "seconds": 64,
-   "session": "2026-12-30"
+   "seconds": 65,
+   "session": "2026-12-31"
   },
   "CRYPTO": {
    "scanned": 30,
@@ -1702,7 +1701,7 @@
     }
    ],
    "universe": "CoinGecko 市值前 30 名（排除穩定幣、包裝與質押代幣）",
-   "seconds": 6,
+   "seconds": 7,
    "session": "2026-12-30"
   }
  }
